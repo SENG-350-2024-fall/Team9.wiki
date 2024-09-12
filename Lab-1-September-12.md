@@ -1,7 +1,9 @@
 Organizational Matters Discussion
 * Communicate using Discord 
 * Respond on Discord the same day(ideal) or within 24 hours (whatever comes first)
-* Problems will be discussed in labs or on Discord, will ask TA to moderate serious conflicts if needed <br>
+* Problems will be discussed in labs or on Discord, will ask TA to moderate serious conflicts if needed
+
+<br>
 
 Use Cases: The user can 
 1. Register for their ideal spot on the virtual waitlist depending on capacity of EDs in their area(desired search radius) -> Elior 
