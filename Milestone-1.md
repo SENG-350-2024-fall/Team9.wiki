@@ -1,7 +1,7 @@
 1. System Description
 Describe the system in your own words (0.5-1 page)
 
-2. Use Case View
+2. Use Case Views
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/Nurse_Hotline_UseCaseDiagram.drawio.png)
 
 Elior: Identify the actors using the application.
