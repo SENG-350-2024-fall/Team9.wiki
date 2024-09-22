@@ -66,9 +66,9 @@ Describe the system in your own words (0.5-1 page)
 | **Issues**                                  | Could the patient have avoided being directed to a GP or ED if they had been better paired with a different nurse on the hotline?| 
 
 
-Elior: Identify the actors using the application.
-Justin: Identify the actors using the application.
-Oliver: Identify the actors using the application.
+Elior: Identify the actors using the application.<br>
+Justin: Identify the actors using the application.<br>
+Oliver: Identify the actors using the application.<br>
 
 Identify and model the use cases in a use case diagram. Document use cases textually using [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf). (You should have at least as many use cases as you have group members. Otherwise, your system is likely too simple to get full marks.)
 
