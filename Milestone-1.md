@@ -76,3 +76,5 @@ We recommend using PlantUML with GitHub integration. https://github.com/jgraph/d
 
 3. Contributions
 Summarize the contributions made by each team member. (Point out the sections / parts that each group member was "most responsible" for.)
+
+Assignment Info: https://bright.uvic.ca/d2l/lms/dropbox/user/folder_submit_files.d2l?db=171492&grpid=385768&isprv=0&bp=0&ou=360476
