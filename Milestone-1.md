@@ -68,6 +68,8 @@ The Mr. ED system will serve patients who require medical attention. The system 
 
 # General Practitioner Actor
 
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/JustinWork/General_Practitioner_UseCaseDiagram.png)
+
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
 | **Use Case Identifier and Reference Number**| 1. Approves patient appointments being set up from Mister Ed <br>            
