@@ -151,7 +151,7 @@ Document use cases textually with [this guideline and template](https://www.bred
 We recommend using [PlantUML with GitHub Integration](https://github.com/jgraph/drawio-github).<br>
 [Assignment Info](https://bright.uvic.ca/d2l/lms/dropbox/user/folder_submit_files.d2l?db=171492&grpid=385768&isprv=0&bp=0&ou=360476).<br>
 
-3. Contributions<br>
+# 3. Contributions<br>
 Amir:<br>
 Developed use cases including diagram and textual description for Hotline Nurse primary actor.<br> 
 Wrote system description for ED Manager.<br> 
