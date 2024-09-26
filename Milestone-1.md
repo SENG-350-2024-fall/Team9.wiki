@@ -70,9 +70,8 @@ Elior: Identify and model the use cases in a use case diagram.<br>
 Justin: Identify and model the use cases in a use case diagram.<br>
 Oliver: Identify and model the use cases in a use case diagram.<br>
 
-Document use cases textually using [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf). 
-
-We recommend using PlantUML with GitHub integration. https://github.com/jgraph/drawio-github
+Document use cases textually with [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf).<br> 
+We recommend using [PlantUML with GitHub Integration](https://github.com/jgraph/drawio-github).<br>
 
 3. Contributions<br>
 Amir:<br>
