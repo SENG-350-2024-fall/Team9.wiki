@@ -72,7 +72,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 1. Approves patient appointments being set up from Mister Ed <br>            
+| **Use Case Identifier and Reference Number**| 1. Patient_Approval_Practitioner <br>            
 | **Modification History**                    | **history** created 9/19/24 Justin Paetkau.                                                                                     |
 | **Description**                             | The general practitioner has to approve all appointments set up by Mister Ed. This is helpful to ensure the general practitioner has time in his schedule for all his appointments and nothing was mistakenly scheduled at a bad time as well. Additionally, it gives the general practitioner a chance to review the reason for the appointment to ensure it is valid and a mistake was not made by the Mister Ed System.                                                                                                                                |
 | **Actors**                                  | - General Practitioner (Primary)<br>- System (Mister Ed)<br>- Patient  |
@@ -84,7 +84,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 2. Sees patients <br>                                                |
+| **Use Case Identifier and Reference Number**| 2. Patient_Appointment <br>                                                |
 | **Modification History**                    | **history** created 9/19/24 Justin Paetkau.                                                                                     |
 | **Description**                             | The general practitioner conducts an appointment with the patient regarding their health issues reported through the Mister Ed System.                                                                                                                                |
 | **Actors**                                  | - General Practitioner (Primary)<br>- System (Mister Ed)<br>- Patient                                                                                                                              |
@@ -97,7 +97,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 3. Diagnose patients <br>                                  |
+| **Use Case Identifier and Reference Number**| 3. Patient_Diagnosis <br>                                  |
 | **Modification History**                    | **history** created 9/19/24 Justin Paetkau.                                                                                     |
 | **Description**                             | The general practitioner assesses the patient’s symptoms, performs necessary examinations, and makes a diagnosis based on the information gathered during the appointment and relevant medical history from the Mister Ed System.                                                                                                                                |
 | **Actors**                                  | - General Practitioner (Primary)<br>- System (Mister Ed)<br>- Patient                                                                                                                               |
@@ -110,7 +110,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 4. Can override the appointments and send the patient directly to ER <br>                                   |
+| **Use Case Identifier and Reference Number**| 4. Practitioner_Override_ER <br>                                   |
 | **Modification History**                    | **history** created 9/19/24 Justin Paetkau.                                                                                     |
 | **Description**                             | The general practitioner has the authority to override scheduled appointments and direct patients to the emergency room (ER) when their condition is deemed urgent or critical. This is in place to prevent a misientified emergency that the Mister Ed System may have missed.                                                                                                                               |
 | **Actors**                                  | - General Practitioner (Primary)<br>- System (Mister Ed)<br>- Patient                                                                                                                               |
@@ -122,9 +122,9 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 5. Can write out prescription and Mister Ed relays information to both pharmacy and patient<br>                                   |
+| **Use Case Identifier and Reference Number**| 5. Practitioner_Prescription<br>                                   |
 | **Modification History**                    | **history** created 9/19/24 Justin Paetkau.                                                                                     |
-| **Description**                             | The general practitioner can write prescriptions directly within the Mister Ed System, which then relays the information to the designated pharmacy as well as the patient with all the neccesary data.                                                                                                       |
+| **Description**                             | The general practitioner can write prescriptions directly within the Mister Ed System, which then relays the information to the designated pharmacy as well as the patient with all the necessary data.                                                                                                       |
 | **Actors**                                  | - General Practitioner (Primary)<br>- System (Mister Ed)<br>- Patient<br>- Pharmacy                                                                                                                              |
 | **Assumptions**                             | - Information is able to accurately be communicated to both the pharmacy and patient in a secure manner.                                                                                                                             |
 | **Steps**                                   | 1. General practitioner enters prescription details into the Mister Ed System.<br>2. The Mister Ed System processes the entry, for any potential conflicts or errors.<br>3. The Mister Ed System emails the prescription information to both the pharmacy and patient.                                                                                                                             |
@@ -134,7 +134,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 6. Sets up patient appointments for General Practitioner <br>                                   |
+| **Use Case Identifier and Reference Number**| 6. Ed_Setup_Appointments_Practitioner <br>                                   |
 | **Modification History**                    | **history** created 9/19/24 Justin Paetkau.                                                                                     |
 | **Description**                             | The Mister Ed System has a semi-automated process for creating appointments for patients that need a general practioner within their area. The system must notify the general practitioner of the appointments set up within their schedule for thier final approval.                                                                                                                                |
 | **Actors**                                  | - General Practitioner (Primary)<br>- System (Mister Ed)<br>- Patient<br>- Pharmacy                                                                                                                              |
