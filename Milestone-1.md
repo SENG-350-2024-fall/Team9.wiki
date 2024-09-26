@@ -225,7 +225,7 @@ We recommend using [PlantUML with GitHub Integration](https://github.com/jgraph/
 # 3. Contributions<br>
 Amir:<br>
 Developed use cases including diagram and textual description for Hotline Nurse primary actor.<br> 
-Wrote system description for ED Manager.<br> 
+Wrote system description for ED Manager.<br>Revised overall system description paragraph.<br> 
 Elior:<br> 
 Developed use cases including diagram and textual description for Emergency Department Manager primary actor.<br>
 Point out/summarize the other sections/parts that you were "most responsible" for.<br>
@@ -235,7 +235,5 @@ Contributed to the system description paragraph, writing the section on triage.<
 Oliver:<br> 
 Developed use cases including diagram and textual description for Patient primary actor.<br>
 Point out/summarize the other sections/parts that you were "most responsible" for.<br>
-Group:<br> 
-Revised overall system description paragraph.<br> 
 
 Submission:<br> Submit your milestone on GitHub.<br>Important: also remember to submit your teamwork peer assessment form.<br>
