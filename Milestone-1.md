@@ -231,7 +231,7 @@ Developed use cases including diagram and textual description for Emergency Depa
 Point out/summarize the other sections/parts that you were "most responsible" for.<br>
 Justin:<br> 
 Developed use cases including diagram and textual description for General Practitioner primary actor.<br>
-Point out/summarize the other sections/parts that you were "most responsible" for.<br>
+Contributed to the system description paragraph, writing the section on triage.<br>
 Oliver:<br> 
 Developed use cases including diagram and textual description for Patient primary actor.<br>
 Point out/summarize the other sections/parts that you were "most responsible" for.<br>
