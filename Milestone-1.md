@@ -75,11 +75,11 @@ Identify and model the use cases in a use case diagram. Document use cases textu
 We recommend using PlantUML with GitHub integration. https://github.com/jgraph/drawio-github
 
 3. Contributions <br>
-Amir: Developed use cases including diagram and textual description for Hotline Nurse primary actor. Wrote system description for ED Manager. <br>
-Elior: Developed use cases including diagram and textual description for ______ primary actor.<br>
-Justin: Developed use cases including diagram and textual description for ______ primary actor.<br>
-oliver: Developed use cases including diagram and textual description for ______ primary actor.<br>
-Group: Revised overall system description paragraph. 
+* Amir: Developed use cases including diagram and textual description for Hotline Nurse primary actor. Wrote system description for ED Manager. <br>
+* Elior: Developed use cases including diagram and textual description for ______ primary actor.<br>
+* Justin: Developed use cases including diagram and textual description for ______ primary actor.<br>
+* Oliver: Developed use cases including diagram and textual description for ______ primary actor.<br>
+* Group: Revised overall system description paragraph. 
 
 Summarize the contributions made by each team member. (Point out the sections / parts that each group member was "most responsible" for.)
 
