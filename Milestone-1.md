@@ -80,13 +80,13 @@ Developed use cases including diagram and textual description for Hotline Nurse 
 Wrote system description for ED Manager.<br> 
 Elior:<br> 
 Developed use cases including diagram and textual description for ______ primary actor.<br>
-Summarize your other contributions. (Point out the other sections / parts that you group member were "most responsible" for.)<br>
+Point out/summarize the other sections/parts that you were "most responsible" for.<br>
 Justin:<br> 
 Developed use cases including diagram and textual description for ______ primary actor.<br>
-Summarize your other contributions. (Point out the other sections / parts that you group member were "most responsible" for.)<br>
+Point out/summarize the other sections/parts that you were "most responsible" for.<br>
 Oliver:<br> 
 Developed use cases including diagram and textual description for ______ primary actor.<br>
-Summarize your other contributions. (Point out the other sections / parts that you group member were "most responsible" for.)<br>
+Point out/summarize the other sections/parts that you were "most responsible" for.<br>
 Group:<br> 
 Revised overall system description paragraph.<br> 
 
