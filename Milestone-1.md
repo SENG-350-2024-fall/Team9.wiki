@@ -65,6 +65,7 @@ The Mr. ED system will serve patients who require medical attention. The system 
 | **Non-Functional (Optional)**               | NA.                                                                                                                              |
 | **Issues**                                  | Could the patient have avoided being directed to a GP or ED if they had been better paired with a different nurse on the hotline?| 
 
+# 3. General Practitioner Use Case
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
