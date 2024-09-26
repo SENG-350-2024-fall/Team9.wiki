@@ -218,14 +218,14 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Issues**                                  | What factors should the system consider when adjusting the wait room capacity (e.g., emergency cases)?                             |
 
 # 3. Contributions<br>
-Amir:<br>
+Amir Abdullahi:<br>
 Developed use cases including diagram and textual description for Hotline Nurse primary actor.<br> 
 Wrote system description for Emergency Department Manager.<br> Revised overall system description paragraph.<br> 
-Elior:<br> 
+Elior Desage:<br> 
 Developed use cases including diagram and textual description for Emergency Department Manager primary actor.<br>
 Wrote system description including emergency department, patient, hotline nurse and general practionner.<br>
-Justin:<br> 
+Justin Paetkau:<br> 
 Developed use cases including diagram and textual description for General Practitioner primary actor.<br>
 Contributed to the system description paragraph, writing the section on triage.<br>
-Oliver:<br> 
+Oliver Goodrum:<br> 
 Developed use cases including diagram and textual description for Patient primary actor.<br>
