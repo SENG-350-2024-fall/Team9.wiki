@@ -73,7 +73,6 @@ Oliver: Identify and model the use cases in a use case diagram.<br>
 Document use cases textually with [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf).<br> 
 We recommend using [PlantUML with GitHub Integration](https://github.com/jgraph/drawio-github).<br>
 [Assignment Info](https://bright.uvic.ca/d2l/lms/dropbox/user/folder_submit_files.d2l?db=171492&grpid=385768&isprv=0&bp=0&ou=360476).<br>
-Submission:<br> Submit your milestone on GitHub.<br>Important: also remember to submit your teamwork peer assessment form.<br>
 
 3. Contributions<br>
 Amir:<br>
@@ -90,3 +89,5 @@ Developed use cases including diagram and textual description for ______ primary
 Point out/summarize the other sections/parts that you were "most responsible" for.<br>
 Group:<br> 
 Revised overall system description paragraph.<br> 
+
+Submission:<br> Submit your milestone on GitHub.<br>Important: also remember to submit your teamwork peer assessment form.<br>
