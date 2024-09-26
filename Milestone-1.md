@@ -151,7 +151,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 ---
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 1. Manage waitlist                                                           |
+| **Use Case Identifier and Reference Number**| 1. Manage_Waitlist                                                           |
 | **Modification History**                    |  created 09/26/2024 - by Elior Desage        |
 | **Description**                             | Emergency Department Manager can manage the waitlist in the Mister Ed's system, adjusting patient priorities based on critical needs or schedule.                  |
 | **Actors**                                  | - **Emergency Department Manager(Primary)**: Medical Information System facilitating registration and queue management.<br>  - **Patients**: People seeking medical attention on the waitlist.                                                                |
