@@ -1,7 +1,8 @@
-1. System Description<br>
+# 1. System Description<br>
 The Mr. ED system will serve patients who require medical attention. The system will ask them to register their ailment and provide personal information. Based on registration data, the Mr. ED system will guide the patient through a "virtual triage" which will sort the patient’s health issue based on the current queue of patients in the area as well as the severity of the health issue for common symptoms. The system will then decide whether the patient needs emergency care, general practitioner care, over-the-counter medication or a nurse hotline call. If the patient needs to visit an ED, they will wait at home for their appointment according to the current wait time from the Mr. ED system. If the patient is not present for their given appointment time, the ED Manager, who is responsible for maintaining patient flow in the ED, may bump any absent patients off. Notifications will inform patients when they can visit the ED, update them on the progress of their condition's assessment, and provide guidance on any actions they should take. Since the needs of hospital departments fluctuate, accurately fulfilling the equipment, staffing and space requirements of the various medical units can be a complex task. Thus the Mr. ED system also has functionality that allows the ED Manager to view and track statistics of their ED. Then, in an autonomous feature, the ED Manager can have these statistics used to dynamically schedule staff and order hospital products based on demand. There will also be an option that allows for manual staff scheduling and product ordering per the preference of the ED Manager who can also review their department statistics through the Mr. ED system to guide their decisions.<br>
 
-2. Use Case Views<br>
+# 2. Use Case Views<br>
+# Hotline Nurse Actor
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/Nurse_Hotline_UseCaseDiagram.drawio.png)
 
 | **Field**                                   | **Description**                                                                                                                  |
@@ -65,7 +66,7 @@ The Mr. ED system will serve patients who require medical attention. The system 
 | **Non-Functional (Optional)**               | NA.                                                                                                                              |
 | **Issues**                                  | Could the patient have avoided being directed to a GP or ED if they had been better paired with a different nurse on the hotline?| 
 
-# 3. General Practitioner Use Case
+# General Practitioner Actor
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
