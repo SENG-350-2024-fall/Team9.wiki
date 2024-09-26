@@ -147,6 +147,7 @@ The Mr. ED system will serve patients who require medical attention. The system 
 
 
 # Emergency Department Manager<br>
+![Diagram Description] https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/ED_Manager_UseCaseDiagram.drawio.png
 ---
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
@@ -233,13 +234,13 @@ Amir:<br>
 Developed use cases including diagram and textual description for Hotline Nurse primary actor.<br> 
 Wrote system description for ED Manager.<br> 
 Elior:<br> 
-Developed use cases including diagram and textual description for ______ primary actor.<br>
+Developed use cases including diagram and textual description for Emergency Department Manager primary actor.<br>
 Point out/summarize the other sections/parts that you were "most responsible" for.<br>
 Justin:<br> 
-Developed use cases including diagram and textual description for ______ primary actor.<br>
+Developed use cases including diagram and textual description for General Practitioner primary actor.<br>
 Point out/summarize the other sections/parts that you were "most responsible" for.<br>
 Oliver:<br> 
-Developed use cases including diagram and textual description for ______ primary actor.<br>
+Developed use cases including diagram and textual description for Patient primary actor.<br>
 Point out/summarize the other sections/parts that you were "most responsible" for.<br>
 Group:<br> 
 Revised overall system description paragraph.<br> 
