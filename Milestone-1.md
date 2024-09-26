@@ -70,7 +70,7 @@ Elior: Identify the actors using the application.<br>
 Justin: Identify the actors using the application.<br>
 Oliver: Identify the actors using the application.<br>
 
-Identify and model the use cases in a use case diagram. Document use cases textually using [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf). (You should have at least as many use cases as you have group members. Otherwise, your system is likely too simple to get full marks.)
+Identify and model the use cases in a use case diagram. Document use cases textually using [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf). 
 
 We recommend using PlantUML with GitHub integration. https://github.com/jgraph/drawio-github
 
@@ -90,4 +90,5 @@ Point out/summarize the other sections/parts that you were "most responsible" fo
 Group:<br> 
 Revised overall system description paragraph.<br> 
 
+Submission:<br> Submit your milestone on GitHub.<br>Important: also remember to submit your teamwork peer assessment form.<br>
 Assignment Info: https://bright.uvic.ca/d2l/lms/dropbox/user/folder_submit_files.d2l?db=171492&grpid=385768&isprv=0&bp=0&ou=360476
