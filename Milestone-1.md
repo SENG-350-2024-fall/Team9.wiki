@@ -218,13 +218,6 @@ The Mr. ED system will serve patients who require medical attention. The system 
 | **Issues**                                  | What factors should the system consider when adjusting the wait room capacity (e.g., emergency cases)?                             |
 
 
-
-
-
-Elior: Identify and model the use cases in a use case diagram.<br>
-Justin: Identify and model the use cases in a use case diagram.<br>
-Oliver: Identify and model the use cases in a use case diagram.<br>
-
 Document use cases textually with [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf).<br> 
 We recommend using [PlantUML with GitHub Integration](https://github.com/jgraph/drawio-github).<br>
 [Assignment Info](https://bright.uvic.ca/d2l/lms/dropbox/user/folder_submit_files.d2l?db=171492&grpid=385768&isprv=0&bp=0&ou=360476).<br>
