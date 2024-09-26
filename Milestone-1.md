@@ -66,11 +66,11 @@ The Mr. ED system will serve patients who require medical attention. The system 
 | **Issues**                                  | Could the patient have avoided being directed to a GP or ED if they had been better paired with a different nurse on the hotline?| 
 
 
-Elior: Identify the actors using the application.<br>
-Justin: Identify the actors using the application.<br>
-Oliver: Identify the actors using the application.<br>
+Elior: Identify and model the use cases in a use case diagram.<br>
+Justin: Identify and model the use cases in a use case diagram.<br>
+Oliver: Identify and model the use cases in a use case diagram.<br>
 
-Identify and model the use cases in a use case diagram. Document use cases textually using [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf). 
+Document use cases textually using [this guideline and template (https://www.bredemeyer.com/pdf_files/use_case.pdf). 
 
 We recommend using PlantUML with GitHub integration. https://github.com/jgraph/drawio-github
 
