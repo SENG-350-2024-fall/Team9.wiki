@@ -242,7 +242,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. The user clicks on their account profile in the top right of the screen.<br> 2. They are presented with the log out button.<br> 3. They click on the log out button and they are now logged out of their account. |
 | **Variations (Optional)**                  | NA |
 | **Non-Functional (Optional)**              | - This should be intuitive for the user to ensure that the user does not log out accidently |
-| **Issues**                                 | 
+| **Issues**                                 | How will the system be different when the user is logged in compared to when they are not?
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
