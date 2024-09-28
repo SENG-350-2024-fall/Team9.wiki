@@ -240,7 +240,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Actors**                                  | - **Patient**: Person seeking medical attention. |
 | **Assumptions**                             | - The patient is currently logged in to the Mister ED system.|
 | **Steps**                                   | 1. The user clicks on their account profile in the top right of the screen.<br> 2. They are presented with the log out button.<br> 3. They click on the log out button and they are now logged out of their account. |
-| **Variations (Optional)**                  |  |
+| **Variations (Optional)**                  | NA |
 | **Non-Functional (Optional)**              | - This should be intuitive for the user to ensure that the user does not log out accidently |
 | **Issues**                                 | 
 
@@ -276,7 +276,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Actors**                                  | - **Patient**: Person seeking medical attention. |
 | **Assumptions**                             | - The patient has access to a mobile device or computer with Mister ED and a wifi connection.<br> - The patient has their GPS location turned on.|
 | **Steps**                                   | 1. The patient is on the Mister Ed homescreen and clicks on view nearby hospitals.<br> 2. They are taken to a map showing their location as well as all of the hospitals near their location.<br> 3. The user can then click on one of the hospitals to view the waitime as well as an estimation of how long it will take the patient to get to the hospital.|
-| **Variations (Optional)**                  |N/A |
+| **Variations (Optional)**                  |NA |
 | **Non-Functional (Optional)**              | - The system should be accurate showing the correct travel times.
 | **Issues**                                 | - Choosing a map to use for our system
 
@@ -288,7 +288,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Actors**                                  | - **Patient**: Person seeking medical attention. |
 | **Assumptions**                             | - The patient has access to a mobile device or computer with Mister ED and a wifi connection.<br>|
 | **Steps**                                   | 1. The patient is on the Mister Ed homescreen and clicks on virtual triage.<br> 2. The patient is prompted to enter their symptoms.<br> 3. Once the patient has entered their symptoms they then wait for the system to respond with what they should do next.
-| **Variations (Optional)**                  | N/A |
+| **Variations (Optional)**                  | NA |
 | **Non-Functional (Optional)**              | - The system should be quick as patients may need urgent attention.
 | **Issues**                                 | - Getting correct information about a patient symptoms.
 
