@@ -222,7 +222,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 17. Log In                                                          |
+| **Use Case Identifier and Reference Number**| 17. Log_In                                                          |
 | **Modification History**                    |  **history** created 2024/09/26 Oliver Goodrum.          |
 | **Description**                             | This use case allows the user to log in to their account where all of their medical information and medical history is stored.|
 | **Actors**                                  | - **Patient**: Person seeking medical attention. |
@@ -234,7 +234,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 18. Log Out                                                          |
+| **Use Case Identifier and Reference Number**| 18. Log_Out                                                          |
 | **Modification History**                    |  **history** created 2024/09/26 Oliver Goodrum.          |
 | **Description**                             | This use case allows the user to log out of their account where all of their medical information and medical history is stored.|
 | **Actors**                                  | - **Patient**: Person seeking medical attention. |
@@ -246,7 +246,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 19. Call Nurse Hotline                                                          |
+| **Use Case Identifier and Reference Number**| 19. Call_Nurse_Hotline                                                          |
 | **Modification History**                    |  **history** created 2024/09/26 Oliver Goodrum.          |
 | **Description**                             | This use case allows the patient to call the nurse hotline to get medical advice from a rgistered nurse.|
 | **Actors**                                  | - **Patient**: Person seeking medical attention.<br> - **Nurse**: A registered nurse employed to answer the nurse hotline|
@@ -258,7 +258,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 20. Create New Account                                                          |
+| **Use Case Identifier and Reference Number**| 20. Create_New_Account                                                          |
 | **Modification History**                    | **history** created 2024/09/26 Oliver Goodrum.          |
 | **Description**                             | This use case allows the patient to create their account where all of their medical information and medical history is stored.|
 | **Actors**                                  | - **Patient**: Person seeking medical attention. |
@@ -270,7 +270,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 21. View Nearby Hospital                                                          |
+| **Use Case Identifier and Reference Number**| 21. View_Nearby_Hospital                                                          |
 | **Modification History**                    | **history** created 2024/09/28 Oliver Goodrum.          |
 | **Description**                             | This use case allows the patient to view all the hospitals nearest to their location.|
 | **Actors**                                  | - **Patient**: Person seeking medical attention. |
@@ -282,7 +282,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 22. Register for Virtual Triage                                                          |
+| **Use Case Identifier and Reference Number**| 22. Register_for_Virtual_Triage                                                          |
 | **Modification History**                    | **history** created 2024/09/28 Oliver Goodrum.          |
 | **Description**                             | This use case allows the patient to register for the virtual triage.|
 | **Actors**                                  | - **Patient**: Person seeking medical attention. |
@@ -294,7 +294,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 23. View Virtual Triage Response                                                          |
+| **Use Case Identifier and Reference Number**| 23. View_Virtual_Triage_Response                                                          |
 | **Modification History**                    | **history** created 2024/09/28 Oliver Goodrum.          |
 | **Description**                             | This use case allows the patient to view the response from the system once they have registered for the virtual triage.|
 | **Actors**                                  | - **Patient**: Person seeking medical attention. |
@@ -306,7 +306,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 24. View Waitlist                                                      |
+| **Use Case Identifier and Reference Number**| 24. View_Waitlist                                                      |
 | **Modification History**                    | **history** created 2024/09/28 Oliver Goodrum.          |
 | **Description**                             | This use case allows the patient to view the hospital that they are in.|
 | **Actors**                                  | - **Patient**: Person seeking medical attention. |
