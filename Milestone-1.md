@@ -11,7 +11,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Modification History**                    | **history** created 9/19/24 Amir Abdullahi.                                                                                      |
 | **Description**                             | Nurses can use Mr. ED to view and respond to patients awaiting a call.                                                           |
 | **Actors**                                  | - Nurse (Primary)<br> - System (Mr. ED)<br> - Patient                                                                         |
-| **Assumptions**                             | The patient remains on the hotline until the Nurse responds to them.                                                             |
+| **Assumptions**                             | - The patient remains on the hotline until the Nurse responds to them                                                             |
 | **Steps**                                   | 1. Nurse selects "Hotline Waitlist" in Mr. ED app.<br> 2. Nurse selects a patient.<br> 3. Nurse responds to the patient.         |
 | **Variations (Optional)**                   | NA.                                                                                                                              |
 | **Non-Functional (Optional)**               | Nurses must be able to view patients waiting in a UI that is easily navigable and has a simple to read layout.                   |
@@ -23,7 +23,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Modification History**                    | **history** created 9/19/24 Amir Abdullahi.                                                                                      |
 | **Description**                             | Nurses can use Mr. ED to view summary of patient condition awaiting call.                                                        |
 | **Actors**                                  | - Nurse (Primary)<br> - System (Mr. ED)<br> - Patient                                                                         |
-| **Assumptions**                             | The patient provided a description of their condition to Mr. ED prior to getting on the hotline.                                 |
+| **Assumptions**                             | - The patient provided a description of their condition to Mr. ED prior to getting on the hotline                                 |
 | **Steps**                                   | 1. Nurse selects "Hotline Waitlist" in Mr. ED app.<br> 2. Nurse selects a patient.<br> 3. Nurse selects the patient's sumamry.   |
 | **Variations (Optional)**                   | NA.                                                                                                                              |
 | **Non-Functional (Optional)**               | Summary must be provided to nurse in a concise format that allows the nurse to quickly understand the patient's condition.       |
@@ -36,7 +36,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Modification History**                    | **history** created 9/19/24 Amir Abdullahi.                                                                                      |
 | **Description**                             | Nurses can use Mr. ED’s auto-log feature to generate a summary transcript of the patients call.                                  |
 | **Actors**                                  | - Nurse (Primary)<br> - System (Mr. ED)<br> - Patient                                                                         |
-| **Assumptions**                             | The auto-log feature can accurately transcribe most patient voices accross varying clarities, speeds and accents of voices.      |
+| **Assumptions**                             | - The auto-log feature can accurately transcribe most patient voices accross varying clarities, speeds and accents of voices      |
 | **Steps**                                   | 1. Nurse responds to the patient.<br> 2. Nurse toggles "Auto-Log" to "On".<br> 3. Nurse continues the call with the patient.     |
 | **Variations (Optional)**                   | #2. Nurse may toggle "Auto-Log" to "Off" if the patient does not want thier call transcribed.                                    |
 | **Non-Functional (Optional)**               | The transcriber's speech to text latency must be minimal and in the worst case the latency must be no more than 5 seconds.       |
@@ -48,7 +48,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Modification History**                    | **history** created 9/19/24 Amir Abdullahi.                                                                                      |
 | **Description**                             | Nurses can ask Mr. ED to send transcript of the patient’s call to the desired hospital and department.                           |
 | **Actors**                                  | - Nurse (Primary)<br> - System (Mr. ED)<br> - Patient<br> - Hospital                                                          |
-| **Assumptions**                             | A transcript of the patient's call actually exists and sending the transcript does not violate the patient's privacy.            |
+| **Assumptions**                             | - A transcript of the patient's call actually exists and sending the transcript does not violate the patient's privacy            |
 | **Steps**                                   | 1. Call ends.<br> 2. Nurse selects "Send Transcript to Hospital" and sends the transcript to the desired hospital and department.|
 | **Variations (Optional)**                   | #2. Nurse will not select "Send Transcript to Hospital" if there is no transcript or if the patient does not consent.            |
 | **Non-Functional (Optional)**               | Sending the transcript of the patient's call must be secure.                                                                     |
@@ -60,7 +60,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Modification History**                    | **history** created 9/19/24 Amir Abdullahi.                                                                                      |
 | **Description**                             | Nurses can ask Mr. ED to direct patient to a General Practitioner(GP) or ED if the call did not resolve the patient's condition. |
 | **Actors**                                  | - Nurse (Primary)<br> - System (Mr. ED)<br> - Patient                                                          |
-| **Assumptions**                             | The patient will follow the directions of the nurse to go to either a GP or ED after the call.                                   |
+| **Assumptions**                             | - The patient will follow the directions of the nurse to go to either a GP or ED after the call                                   |
 | **Steps**                                   | 1. Call ends.<br> 2. Nurse selects "Direct Patient"<br> 3. Nurse selects GP or ED based on the patient's need.                   |
 | **Variations (Optional)**                   | NA.                                                                                                                              |
 | **Non-Functional (Optional)**               | NA.                                                                                                                              |
