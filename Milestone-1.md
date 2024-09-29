@@ -186,7 +186,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Actors**                                  | - Emergency Department Manager (Primary)<br> - System (Mr. ED)<br> - On-call staff                                                                                  |
 | **Assumptions**                             | - The system has access to staff schedules and patient load projections.                                                             |
 | **Steps**                                   | 1. Emergency Department Manager selects "Auto-Schedule Shifts" in the system.<br> 2. The system generates shift schedules based on criteria.<br>      |
-| **Variations (Optional)**                   | Manager can manually adjust shift suggestions provided by the system.                                                              |
+| **Variations (Optional)**                   | #2. Manager can manually adjust shift suggestions provided by the system.                                                              |
 | **Non-Functional (Optional)**               | - The scheduling algorithm must consider staff preferences and regulations for shift lengths.                                         |
 | **Issues**                                  | - How will the system handle conflicts between patient needs and staff availability?                                                 |
 
