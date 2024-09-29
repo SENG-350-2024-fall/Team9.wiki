@@ -105,7 +105,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. The general practitioner performs neccasary tests to diagnose patient.<br>2. The general practitioner makes a diagnosis.<br>3. The general practitioner records the diagnosis in the Mr. ED System.|
 | **Variations (Optional)**                   | NA.                                                                                                                             |
 | **Non-Functional (Optional)**               | NA.                                                                                                                                |
-| **Issues**                                  | 1. Could their be misscommunication about symptoms due to Mr. ED medium largely transmitting through text?                                                                                                                                | 
+| **Issues**                                  | Could their be misscommunication about symptoms due to Mr. ED medium largely transmitting through text?                                                                                                                                | 
 
 
 | **Field**                                   | **Description**                                                                                                                 |
