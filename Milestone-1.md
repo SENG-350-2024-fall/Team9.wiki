@@ -72,7 +72,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 1. Patient_Approval_Practitioner <br>            
+| **Use Case Identifier and Reference Number**| 6. Patient_Approval_Practitioner <br>            
 | **Modification History**                    | **history** created 9/19/24 Justin Paetkau.                                                                                     |
 | **Description**                             | The general practitioner has to approve all appointments set up by Mister Ed. This is helpful to ensure the general practitioner has time in his schedule for all his appointments and nothing was mistakenly scheduled at a bad time as well. Additionally, it gives the general practitioner a chance to review the reason for the appointment to ensure it is valid and a mistake was not made by the Mister Ed System.                                                                                                                                |
 | **Actors**                                  | - General Practitioner (Primary)<br>- System (Mister Ed)<br>- Patient  |
@@ -84,7 +84,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 2. Patient_Appointment <br>                                                |
+| **Use Case Identifier and Reference Number**| 7. Patient_Appointment <br>                                                |
 | **Modification History**                    | **history** created 9/19/24 Justin Paetkau.                                                                                     |
 | **Description**                             | The general practitioner conducts an appointment with the patient regarding their health issues reported through the Mister Ed System.                                                                                                                                |
 | **Actors**                                  | - General Practitioner (Primary)<br>- System (Mister Ed)<br>- Patient                                                                                                                              |
@@ -97,7 +97,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 3. Patient_Diagnosis <br>                                  |
+| **Use Case Identifier and Reference Number**| 8. Patient_Diagnosis <br>                                  |
 | **Modification History**                    | **history** created 9/19/24 Justin Paetkau.                                                                                     |
 | **Description**                             | The general practitioner assesses the patient’s symptoms, performs necessary examinations, and makes a diagnosis based on the information gathered during the appointment and relevant medical history from the Mister Ed System.                                                                                                                                |
 | **Actors**                                  | - General Practitioner (Primary)<br>- System (Mister Ed)<br>- Patient                                                                                                                               |
@@ -110,7 +110,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 4. Practitioner_Override_ER <br>                                   |
+| **Use Case Identifier and Reference Number**| 9. Practitioner_Override_ER <br>                                   |
 | **Modification History**                    | **history** created 9/19/24 Justin Paetkau.                                                                                     |
 | **Description**                             | The general practitioner has the authority to override scheduled appointments and direct patients to the emergency room (ER) when their condition is deemed urgent or critical. This is in place to prevent a misientified emergency that the Mister Ed System may have missed.                                                                                                                               |
 | **Actors**                                  | - General Practitioner (Primary)<br>- System (Mister Ed)<br>- Patient                                                                                                                               |
@@ -122,7 +122,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 5. Practitioner_Prescription<br>                                   |
+| **Use Case Identifier and Reference Number**| 10. Practitioner_Prescription<br>                                   |
 | **Modification History**                    | **history** created 9/19/24 Justin Paetkau.                                                                                     |
 | **Description**                             | The general practitioner can write prescriptions directly within the Mister Ed System, which then relays the information to the designated pharmacy as well as the patient with all the necessary data.                                                                                                       |
 | **Actors**                                  | - General Practitioner (Primary)<br>- System (Mister Ed)<br>- Patient<br>- Pharmacy                                                                                                                              |
@@ -134,7 +134,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 6. Ed_Setup_Appointments_Practitioner <br>                                   |
+| **Use Case Identifier and Reference Number**| 11. Ed_Setup_Appointments_Practitioner <br>                                   |
 | **Modification History**                    | **history** created 9/19/24 Justin Paetkau.                                                                                     |
 | **Description**                             | The Mister Ed System has a semi-automated process for creating appointments for patients that need a general practioner within their area. The system must notify the general practitioner of the appointments set up within their schedule for thier final approval.                                                                                                                                |
 | **Actors**                                  | - General Practitioner (Primary)<br>- System (Mister Ed)<br>- Patient<br>- Pharmacy                                                                                                                              |
@@ -151,7 +151,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 ---
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 1. Manage_Waitlist                                                           |
+| **Use Case Identifier and Reference Number**| 12. Manage_Waitlist                                                           |
 | **Modification History**                    |  created 09/26/2024 - by Elior Desage        |
 | **Description**                             | Emergency Department Manager can manage the waitlist in the Mister Ed's system, adjusting patient priorities based on critical needs or schedule.                  |
 | **Actors**                                  | - **Emergency Department Manager(Primary)**: Medical Information System facilitating registration and queue management.<br>  - **Patients**: People seeking medical attention on the waitlist.                                                                |
@@ -165,7 +165,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                                                    |
 |---------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 2. Track_ED_Statistics                                                                                                             |
+| **Use Case Identifier and Reference Number**| 13. Track_ED_Statistics                                                                                                             |
 | **Modification History**                    | created 09/26/2024 - by Elior Desage .                                                                                        |
 | **Description**                             | Emergency Department Manager can use the system to track statistics such as average wait time, patient inflow/outflow, and staff workload.           |
 | **Actors**                                  | - Emergency Department Manager (Primary)<br> - System (Mister Ed's)<br> - Patient                                                                                    |
@@ -180,7 +180,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                                                    |
 |---------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 3. Auto_Schedule_Staff_Shifts                                                                                                      |
+| **Use Case Identifier and Reference Number**| 14. Auto_Schedule_Staff_Shifts                                                                                                      |
 | **Modification History**                    | created 09/26/2024 - by Elior Desage .                                                                                        |
 | **Description**                             | Emergency Department Manager uses an automated system feature to schedule staff shifts based on patient load and staff availability.                  |
 | **Actors**                                  | - Emergency Department Manager (Primary)<br> - System (Mister Ed's)<br> - On-call staff                                                                                  |
@@ -194,7 +194,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                                                    |
 |---------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 4. Reorganize_Patient_Appointments                                                                                                 |
+| **Use Case Identifier and Reference Number**| 15. Reorganize_Patient_Appointments                                                                                                 |
 | **Modification History**                    | created 09/26/2024 - by Elior Desage .                                                                                        |
 | **Description**                             | Emergency Department Manager can reorganize the waitlist when a patient is late to an appointment to ensure smooth flow of patients in the emergency department.        |
 | **Actors**                                  | - Emergency Department Manager (Primary)<br> - System (Mister Ed)<br> - Patient                                                                      |
@@ -207,7 +207,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                                                    |
 |---------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 5. Toggle_Wait_Room_Capacity                                                                                                       |
+| **Use Case Identifier and Reference Number**| 16. Toggle_Wait_Room_Capacity                                                                                                       |
 | **Modification History**                    | created 09/26/2024 - by Elior Desage .                                                                                        |
 | **Description**                             | Emergency Department Manager can adjust the capacity of the emergency department waiting room based on the average length of patient appointments.                     |
 | **Actors**                                  | - Emergency Department Manager (Primary)<br> - System (Mister Ed)<br> -Patient                                                                                    |
@@ -222,7 +222,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 1. Log In                                                          |
+| **Use Case Identifier and Reference Number**| 17. Log In                                                          |
 | **Modification History**                    |  created 2024/09/26 by Oliver Goodrum          |
 | **Description**                             | This use case allows the user to log in to their account where all of their medical information and medical history is stored.|
 | **Actors**                                  | - **Patient**: Person seeking medical attention. |
@@ -234,7 +234,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 2. Log Out                                                          |
+| **Use Case Identifier and Reference Number**| 18. Log Out                                                          |
 | **Modification History**                    |  created 2024/09/26 by Oliver Goodrum          |
 | **Description**                             | This use case allows the user to log out of their account where all of their medical information and medical history is stored.|
 | **Actors**                                  | - **Patient**: Person seeking medical attention. |
@@ -246,7 +246,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 3. Call Nurse Hotline                                                          |
+| **Use Case Identifier and Reference Number**| 19. Call Nurse Hotline                                                          |
 | **Modification History**                    |  created 2024/09/26 by Oliver Goodrum          |
 | **Description**                             | This use case allows the patient to call the nurse hotline to get medical advice from a rgistered nurse.|
 | **Actors**                                  | - **Patient**: Person seeking medical attention.<br> - **Nurse**: A registered nurse employed to answer the nurse hotline|
@@ -258,7 +258,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 4. Create New Account                                                          |
+| **Use Case Identifier and Reference Number**| 20. Create New Account                                                          |
 | **Modification History**                    | created 2024/09/26 by Oliver Goodrum          |
 | **Description**                             | This use case allows the patient to create their account where all of their medical information and medical history is stored.|
 | **Actors**                                  | - **Patient**: Person seeking medical attention. |
@@ -270,7 +270,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 5. View Nearby Hospital                                                          |
+| **Use Case Identifier and Reference Number**| 21. View Nearby Hospital                                                          |
 | **Modification History**                    | created 2024/09/28 by Oliver Goodrum          |
 | **Description**                             | This use case allows the patient to view all the hospitals nearest to their location.|
 | **Actors**                                  | - **Patient**: Person seeking medical attention. |
@@ -282,7 +282,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 6. Register for Virtual Triage                                                          |
+| **Use Case Identifier and Reference Number**| 22. Register for Virtual Triage                                                          |
 | **Modification History**                    | created 2024/09/28 by Oliver Goodrum          |
 | **Description**                             | This use case allows the patient to register for the virtual triage.|
 | **Actors**                                  | - **Patient**: Person seeking medical attention. |
@@ -294,7 +294,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 7. View Virtual Triage Response                                                          |
+| **Use Case Identifier and Reference Number**| 23. View Virtual Triage Response                                                          |
 | **Modification History**                    | created 2024/09/28 by Oliver Goodrum          |
 | **Description**                             | This use case allows the patient to view the response from the system once they have registered for the virtual triage.|
 | **Actors**                                  | - **Patient**: Person seeking medical attention. |
@@ -306,7 +306,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 8. View Waitlist                                                      |
+| **Use Case Identifier and Reference Number**| 24. View Waitlist                                                      |
 | **Modification History**                    | created 2024/09/28 by Oliver Goodrum          |
 | **Description**                             | This use case allows the patient to view the hospital that they are in.|
 | **Actors**                                  | - **Patient**: Person seeking medical attention. |
