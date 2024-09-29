@@ -15,7 +15,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. Nurse selects "Hotline Waitlist" in Mr. ED app.<br> 2. Nurse selects a patient.<br> 3. Nurse responds to the patient.         |
 | **Variations (Optional)**                   | NA.                                                                                                                              |
 | **Non-Functional (Optional)**               | - Nurses must be able to view patients waiting in a UI that is easily navigable and has a simple to read layout.                   |
-| **Issues**                                  | How will Mr. ED regulate the length of calls to ensure that all the patients are servered effectively?                           | 
+| **Issues**                                  | - How will Mr. ED regulate the length of calls to ensure that all the patients are servered effectively?                           | 
 
 | **Field**                                   | **Description**                                                                                                                  |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
@@ -27,7 +27,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. Nurse selects "Hotline Waitlist" in Mr. ED app.<br> 2. Nurse selects a patient.<br> 3. Nurse selects the patient's sumamry.   |
 | **Variations (Optional)**                   | NA.                                                                                                                              |
 | **Non-Functional (Optional)**               | - Summary must be provided to nurse in a concise format that allows the nurse to quickly understand the patient's condition.       |
-| **Issues**                                  | Will the summary of the patient's condition provide enough information for the nurse responding to the call?                     | 
+| **Issues**                                  | - Will the summary of the patient's condition provide enough information for the nurse responding to the call?                     | 
 
 
 | **Field**                                   | **Description**                                                                                                                  |
@@ -40,7 +40,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. Nurse responds to the patient.<br> 2. Nurse toggles "Auto-Log" to "On".<br> 3. Nurse continues the call with the patient.     |
 | **Variations (Optional)**                   | #2. Nurse may toggle "Auto-Log" to "Off" if the patient does not want thier call transcribed.                                    |
 | **Non-Functional (Optional)**               | - The transcriber's speech to text latency must be minimal and in the worst case the latency must be no more than 5 seconds.       |
-| **Issues**                                  | What will happen in cases where the auto-log feature can not effectively transcribe the conversation?                            | 
+| **Issues**                                  | - What will happen in cases where the auto-log feature can not effectively transcribe the conversation?                            | 
 
 | **Field**                                   | **Description**                                                                                                                  |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
@@ -52,7 +52,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. Call ends.<br> 2. Nurse selects "Send Transcript to Hospital" and sends the transcript to the desired hospital and department.|
 | **Variations (Optional)**                   | #2. Nurse will not select "Send Transcript to Hospital" if there is no transcript or if the patient does not consent.            |
 | **Non-Functional (Optional)**               | - Sending the transcript of the patient's call must be secure.                                                                     |
-| **Issues**                                  | Will the nurse have to further revise the transcript if it has too much irrelevant info before sending it to the hospital?       |
+| **Issues**                                  | - Will the nurse have to further revise the transcript if it has too much irrelevant info before sending it to the hospital?       |
 
 | **Field**                                   | **Description**                                                                                                                  |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
@@ -64,7 +64,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. Call ends.<br> 2. Nurse selects "Direct Patient"<br> 3. Nurse selects GP or ED based on the patient's need.                   |
 | **Variations (Optional)**                   | NA.                                                                                                                              |
 | **Non-Functional (Optional)**               | NA.                                                                                                                              |
-| **Issues**                                  | Could the patient have avoided being directed to a GP or ED if they had been better paired with a different nurse on the hotline?| 
+| **Issues**                                  | - Could the patient have avoided being directed to a GP or ED if they had been better paired with a different nurse on the hotline?| 
 
 # General Practitioner Actor
 
@@ -80,7 +80,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. General practitioner reviews appointments set up by the Mr. ED System.<br>2. General practitioner approves apointments.                                                                                                                               |
 | **Variations (Optional)**                   | #2. Don't require approvals, and instead assume if nothing is done it is approved.                                                                                                                             |
 | **Non-Functional (Optional)**               | NA.                                                                                                                                |
-| **Issues**                                  | Could the Mr. ED system bog down general practitioners with extra work related to rescheduling and reviewing appointments if it is unreliable?                                                                                                                                | 
+| **Issues**                                  | - Could the Mr. ED system bog down general practitioners with extra work related to rescheduling and reviewing appointments if it is unreliable?                                                                                                                                | 
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
@@ -92,7 +92,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. Patient arrives for appointment.<br>2. General practitioner conducts appointment.                                                                                                                                |
 | **Variations (Optional)**                   | NA.                                                                                                                             |
 | **Non-Functional (Optional)**               | NA.                                                                                                                                |
-| **Issues**                                  | Could their be challanges with communication for the patient to arrive on time based on communication through the Mr. ED System?                                                                                                                                | 
+| **Issues**                                  | - Could their be challanges with communication for the patient to arrive on time based on communication through the Mr. ED System?                                                                                                                                | 
 
 
 | **Field**                                   | **Description**                                                                                                                 |
@@ -105,7 +105,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. The general practitioner performs neccasary tests to diagnose patient.<br>2. The general practitioner makes a diagnosis.<br>3. The general practitioner records the diagnosis in the Mr. ED System.|
 | **Variations (Optional)**                   | NA.                                                                                                                             |
 | **Non-Functional (Optional)**               | NA.                                                                                                                                |
-| **Issues**                                  | Could their be misscommunication about symptoms due to Mr. ED medium largely transmitting through text?                                                                                                                                | 
+| **Issues**                                  | - Could their be misscommunication about symptoms due to Mr. ED medium largely transmitting through text?                                                                                                                                | 
 
 
 | **Field**                                   | **Description**                                                                                                                 |
@@ -118,7 +118,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. General practitioner reviews appointments set up by Mr. ED System.<br>2. During the evaluation the general practitioner realizes that the symptoms point towards a potentially urgent health issue.<br>3. General practitioner sends the patient straight to the ER through the Mr. ED System.                                                                                                                               |
 | **Variations (Optional)**                   | NA.                                                                                                                             |
 | **Non-Functional (Optional)**               | - Communication after overriding to the ER should be fast and contacting the patient should be persistent.<br>- Override requests should be logged for review to identify errors the Mr. ED System made.|
-| **Issues**                                  | Could this system overun the ER with false alarms based on insufficient data being communicated via the Mr. ED System?                                                                                                                                | 
+| **Issues**                                  | - Could this system overun the ER with false alarms based on insufficient data being communicated via the Mr. ED System?                                                                                                                                | 
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
@@ -130,7 +130,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. General practitioner enters prescription details into the Mr. ED System.<br>2. The Mr. ED System processes the entry, for any potential conflicts or errors.<br>3. The Mr. ED System emails the prescription information to both the pharmacy and patient.                                                                                                                             |
 | **Variations (Optional)**                   | NA.                                                                                                                             |
 | **Non-Functional (Optional)**               | - The prescription data must be securely transmitted to maintain patient confidentiality.                                                                                                                                |
-| **Issues**                                  | Could their be potential privacy concerns with transmitting the prescription information?                                                                                                                                | 
+| **Issues**                                  | - Could their be potential privacy concerns with transmitting the prescription information?                                                                                                                                | 
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
@@ -142,7 +142,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. Mr. ED System asseses that the symptoms of the patient require a general practitioner.<br>2. Mr. ED System sets an appointment time with a general practitioner.                                                                                                                                |
 | **Variations (Optional)**                   | NA.                                                                                                                             |
 | **Non-Functional (Optional)**               | - Data security must be managed with the transmistion to the general practitioner.                                                                                                                                |
-| **Issues**                                  | How will the general practitioner's office manage appointments being set through the office directly and the Mr. ED system simultaneously?                                                                                                                                | 
+| **Issues**                                  | - How will the general practitioner's office manage appointments being set through the office directly and the Mr. ED system simultaneously?                                                                                                                                | 
 
 
 
@@ -173,7 +173,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. Emergency Department Manager selects "Emergency Department Statistics" from the menu.<br> 2. The system displays various statistics related to Emergency Department operations.<br>    |
 | **Variations (Optional)**                   | Emergency Department Manager can filter statistics by time period or patient type.                                                                   |
 | **Non-Functional (Optional)**               | - The data should be presented in easy-to-read charts and tables for quick decision-making.                                           |
-| **Issues**                                  | How often should data be updated, and what sources are used to gather this data?            |
+| **Issues**                                  | - How often should data be updated, and what sources are used to gather this data?            |
 
 ---
 
@@ -188,7 +188,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. Emergency Department Manager selects "Auto-Schedule Shifts" in the system.<br> 2. The system generates shift schedules based on criteria.<br>      |
 | **Variations (Optional)**                   | Manager can manually adjust shift suggestions provided by the system.                                                              |
 | **Non-Functional (Optional)**               | - The scheduling algorithm must consider staff preferences and regulations for shift lengths.                                         |
-| **Issues**                                  | How will the system handle conflicts between patient needs and staff availability?                                                 |
+| **Issues**                                  | - How will the system handle conflicts between patient needs and staff availability?                                                 |
 
 ---
 
@@ -202,7 +202,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. Emergency Department Manager is alerted of a late patient.<br> 2. Emergency Department  Manager selects "Reorganize Appointments".<br> 3. System adjusts waitlist.<br>|
 | **Variations (Optional)**                   | The system could provide suggestions on patient flow adjustments.                                                                  |
 | **Non-Functional (Optional)**               | - Updates must occur quickly to avoid patient backlog in the emergency department.                                                                     |
-| **Issues**                                  | How will the system prioritize reorganization when multiple patients are late?                                                     |
+| **Issues**                                  | - How will the system prioritize reorganization when multiple patients are late?                                                     |
 ---
 
 | **Field**                                   | **Description**                                                                                                                    |
@@ -215,7 +215,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. Emergency Department Manager selects "Toggle Wait Room Capacity".<br> 2. The system adjusts capacity based on manager input.<br>                   |
 | **Variations (Optional)**                   | NA.                                                                                                                                |
 | **Non-Functional (Optional)**               | - Adjustments should take into account current and projected patient inflow.                                                          |
-| **Issues**                                  | What factors should the system consider when adjusting the wait room capacity (e.g., emergency cases)?                             |
+| **Issues**                                  | - What factors should the system consider when adjusting the wait room capacity (e.g., emergency cases)?                             |
 
 # Patient Actor
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/PatientUseCaseDiagram.drawio.png)
@@ -242,7 +242,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Steps**                                   | 1. The user clicks on their account profile in the top right of the screen.<br> 2. They are presented with the log out button.<br> 3. They click on the log out button and they are now logged out of their account. |
 | **Variations (Optional)**                  | NA |
 | **Non-Functional (Optional)**              | - This should be intuitive for the user to ensure that the user does not log out accidently. |
-| **Issues**                                 | How will the system be different when the user is logged in compared to when they are not?
+| **Issues**                                 | - How will the system be different when the user is logged in compared to when they are not?
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
