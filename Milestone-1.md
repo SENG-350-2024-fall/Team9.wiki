@@ -169,7 +169,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Modification History**                    | **history** created 09/26/2024 - Elior Desage.                                                                                        |
 | **Description**                             | Emergency Department Manager can use the system to track statistics such as average wait time, patient inflow/outflow, and staff workload.           |
 | **Actors**                                  | - Emergency Department Manager (Primary)<br> - System (Mr. ED)<br> - Patient                                                                                    |
-| **Assumptions**                             | Emergency Department Manager requires up-to-date statistics to improve emergency department performance.                                                              |
+| **Assumptions**                             | - Emergency Department Manager requires up-to-date statistics to improve emergency department performance.                                                              |
 | **Steps**                                   | 1. Emergency Department Manager selects "Emergency Department Statistics" from the menu.<br> 2. The system displays various statistics related to Emergency Department operations.<br>    |
 | **Variations (Optional)**                   | Emergency Department Manager can filter statistics by time period or patient type.                                                                   |
 | **Non-Functional (Optional)**               | - The data should be presented in easy-to-read charts and tables for quick decision-making.                                           |
@@ -184,7 +184,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Modification History**                    | **history** created 09/26/2024 - Elior Desage.                                                                                        |
 | **Description**                             | Emergency Department Manager uses an automated system feature to schedule staff shifts based on patient load and staff availability.                  |
 | **Actors**                                  | - Emergency Department Manager (Primary)<br> - System (Mr. ED)<br> - On-call staff                                                                                  |
-| **Assumptions**                             | The system has access to staff schedules and patient load projections.                                                             |
+| **Assumptions**                             | - The system has access to staff schedules and patient load projections.                                                             |
 | **Steps**                                   | 1. Emergency Department Manager selects "Auto-Schedule Shifts" in the system.<br> 2. The system generates shift schedules based on criteria.<br>      |
 | **Variations (Optional)**                   | Manager can manually adjust shift suggestions provided by the system.                                                              |
 | **Non-Functional (Optional)**               | - The scheduling algorithm must consider staff preferences and regulations for shift lengths.                                         |
@@ -198,7 +198,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Modification History**                    | **history** created 09/26/2024 - Elior Desage.                                                                                        |
 | **Description**                             | Emergency Department Manager can reorganize the waitlist when a patient is late to an appointment to ensure smooth flow of patients in the emergency department.        |
 | **Actors**                                  | - Emergency Department Manager (Primary)<br> - System (Mr. ED)<br> - Patient                                                                      |
-| **Assumptions**                             | Patients might be late for their scheduled appointments, and the manager has the authority to adjust the schedule.                 |
+| **Assumptions**                             | - Patients might be late for their scheduled appointments, and the manager has the authority to adjust the schedule.                 |
 | **Steps**                                   | 1. Emergency Department Manager is alerted of a late patient.<br> 2. Emergency Department  Manager selects "Reorganize Appointments".<br> 3. System adjusts waitlist.<br>|
 | **Variations (Optional)**                   | The system could provide suggestions on patient flow adjustments.                                                                  |
 | **Non-Functional (Optional)**               | - Updates must occur quickly to avoid patient backlog in the emergency department.                                                                     |
@@ -211,7 +211,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Modification History**                    | **history** created 09/26/2024 - Elior Desage.                                                                                        |
 | **Description**                             | Emergency Department Manager can adjust the capacity of the emergency department waiting room based on the average length of patient appointments.                     |
 | **Actors**                                  | - Emergency Department Manager (Primary)<br> - System (Mr. ED)<br> -Patient                                                                                    |
-| **Assumptions**                             | Emergency Department Manager needs flexibility in adjusting room capacity to manage patient flow effectively.                                        |
+| **Assumptions**                             | - Emergency Department Manager needs flexibility in adjusting room capacity to manage patient flow effectively.                                        |
 | **Steps**                                   | 1. Emergency Department Manager selects "Toggle Wait Room Capacity".<br> 2. The system adjusts capacity based on manager input.<br>                   |
 | **Variations (Optional)**                   | NA.                                                                                                                                |
 | **Non-Functional (Optional)**               | - Adjustments should take into account current and projected patient inflow.                                                          |
