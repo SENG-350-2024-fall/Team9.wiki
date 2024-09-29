@@ -134,7 +134,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 | **Field**                                   | **Description**                                                                                                                 |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| **Use Case Identifier and Reference Number**| 11. Ed_Setup_Appointments_Practitioner <br>                                   |
+| **Use Case Identifier and Reference Number**| 11. ED_Setup_Appointments_Practitioner <br>                                   |
 | **Modification History**                    | **history** created 9/19/24 Justin Paetkau.                                                                                     |
 | **Description**                             | The Mr. ED System has a semi-automated process for creating appointments for patients that need a general practioner within their area. The system must notify the general practitioner of the appointments set up within their schedule for thier final approval.                                                                                                                                |
 | **Actors**                                  | - General Practitioner (Primary)<br>- System (Mr. ED)<br>- Patient<br>- Pharmacy                                                                                                                              |
