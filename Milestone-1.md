@@ -249,7 +249,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Use Case Identifier and Reference Number**| 19. Call_Nurse_Hotline                                                          |
 | **Modification History**                    |  **history** created 2024/09/26 Oliver Goodrum.          |
 | **Description**                             | This use case allows the patient to call the nurse hotline to get medical advice from a rgistered nurse.|
-| **Actors**                                  | - Patient (Primary)<br> - **Nurse**: A registered nurse employed to answer the nurse hotline|
+| **Actors**                                  | - Patient (Primary)<br> - Hotline Nurse|
 | **Assumptions**                             | - The patient has access to a mobile device or computer with Mr. ED.<br> - The patient starts on the Mr. ED homepage. |
 | **Steps**                                   | 1. The patient clicks on the nurse hotline tab from the homepage.<br> 2. On the nurse hotline tab there is a button that says "Call Nurse Hotline" that the patient will click on.<br> 3. The patient is put into the nurse hotline waitlist and waits until a nurse is availible.<br> 4. Now that a nurse is availible the patients call is answered.<br> 5. The patient talks with the nurse about his symptoms and the nurse helps them with what they should do next.<br> 6. Once the patient and nurse are done talking then either the patient or nurse can end the call.|
 | **Variations (Optional)**                  | - If the patient does not want to use a wifi connection to call the nurse hotline then they can call using their cell service.|
@@ -261,7 +261,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Use Case Identifier and Reference Number**| 20. Create_New_Account                                                          |
 | **Modification History**                    | **history** created 2024/09/26 Oliver Goodrum.          |
 | **Description**                             | This use case allows the patient to create their account where all of their medical information and medical history is stored.|
-| **Actors**                                  | - **Patient**: Person seeking medical attention. |
+| **Actors**                                  | - Patient (Primary) |
 | **Assumptions**                             | - The patient has access to a mobile device or computer with Mr. ED and a wifi connection.<br>|
 | **Steps**                                   | 1. The patient is on the Mr. ED homescreen and clicks on create new account.<br> 2. The patient enters the username and password that they would like for their account.<br> 3. The patient enters all of their medical information and medical history to add to their account.<br> 4. Now that all of the patients information is entered they can click on the button that says "Create Account" and their account will be created, they will logged in, and they will be on the hompage.|
 | **Variations (Optional)**                  | - If the username that the patient enters is already taken then the Mr. ED system will prompt them to change their username.|
@@ -273,7 +273,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Use Case Identifier and Reference Number**| 21. View_Nearby_Hospital                                                          |
 | **Modification History**                    | **history** created 2024/09/28 Oliver Goodrum.          |
 | **Description**                             | This use case allows the patient to view all the hospitals nearest to their location.|
-| **Actors**                                  | - **Patient**: Person seeking medical attention. |
+| **Actors**                                  | - Patient (Primary) |
 | **Assumptions**                             | - The patient has access to a mobile device or computer with Mr. ED and a wifi connection.<br> - The patient has their GPS location turned on.|
 | **Steps**                                   | 1. The patient is on the Mr. ED homescreen and clicks on view nearby hospitals.<br> 2. They are taken to a map showing their location as well as all of the hospitals near their location.<br> 3. The user can then click on one of the hospitals to view the waitime as well as an estimation of how long it will take the patient to get to the hospital.|
 | **Variations (Optional)**                  |NA |
@@ -285,7 +285,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Use Case Identifier and Reference Number**| 22. Register_for_Virtual_Triage                                                          |
 | **Modification History**                    | **history** created 2024/09/28 Oliver Goodrum.          |
 | **Description**                             | This use case allows the patient to register for the virtual triage.|
-| **Actors**                                  | - **Patient**: Person seeking medical attention. |
+| **Actors**                                  | - Patient (Primary) |
 | **Assumptions**                             | - The patient has access to a mobile device or computer with Mr. ED and a wifi connection.<br>|
 | **Steps**                                   | 1. The patient is on the Mr. ED homescreen and clicks on virtual triage.<br> 2. The patient is prompted to enter their symptoms.<br> 3. Once the patient has entered their symptoms they then wait for the system to respond with what they should do next.
 | **Variations (Optional)**                  | NA |
@@ -297,7 +297,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Use Case Identifier and Reference Number**| 23. View_Virtual_Triage_Response                                                          |
 | **Modification History**                    | **history** created 2024/09/28 Oliver Goodrum.          |
 | **Description**                             | This use case allows the patient to view the response from the system once they have registered for the virtual triage.|
-| **Actors**                                  | - **Patient**: Person seeking medical attention. |
+| **Actors**                                  | - Patient (Primary) |
 | **Assumptions**                             | - The patient has access to a mobile device or computer with Mr. ED and a wifi connection.<br> - The patient has already entered their symptoms and completed the virtual traige registration.|
 | **Steps**                                   | 1. The patient is in the Mr. ED system and receives a noitification at the top of their screen that they can click on.<br> 2. The patient clicks on the notification.<br> 3. The patient is then taken to a page with options for what they should do next. Each option lists positives and negatives. Additionally, the options are ranked by what the system thinks is best based on the pateints symptoms and medical history.
 | **Variations (Optional)**                  | - If the system reccomends that the patient should go to the hospital then they are able to register for the hospital waitlist. |
@@ -309,7 +309,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Use Case Identifier and Reference Number**| 24. View_Waitlist                                                      |
 | **Modification History**                    | **history** created 2024/09/28 Oliver Goodrum.          |
 | **Description**                             | This use case allows the patient to view the hospital that they are in.|
-| **Actors**                                  | - **Patient**: Person seeking medical attention. |
+| **Actors**                                  | - Patient (Primary) |
 | **Assumptions**                             | - The patient has access to a mobile device or computer with Mr. ED and a wifi connection.<br> - The patient is on an ER waitlist for a hospital.|
 | **Steps**                                   | 1. The patient is on the Mr. ED homescreen and clicks on waitlist.<br> 2. The patient can see where they are in the waitlist, such as how many people are ahead of them and the estimated time that it will take until they are helped.
 | **Variations (Optional)**                  | - When the patient has clicked on the waitlist they can then choose to leave the waitlist if they decide they do not want to be seen by the doctor anymore. |
