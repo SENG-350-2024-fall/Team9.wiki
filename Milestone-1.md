@@ -171,7 +171,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Actors**                                  | - Emergency Department Manager (Primary)<br> - System (Mr. ED)<br> - Patient                                                                                    |
 | **Assumptions**                             | - Emergency Department Manager requires up-to-date statistics to improve emergency department performance.                                                              |
 | **Steps**                                   | 1. Emergency Department Manager selects "Emergency Department Statistics" from the menu.<br> 2. The system displays various statistics related to Emergency Department operations.<br>    |
-| **Variations (Optional)**                   | Emergency Department Manager can filter statistics by time period or patient type.                                                                   |
+| **Variations (Optional)**                   | #2. Emergency Department Manager can filter statistics by time period or patient type.                                                                   |
 | **Non-Functional (Optional)**               | - The data should be presented in easy-to-read charts and tables for quick decision-making.                                           |
 | **Issues**                                  | - How often should data be updated, and what sources are used to gather this data?            |
 
