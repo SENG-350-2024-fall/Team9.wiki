@@ -14,7 +14,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Assumptions**                             | - The patient remains on the hotline until the Nurse responds to them.                                                             |
 | **Steps**                                   | 1. Nurse selects "Hotline Waitlist" in Mr. ED app.<br> 2. Nurse selects a patient.<br> 3. Nurse responds to the patient.         |
 | **Variations (Optional)**                   | NA.                                                                                                                              |
-| **Non-Functional (Optional)**               | Nurses must be able to view patients waiting in a UI that is easily navigable and has a simple to read layout.                   |
+| **Non-Functional (Optional)**               | - Nurses must be able to view patients waiting in a UI that is easily navigable and has a simple to read layout.                   |
 | **Issues**                                  | How will Mr. ED regulate the length of calls to ensure that all the patients are servered effectively?                           | 
 
 | **Field**                                   | **Description**                                                                                                                  |
@@ -26,7 +26,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Assumptions**                             | - The patient provided a description of their condition to Mr. ED prior to getting on the hotline.                                 |
 | **Steps**                                   | 1. Nurse selects "Hotline Waitlist" in Mr. ED app.<br> 2. Nurse selects a patient.<br> 3. Nurse selects the patient's sumamry.   |
 | **Variations (Optional)**                   | NA.                                                                                                                              |
-| **Non-Functional (Optional)**               | Summary must be provided to nurse in a concise format that allows the nurse to quickly understand the patient's condition.       |
+| **Non-Functional (Optional)**               | - Summary must be provided to nurse in a concise format that allows the nurse to quickly understand the patient's condition.       |
 | **Issues**                                  | Will the summary of the patient's condition provide enough information for the nurse responding to the call?                     | 
 
 
@@ -39,7 +39,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Assumptions**                             | - The auto-log feature can accurately transcribe most patient voices accross varying clarities, speeds and accents of voices.      |
 | **Steps**                                   | 1. Nurse responds to the patient.<br> 2. Nurse toggles "Auto-Log" to "On".<br> 3. Nurse continues the call with the patient.     |
 | **Variations (Optional)**                   | #2. Nurse may toggle "Auto-Log" to "Off" if the patient does not want thier call transcribed.                                    |
-| **Non-Functional (Optional)**               | The transcriber's speech to text latency must be minimal and in the worst case the latency must be no more than 5 seconds.       |
+| **Non-Functional (Optional)**               | - The transcriber's speech to text latency must be minimal and in the worst case the latency must be no more than 5 seconds.       |
 | **Issues**                                  | What will happen in cases where the auto-log feature can not effectively transcribe the conversation?                            | 
 
 | **Field**                                   | **Description**                                                                                                                  |
@@ -51,7 +51,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Assumptions**                             | - A transcript of the patient's call actually exists and sending the transcript does not violate the patient's privacy.            |
 | **Steps**                                   | 1. Call ends.<br> 2. Nurse selects "Send Transcript to Hospital" and sends the transcript to the desired hospital and department.|
 | **Variations (Optional)**                   | #2. Nurse will not select "Send Transcript to Hospital" if there is no transcript or if the patient does not consent.            |
-| **Non-Functional (Optional)**               | Sending the transcript of the patient's call must be secure.                                                                     |
+| **Non-Functional (Optional)**               | - Sending the transcript of the patient's call must be secure.                                                                     |
 | **Issues**                                  | Will the nurse have to further revise the transcript if it has too much irrelevant info before sending it to the hospital?       |
 
 | **Field**                                   | **Description**                                                                                                                  |
@@ -158,7 +158,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Assumptions**                             | - Emergency Department Manager has access to the waitlist and the authority to adjust it.<br> - Emergency Department has up-to-date information on capacity and wait times.                                  |
 | **Steps**                                   | 1. Emergency Department Manager selects "Manage Waitlist" in the system.<br> 2. Emergency Department Manager adjusts patient priorities or removes patients.                                  |
 | **Variations (Optional)**                  | NA.                                                               |
-| **Non-Functional (Optional)**              | Changes should be reflected in real-time and notify staff of updates to patient orders.                                          |
+| **Non-Functional (Optional)**              | - Changes should be reflected in real-time and notify staff of updates to patient orders.                                          |
 | **Issues**                                 | - Handling last-minute changes in Emergency Department capacity (e.g., sudden influx of emergency cases).<br> - Ensuring accurate and timely updates for Emergency Department wait times and treatment time.     |
 
 ---
@@ -172,7 +172,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Assumptions**                             | Emergency Department Manager requires up-to-date statistics to improve emergency department performance.                                                              |
 | **Steps**                                   | 1. Emergency Department Manager selects "Emergency Department Statistics" from the menu.<br> 2. The system displays various statistics related to Emergency Department operations.<br>    |
 | **Variations (Optional)**                   | Emergency Department Manager can filter statistics by time period or patient type.                                                                   |
-| **Non-Functional (Optional)**               | The data should be presented in easy-to-read charts and tables for quick decision-making.                                           |
+| **Non-Functional (Optional)**               | - The data should be presented in easy-to-read charts and tables for quick decision-making.                                           |
 | **Issues**                                  | How often should data be updated, and what sources are used to gather this data?            |
 
 ---
@@ -187,7 +187,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Assumptions**                             | The system has access to staff schedules and patient load projections.                                                             |
 | **Steps**                                   | 1. Emergency Department Manager selects "Auto-Schedule Shifts" in the system.<br> 2. The system generates shift schedules based on criteria.<br>      |
 | **Variations (Optional)**                   | Manager can manually adjust shift suggestions provided by the system.                                                              |
-| **Non-Functional (Optional)**               | The scheduling algorithm must consider staff preferences and regulations for shift lengths.                                         |
+| **Non-Functional (Optional)**               | - The scheduling algorithm must consider staff preferences and regulations for shift lengths.                                         |
 | **Issues**                                  | How will the system handle conflicts between patient needs and staff availability?                                                 |
 
 ---
@@ -201,7 +201,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Assumptions**                             | Patients might be late for their scheduled appointments, and the manager has the authority to adjust the schedule.                 |
 | **Steps**                                   | 1. Emergency Department Manager is alerted of a late patient.<br> 2. Emergency Department  Manager selects "Reorganize Appointments".<br> 3. System adjusts waitlist.<br>|
 | **Variations (Optional)**                   | The system could provide suggestions on patient flow adjustments.                                                                  |
-| **Non-Functional (Optional)**               | Updates must occur quickly to avoid patient backlog in the emergency department.                                                                     |
+| **Non-Functional (Optional)**               | - Updates must occur quickly to avoid patient backlog in the emergency department.                                                                     |
 | **Issues**                                  | How will the system prioritize reorganization when multiple patients are late?                                                     |
 ---
 
@@ -214,7 +214,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Assumptions**                             | Emergency Department Manager needs flexibility in adjusting room capacity to manage patient flow effectively.                                        |
 | **Steps**                                   | 1. Emergency Department Manager selects "Toggle Wait Room Capacity".<br> 2. The system adjusts capacity based on manager input.<br>                   |
 | **Variations (Optional)**                   | NA.                                                                                                                                |
-| **Non-Functional (Optional)**               | Adjustments should take into account current and projected patient inflow.                                                          |
+| **Non-Functional (Optional)**               | - Adjustments should take into account current and projected patient inflow.                                                          |
 | **Issues**                                  | What factors should the system consider when adjusting the wait room capacity (e.g., emergency cases)?                             |
 
 # Patient Actor
@@ -241,7 +241,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Assumptions**                             | - The patient is currently logged in to the Mr. ED system.|
 | **Steps**                                   | 1. The user clicks on their account profile in the top right of the screen.<br> 2. They are presented with the log out button.<br> 3. They click on the log out button and they are now logged out of their account. |
 | **Variations (Optional)**                  | NA |
-| **Non-Functional (Optional)**              | - This should be intuitive for the user to ensure that the user does not log out accidently |
+| **Non-Functional (Optional)**              | - This should be intuitive for the user to ensure that the user does not log out accidently. |
 | **Issues**                                 | How will the system be different when the user is logged in compared to when they are not?
 
 | **Field**                                   | **Description**                                                                                          |
