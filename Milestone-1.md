@@ -210,7 +210,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Use Case Identifier and Reference Number**| 16. Toggle_Wait_Room_Capacity                                                                                                       |
 | **Modification History**                    | **history** created 09/26/2024 Elior Desage.                                                                                        |
 | **Description**                             | Emergency Department Manager can adjust the capacity of the emergency department waiting room based on the average length of patient appointments.                     |
-| **Actors**                                  | - Emergency Department Manager (Primary)<br> - System (Mr. ED)<br> -Patient                                                                                    |
+| **Actors**                                  | - Emergency Department Manager (Primary)<br> - System (Mr. ED)<br> - Patient                                                                                    |
 | **Assumptions**                             | - Emergency Department Manager needs flexibility in adjusting room capacity to manage patient flow effectively.                                        |
 | **Steps**                                   | 1. Emergency Department Manager selects "Toggle Wait Room Capacity".<br> 2. The system adjusts capacity based on manager input.<br>                   |
 | **Variations (Optional)**                   | NA.                                                                                                                                |
@@ -225,7 +225,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Use Case Identifier and Reference Number**| 17. Log_In                                                          |
 | **Modification History**                    |  **history** created 2024/09/26 Oliver Goodrum.          |
 | **Description**                             | This use case allows the user to log in to their account where all of their medical information and medical history is stored.|
-| **Actors**                                  | - **Patient**: Person seeking medical attention. |
+| **Actors**                                  | - Patient (Primary) |
 | **Assumptions**                             | - The patient has access to a mobile device or computer with Mr. ED and a wifi connection.<br> - The patient already has a Mr. ED account.|
 | **Steps**                                   | 1. The user clicks on the log in button on the Mr. ED System.<br> 2. The user is presented with two text boxes and two buttons. One text box says username and the other says password, and one button says log in and the other says create an account.<br> 3. The user enters their username into the username text box and their password into the password text box.<br> 4. The user presses the log in button and is taken to the homepage. |
 | **Variations (Optional)**                  | - If the user enters an invalid password or username into the text boxes when they press on the login button, then text will show up on screen saying "Invalid username and/or password". Additionally the text boxes will be cleared and the user will be able to re-enter their username and password as normal. |
@@ -237,7 +237,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Use Case Identifier and Reference Number**| 18. Log_Out                                                          |
 | **Modification History**                    |  **history** created 2024/09/26 Oliver Goodrum.          |
 | **Description**                             | This use case allows the user to log out of their account where all of their medical information and medical history is stored.|
-| **Actors**                                  | - **Patient**: Person seeking medical attention. |
+| **Actors**                                  | - Patient (Primary) |
 | **Assumptions**                             | - The patient is currently logged in to the Mr. ED system.|
 | **Steps**                                   | 1. The user clicks on their account profile in the top right of the screen.<br> 2. They are presented with the log out button.<br> 3. They click on the log out button and they are now logged out of their account. |
 | **Variations (Optional)**                  | NA |
@@ -249,7 +249,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Use Case Identifier and Reference Number**| 19. Call_Nurse_Hotline                                                          |
 | **Modification History**                    |  **history** created 2024/09/26 Oliver Goodrum.          |
 | **Description**                             | This use case allows the patient to call the nurse hotline to get medical advice from a rgistered nurse.|
-| **Actors**                                  | - **Patient**: Person seeking medical attention.<br> - **Nurse**: A registered nurse employed to answer the nurse hotline|
+| **Actors**                                  | - Patient (Primary)<br> - **Nurse**: A registered nurse employed to answer the nurse hotline|
 | **Assumptions**                             | - The patient has access to a mobile device or computer with Mr. ED.<br> - The patient starts on the Mr. ED homepage. |
 | **Steps**                                   | 1. The patient clicks on the nurse hotline tab from the homepage.<br> 2. On the nurse hotline tab there is a button that says "Call Nurse Hotline" that the patient will click on.<br> 3. The patient is put into the nurse hotline waitlist and waits until a nurse is availible.<br> 4. Now that a nurse is availible the patients call is answered.<br> 5. The patient talks with the nurse about his symptoms and the nurse helps them with what they should do next.<br> 6. Once the patient and nurse are done talking then either the patient or nurse can end the call.|
 | **Variations (Optional)**                  | - If the patient does not want to use a wifi connection to call the nurse hotline then they can call using their cell service.|
