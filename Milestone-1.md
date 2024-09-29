@@ -200,7 +200,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Actors**                                  | - Emergency Department Manager (Primary)<br> - System (Mr. ED)<br> - Patient                                                                      |
 | **Assumptions**                             | - Patients might be late for their scheduled appointments, and the manager has the authority to adjust the schedule.                 |
 | **Steps**                                   | 1. Emergency Department Manager is alerted of a late patient.<br> 2. Emergency Department  Manager selects "Reorganize Appointments".<br> 3. System adjusts waitlist.<br>|
-| **Variations (Optional)**                   | The system could provide suggestions on patient flow adjustments.                                                                  |
+| **Variations (Optional)**                   | NA.                                                                  |
 | **Non-Functional (Optional)**               | - Updates must occur quickly to avoid patient backlog in the emergency department.                                                                     |
 | **Issues**                                  | - How will the system prioritize reorganization when multiple patients are late?                                                     |
 ---
