@@ -264,7 +264,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Actors**                                  | - Patient (Primary) |
 | **Assumptions**                             | - The patient has access to a mobile device or computer with Mr. ED and a wifi connection.<br>|
 | **Steps**                                   | 1. The patient is on the Mr. ED homescreen and clicks on create new account.<br> 2. The patient enters the username and password that they would like for their account.<br> 3. The patient enters all of their medical information and medical history to add to their account.<br> 4. Now that all of the patients information is entered they can click on the button that says "Create Account" and their account will be created, they will logged in, and they will be on the hompage.|
-| **Variations (Optional)**                  | - If the username that the patient enters is already taken then the Mr. ED system will prompt them to change their username.|
+| **Variations (Optional)**                  | #2. If the username that the patient enters is already taken then the Mr. ED system will prompt them to change their username.|
 | **Non-Functional (Optional)**              | - The system must be secure and force users to make good passwords.
 | **Issues**                                 | - Storing the usernames and passwords on a secure database.
 
