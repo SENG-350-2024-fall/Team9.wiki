@@ -312,7 +312,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Actors**                                  | - Patient (Primary) |
 | **Assumptions**                             | - The patient has access to a mobile device or computer with Mr. ED and a wifi connection.<br> - The patient is on an ER waitlist for a hospital.|
 | **Steps**                                   | 1. The patient is on the Mr. ED homescreen and clicks on waitlist.<br> 2. The patient can see where they are in the waitlist, such as how many people are ahead of them and the estimated time that it will take until they are helped.
-| **Variations (Optional)**                  | - When the patient has clicked on the waitlist they can then choose to leave the waitlist if they decide they do not want to be seen by the doctor anymore. |
+| **Variations (Optional)**                  | #2. When the patient has clicked on the waitlist they can then choose to leave the waitlist if they decide they do not want to be seen by the doctor anymore. |
 | **Non-Functional (Optional)**              | - The system should have accurate wait times so that the patients are satisfied and not waiting longer than they expected to wait.
 | **Issues**                                 | - Getting correct wait times can be tricky as we do not know the length of time that it will take to treat each patient.
 
