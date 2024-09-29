@@ -300,7 +300,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Actors**                                  | - Patient (Primary) |
 | **Assumptions**                             | - The patient has access to a mobile device or computer with Mr. ED and a wifi connection.<br> - The patient has already entered their symptoms and completed the virtual traige registration.|
 | **Steps**                                   | 1. The patient is in the Mr. ED system and receives a noitification at the top of their screen that they can click on.<br> 2. The patient clicks on the notification.<br> 3. The patient is then taken to a page with options for what they should do next. Each option lists positives and negatives. Additionally, the options are ranked by what the system thinks is best based on the pateints symptoms and medical history.
-| **Variations (Optional)**                  | - If the system reccomends that the patient should go to the hospital then they are able to register for the hospital waitlist. |
+| **Variations (Optional)**                  | #3. If the system reccomends that the patient should go to the hospital then they are able to register for the hospital waitlist. |
 | **Non-Functional (Optional)**              | - The system should be quick as patients may need urgent attention.
 | **Issues**                                 | - How to rank all the options given to the patient.
 
