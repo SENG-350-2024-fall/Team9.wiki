@@ -252,7 +252,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Actors**                                  | - Patient (Primary)<br> - Hotline Nurse|
 | **Assumptions**                             | - The patient has access to a mobile device or computer with Mr. ED.<br> - The patient starts on the Mr. ED homepage. |
 | **Steps**                                   | 1. The patient clicks on the nurse hotline tab from the homepage.<br> 2. On the nurse hotline tab there is a button that says "Call Nurse Hotline" that the patient will click on.<br> 3. The patient is put into the nurse hotline waitlist and waits until a nurse is availible.<br> 4. Now that a nurse is availible the patients call is answered.<br> 5. The patient talks with the nurse about his symptoms and the nurse helps them with what they should do next.<br> 6. Once the patient and nurse are done talking then either the patient or nurse can end the call.|
-| **Variations (Optional)**                  | - If the patient does not want to use a wifi connection to call the nurse hotline then they can call using their cell service.|
+| **Variations (Optional)**                  | NA.|
 | **Non-Functional (Optional)**              | - The call must be secure not allowing anyone other than the nurse and patient to hear the call.|
 | **Issues**                                 | - The patient could try to make the call to the nurse hotline with a poor wifi or cell connection.
 
