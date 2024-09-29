@@ -154,7 +154,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Use Case Identifier and Reference Number**| 12. Manage_Waitlist                                                           |
 | **Modification History**                    |  **history** created 09/26/2024 - Elior Desage        |
 | **Description**                             | Emergency Department Manager can manage the waitlist in the Mr. ED system, adjusting patient priorities based on critical needs or schedule.                  |
-| **Actors**                                  | - **Emergency Department Manager(Primary)**: Medical Information System facilitating registration and queue management.<br>  - **Patients**: People seeking medical attention on the waitlist.                                                                |
+| **Actors**                                  | - Emergency Department Manager (Primary)<br> - System (Mr. ED)<br> - Patient                                                                                    |
 | **Assumptions**                             | - Emergency Department Manager has access to the waitlist and the authority to adjust it.<br> - Emergency Department has up-to-date information on capacity and wait times.                                  |
 | **Steps**                                   | 1. Emergency Department Manager selects "Manage Waitlist" in the system.<br> 2. Emergency Department Manager adjusts patient priorities or removes patients.                                  |
 | **Variations (Optional)**                  | NA.                                                               |
