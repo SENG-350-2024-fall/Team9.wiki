@@ -218,7 +218,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Issues**                                  | - What factors should the system consider when adjusting the wait room capacity (e.g., emergency cases)?                             |
 
 # Patient Actor
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/PatientUseCaseDiagram.drawio.png)
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone1/PatientUseCaseDiagram.drawio.png)
 
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
