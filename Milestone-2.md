@@ -1,5 +1,7 @@
-1. Construct incrementally
-
+1. Incremental Construction
+a. Milestone 2
+b. Milestone 3
+c. Milestone 4
 
 2. Class Diagram
 
