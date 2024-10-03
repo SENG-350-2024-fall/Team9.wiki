@@ -18,8 +18,8 @@
 
 8. Entity Relationship Diagram - Elior
 
-9. Component Diagram - Justin
+9. Component Diagram
 
-10. Deployment Diagram
+10. Deployment Diagram - Justin
 
 11. Contributions
