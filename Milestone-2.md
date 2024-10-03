@@ -6,7 +6,7 @@
 
 2. Class Diagram - Amir
 
-3. Collaboration Diagram 
+3. Collaboration Diagram - Justin
 
 4. Sequence Diagrams(group a)
 
@@ -18,7 +18,7 @@
 
 8. Entity Relationship Diagram - Elior
 
-9. Component Diagram - Justin
+9. Component Diagram
 
 10. Deployment Diagram
 
