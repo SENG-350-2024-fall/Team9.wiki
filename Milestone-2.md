@@ -1,20 +1,18 @@
 1. Incremental Construction
 
-a. Milestone 2
-
-b. Milestone 3
-
-c. Milestone 4
+* Milestone 2
+* Milestone 3
+* Milestone 4
 
 2. Class Diagram
 
 3. Collaboration Diagram
 
-4. Sequence Diagrams
+4. Sequence Diagrams(group a)
 
-5. Activity Diagram
+5. Activity Diagram(group a)
 
-6. State Machine Diagrams
+6. State Machine Diagrams (group a)
 
 7. Data Flow Diagrams
 
