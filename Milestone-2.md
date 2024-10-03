@@ -4,7 +4,7 @@
 * Milestone 3
 * Milestone 4
 
-2. Class Diagram
+2. Class Diagram - Amir
 
 3. Collaboration Diagram
 
