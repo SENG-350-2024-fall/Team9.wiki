@@ -4,7 +4,7 @@
 * Milestone 3
 * Milestone 4
 
-2. Class Diagram - Amir<br>
+# 2. Class Diagram - Amir<br>
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2ClassDiagram.drawio.png)
 
 3. Collaboration Diagram - Justin
