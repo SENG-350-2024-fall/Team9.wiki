@@ -6,6 +6,7 @@
 
 # 2. Class Diagram - Amir<br>
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2ClassDiagram.drawio.png)
+In the Class Diagram for the Mr. ED system ... .<br>
 
 3. Collaboration Diagram - Justin
 
