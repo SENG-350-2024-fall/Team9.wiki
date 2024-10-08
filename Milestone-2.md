@@ -20,7 +20,7 @@ In the Class Diagram for the Mr. ED system ... .<br>
 
 8. Entity Relationship Diagram - Elior
 
-9. Component Diagram
+9. Component Diagram - Justin
 
 10. Deployment Diagram - Justin
 
