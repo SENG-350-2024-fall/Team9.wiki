@@ -3,7 +3,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 # 2. Use Case Views<br>
 # Hotline Nurse Actor
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/Nurse_Hotline_UseCaseDiagram.drawio.png)
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M1/Nurse_Hotline_UseCaseDiagram.drawio.png)
 
 | **Field**                                   | **Description**                                                                                                                  |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
