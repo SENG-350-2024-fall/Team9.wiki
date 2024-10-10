@@ -1,6 +1,6 @@
 1. Incremental Construction
 
-* Milestone 2
+* Milestone 2 - We will be using Java
 * Milestone 3
 * Milestone 4
 
