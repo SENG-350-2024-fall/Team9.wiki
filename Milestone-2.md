@@ -25,7 +25,12 @@ The second patient sequence diagram outlines the more complex procedures in the 
 
 Patient 1:
 
-7. Data Flow Diagrams - Oliver
+# 7. Data Flow Diagrams - Oliver
+## 7.1 Context Level Data Flow Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/DFDContextLevel.drawio.png)<br>
+
+## 7.2 Level 0 Data Flow Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/DFDLevel0.drawio.png)<br>
 
 8. Entity Relationship Diagram - Elior
 
