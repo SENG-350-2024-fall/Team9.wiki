@@ -17,7 +17,7 @@ In the Class Diagram for the Mr. ED system, the Hotline Nurses interact with the
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/P1_SequenceDiagram.drawio.png)<br>
 The first patient sequence diagram, outlines the most basic patient process. The patient creates an account if they does not already have an account, they login and then they view ED wait times in the Mr. ED HospitalWaitTimesGUI. Viewing the wait times here in the GUI means the patient can avoid a trip to the hospital and a long wait in the ER when not necessary.<br>   
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/P2_SequenceDiagram.drawio.png)<br>
-The second patient sequence diagram outlines the more advanced processes in the Mr. ED system mainly, the virtual triaging functions.<br>  
+The second patient sequence diagram outlines the more complex procedures in the Mr. ED system, thus focusing on the virtual triaging functions.<br>
 5. Activity Diagram(group a)
 
 6. State Machine Diagrams (group a)
