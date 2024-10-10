@@ -14,8 +14,10 @@ In the Class Diagram for the Mr. ED system, the Hotline Nurses interact with the
 # 4. Sequence Diagrams(group a)
 ## 4.1 Hotline Nurse Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/Nurse_Hotline_SequenceDiagram.drawio.png)<br>
-## 4.2 Emergency Department Manager Sequence Diagram
+## 4.2 Emergency Department Manager(EDM) Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/ED_Manager_SequenceDiagram.drawio.png)<br>
+The EDM's behavior consists mainly of one step activities where they either toggle a toggle-switch or adjust a slider and resume their previous activity. This is shown in the diagram above where the EDM starts in the StatisticsGUI and uses the current and past statistics to determine how they 
+adjust wait room capacity, reprioritize the waitlist or schedule staff. After the EDM makes each change, the EDM returns to the StatisticsGUI allowing the EDM to view the effects on their emergency department. 
 ## 4.3 General Practitioner(GP) Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/GP_SequenceDiagram.drawio.png)<br>
 This diagram concentrates on the main behavior of the GP. In our system, this behavior consists of accepting appointments from Mr. ED, seeing the patient to address their condition and administering a prescription if the patient requires. The diagram also shows the odd case where the GP must override an appointment from Mr. ED and instruct Mr. ED that the patient should receive more immediate attention in an ER. 
