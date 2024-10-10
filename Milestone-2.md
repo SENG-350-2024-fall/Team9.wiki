@@ -12,6 +12,7 @@ In the Class Diagram for the Mr. ED system, the Hotline Nurses interact with the
 
 # 4. Sequence Diagrams(group a)
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/Nurse_Hotline_SequenceDiagram.drawio.png)<br>
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/ED_Manager_SequenceDiagram.drawio.png)
 5. Activity Diagram(group a)
 
 6. State Machine Diagrams (group a)
