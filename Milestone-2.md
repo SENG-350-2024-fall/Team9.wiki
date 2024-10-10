@@ -1,6 +1,6 @@
 1. Incremental Construction
 
-* Milestone 2 - We will be coding in Java?
+* Milestone 2 - By this milestone we will have implemented functionality for all the methods in the ED Manager and General Practitioner methods. We will be coding these methods in Java? 
 * Milestone 3
 * Milestone 4
 
