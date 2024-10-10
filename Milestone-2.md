@@ -11,7 +11,7 @@ In the Class Diagram for the Mr. ED system, the Hotline Nurses interact with the
 
 3. Collaboration Diagram - Justin
 
-# 4. Sequence Diagrams(group a)
+# 4. Sequence Models (group a)
 ## 4.1 Hotline Nurse(HN) Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/Nurse_Hotline_SequenceDiagram.drawio.png)<br>
 The diagram for the HN outlines the main sequence for the HN of responding to a patient call, logging the patient call if the patient desires then directing the patient after the call and sending the log transcript to the relevant hospital representative. Additionally, the HN can follow a subsequence in this diagram where the HN can view a summary of what a patient in the waitlist wishes to call about. Having the ability to view call summaries provides benefits such as letting each HN decide if they want to respond to a call or leave that call for a more appropriately qualified HN.   
@@ -32,8 +32,6 @@ The second patient sequence diagram outlines the more complex procedures in the 
 5. Activity Diagram(group a) - Justin 
 
 6. State Machine Diagrams (group a) - Elior & Oliver
-
-Patient 1:
 
 # 7. Data Flow Diagrams - Oliver
 ## 7.1 Context Level Data Flow Diagram
