@@ -3,7 +3,7 @@
 * Milestone 2 - In this milestone we will implement functionality representing the entirety of the ED Manager and General Practitioner classes. We will code these implementations in Java? 
 * Milestone 3 - In this milestone, we will link together the existing class implementations of the ED Manager and General Practitioner and combine them with code for the Hotline Nurse, Patient and System classes. The team will also discuss the feasibility of implementing 100% of the features and determine which functionality we may omit from the final system due to the impracticality of coding these items.
 * Milestone 4 - By this milestone we target to have refined and implemented the full feasible functionality of the system. 
-* Pre Milestone Report - In the milestone, we ...
+* Pre Milestone 2 Report - In the milestone, we ...
 
 # 2. Class Diagram - Amir<br>
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/Mister_ED_ClassDiagram.drawio.png)<br>
