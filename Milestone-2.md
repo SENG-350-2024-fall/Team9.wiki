@@ -50,3 +50,10 @@ The second patient sequence diagram outlines the more complex procedures in the 
 10. Deployment Diagram - Justin
 
 11. Contributions
+Amir Abdullahi:<br>
+Created class diagram for the entire Mr. ED system with textual description. Created sequence diagrams for all the primary actors with textual description. Drafted incremental implementation plan for coding and construction of the software.<br>    
+Elior Desage:<br> 
+
+Justin Paetkau:<br> 
+
+Oliver Goodrum:<br> 
