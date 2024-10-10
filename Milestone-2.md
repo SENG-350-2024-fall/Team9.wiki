@@ -12,8 +12,9 @@ In the Class Diagram for the Mr. ED system, the Hotline Nurses interact with the
 3. Collaboration Diagram - Justin
 
 # 4. Sequence Diagrams(group a)
-## 4.1 Hotline Nurse Sequence Diagram
+## 4.1 Hotline Nurse(HN) Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/Nurse_Hotline_SequenceDiagram.drawio.png)<br>
+The diagram for the HN outlines the main sequence for the HN of responding to a patient call, logging the patient call if the patient desires then directing the patient after the call and sending the log transcript to the appropriate hospital representative. 
 ## 4.2 Emergency Department Manager(EDM) Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/ED_Manager_SequenceDiagram.drawio.png)<br>
 The EDM's behavior consists mainly of one step activities where they either toggle a toggle-switch or adjust a slider and resume their previous activity. This is shown in the diagram above where the EDM starts in the StatisticsGUI and uses the current and past statistics to determine how they 
