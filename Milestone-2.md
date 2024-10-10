@@ -29,10 +29,9 @@ The first patient sequence diagram, outlines the most basic patient process. The
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/P2_SequenceDiagram.drawio.png)<br>
 The second patient sequence diagram outlines the more complex procedures in the Mr. ED system, thus focusing on the virtual triaging functions.<br>
 
-5. Activity Diagram(group a)
+5. Activity Diagram(group a) - Justin 
 
-6. State Machine Diagrams (group a)
-
+6. State Machine Diagrams (group a) - Elior & Oliver
 
 Patient 1:
 
