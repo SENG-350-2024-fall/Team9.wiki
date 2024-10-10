@@ -22,6 +22,9 @@ The second patient sequence diagram outlines the more complex procedures in the 
 
 6. State Machine Diagrams (group a)
 
+
+Patient 1:
+
 7. Data Flow Diagrams - Oliver
 
 8. Entity Relationship Diagram - Elior
