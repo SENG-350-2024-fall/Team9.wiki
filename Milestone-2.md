@@ -34,8 +34,10 @@ The second patient sequence diagram outlines the more complex procedures in the 
 
 5. Activity Diagram(group a) - Justin 
 
-6. State Machine Diagrams (group a) - Elior & Oliver
-![Diagram Description] (https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/elior_diagrams_images/ED_Manager_SMD.drawio.png)
+6. State Machine Diagrams - Elior & Oliver<br>
+
+#6.2 Emergency Department Manager State Machine Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/elior_diagrams_images/ED_Manager_SMD.drawio.png)
 
 # 7. Data Flow Diagrams - Oliver
 ## 7.1 Context Level Data Flow Diagram
