@@ -49,7 +49,7 @@ The second patient sequence diagram outlines the more complex procedures in the 
 ## 7.2 Level 0 Data Flow Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/DFDLevel0.drawio.png)<br>
 
-8. Entity Relationship Diagram - Elior
+# 8. Entity Relationship Diagram
 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/elior_diagrams_images/ERD.drawio.png)
 
