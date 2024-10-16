@@ -53,7 +53,9 @@ The second patient sequence diagram outlines the more complex procedures in the 
 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/elior_diagrams_images/ERD.drawio.png)
 
-The primary keys are highlighted in blue
+The diagram illustrates the flow of patient information and decision-making in the Mr. ED system, which directs patients to the appropriate healthcare services based on their condition. Patients provide personal details such as name, injury, contact info, and appointment time, which the system processes. The attributes that represent primary keys are highlighted in blue: the contact info and appointment time for the Patient entity, and the prescription for medication provided by the General Practitioner.
+
+Based on the system's evaluation of the patient's condition, it either sends the patient to a General Practitioner for non-emergency care or places them in Emergency Department (ED) triage, managed by the Emergency Department Manager. The ED Manager tracks Emergency Department Availability and ensures patients are appropriately triaged based on resource availability and condition severity. For unusual cases, the system connects the patient to a hotline nurse for further evaluation. For non-emergency cases, the general practitioner provides a prescription for medication (a primary key) and updates the system with patient information. This diagram shows how the Mr. ED system integrates patient care, using available resources and triaging based on need.
 
 9. Component Diagram - Justin
 
