@@ -65,7 +65,7 @@ Based on the system's evaluation of the patient's condition, it either sends the
 ## Amir Abdullahi
 Created class diagram for the entire Mr. ED system with textual description. Created sequence diagrams for all the primary actors with textual description. Drafted incremental implementation plan for coding and construction of the software.<br>    
 ## Elior Desage
-My name is Elior, I contributed some things, I did a great job! 
+Created the state machine diagrams on the emergency department manager and the basic patient diagram. I also created the entity relationship diagram to represent the overall workings of the system.
 ## Justin Paetkau:<br> 
 My name is Justin , I contributed some things, I did a great job! 
 ## Oliver Goodrum:<br> 
