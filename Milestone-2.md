@@ -51,6 +51,10 @@ The second patient sequence diagram outlines the more complex procedures in the 
 
 8. Entity Relationship Diagram - Elior
 
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/elior_diagrams_images/ERD.drawio.png)
+
+The primary keys are highlighted in blue
+
 9. Component Diagram - Justin
 
 10. Deployment Diagram - Justin
