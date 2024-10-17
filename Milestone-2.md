@@ -93,4 +93,4 @@ Created the state machine diagrams on the emergency department manager and the b
 ## Justin Paetkau:<br> 
 My name is Justin , I contributed some things, I did a great job! 
 ## Oliver Goodrum:<br> 
-My name is Oliver, I contributed some things, I did a great job! 
+Created all of the data flow diagrams. Additionally, created the state machine diagram for the hotline nurse, General Practitioner, and the complex patient. 
