@@ -36,8 +36,14 @@ The second patient sequence diagram outlines the more complex procedures in the 
 
 # 6. State Machine Diagrams - Elior & Oliver<br>
 
+## 6.1 Hotline Nurse State Machine Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/HotlineNurseDiagram.drawio.png)
+
 ## 6.2 Emergency Department Manager State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/elior_diagrams_images/ED_Manager_SMD.drawio.png)
+
+## 6.3 General Practioner State Machine Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/GeneralPractitionerStateDiagram.drawio.png)
 
 ## 6.4 Patient Basic State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/elior_diagrams_images/PatienLogin_SMD.drawio.png)
