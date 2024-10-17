@@ -102,7 +102,7 @@ The Deployment Diagram covers the three machines interacting with each other thr
 
 # 11. Contributions
 ## Amir Abdullahi
-Created class diagram for the entire Mr. ED system with textual description. Created sequence diagrams for all the primary actors with textual description. Drafted incremental implementation plan for coding and construction of the software.<br>    
+Created class diagram for the entire Mr. ED system with textual description. Created sequence diagrams for all the primary actors with textual description. Drafted incremental implementation plan for coding and construction of the software. Coded, ED Mananger class. <br>    
 ## Elior Desage
 Created the state machine diagrams on the emergency department manager and the basic patient diagram. I also created the entity relationship diagram to represent the overall workings of the system.
 ## Justin Paetkau:<br> 
