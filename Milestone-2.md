@@ -50,7 +50,7 @@ The Swimlane Diagram shows how the client, Mister Ed and the hospital interact t
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/GeneralPractitionerStateDiagram.drawio.png)
 
 ## 6.4 Patient Basic State Machine Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/elior_diagrams_images/PatienLogin_SMD.drawio.png)
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/drawio_pngs/PatienLogin_SMD.drawio.png)
 
 ## 6.5 Patient Complex Statemachine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/PatientStateDiagram.drawio.png)
