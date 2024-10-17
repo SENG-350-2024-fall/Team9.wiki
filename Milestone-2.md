@@ -4,7 +4,7 @@ In this milestone we will implement code representing the structure of all the p
 ## Milestone 3
 In this milestone, we will link together the existing primary actor classes and introduce code so these classes exhibit some basic functionality by producing meaningful command line output. We will also begin implementing the Mr. ED System class. The team will also discuss the feasibility of implementing 100% of the features and determine which functionality we may omit from the final system due to the impracticality of coding these items.
 ## Milestone 4
-By this milestone we target to have refined and implemented the full feasible functionality of the system. 
+By this milestone we target to have refined and implemented the full feasible functionality of the Mr. ED System. 
 ## Pre Milestone 2 Report
 In Milestone 2, we completed ...
 
