@@ -65,19 +65,24 @@ The context level data flow diagram shows the highest level of how data moves fr
 The level 0 data flow diagram is one level deeper than the context level diagram. We are now showing the many parts of the system and how data flows not only from the actors to the system, but also how data flows between different parts of the system. The system is split up into five parts. The first part being the nurse hotline where lots of data flows from and to the nurse as they will be the ones manning the nurse hotline. Additionally, stuff like the patient information and symptoms will flow into the nurse hotline as it will help the nurses asses the patients. The second part of the system is the virtual triage. Here the patient will send the data about their and an assessment will be made about where the patient should go next and the patients information will be sent accordingly.
 
 ## 7.3 Level 1 Nurse Hotline Data Flow Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDNurseHotline.drawio.png)
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDNurseHotline.drawio.png)<br>
+The level 1 nurse hotline data flow diagram has three processes. The first one being the assign patient to nurse which will pair one patient and one nurse together. Once this happens the process will give the patient and nurse informationn to the create call process where the nurse and the patient will be added to a call. Additionally, the patient symptoms will be sent to the nurse through the receive symptoms process so that the nurse can make assesments based on the patients symptoms.
 
 ## 7.4 Level 1 Virtual Triage Data Flow Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDVirtualTriage.drawio.png)
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDVirtualTriage.drawio.png)<br>
+Initially in the virtual triage data flow diagram the patient sends their symptoms to the receive patient symptoms process. From that process the patient symptoms are sent to both the process patent symptoms and store patient symptoms process. In process patient symptoms an assessment is made about the patient symptoms and what the patient should do next and is this is sent to the patient. The store patient symptoms process simply sends the pateints symptoms to the symptoms database.
 
 ## 7.5 Level 1 Emergency Rooms Data Flow Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDEmergencyRooms.drawio.png)
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDEmergencyRooms.drawio.png)<br>
+The emergency rooms level 1 data flow diagram has 5 processes, the first being add patient to waitlist which simply takes in a patient and their symptoms and then adds them to the waitlist. Change waitlist will take in the waitlist edits from the emergency room manager and adds them to the waitlist. Calculate ER statistics will take in the waitlist and its history to make some calculations about the wailist and the relevant statistics will be sent to the ER manager and the waitimes will be sent to the patient if requested. Give medical attention simply removes the first person in line from the waitlist and then gives them medical attention. Give hospital locations takes the in the hospital information and gives the hospital locations to the patient upon request.
 
 ## 7.6 Level 1 Patient Accounts Data Flow Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDPatientAccounts.drawio.png)
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDPatientAccounts.drawio.png)<br>
+For the level 1 patients accounts data flow diagram recieve patient information takes in the medical history of the patient then sends it to add to patient database to send to the database. Access patient database gets patient information from the patient database and then sends it to the correct place whether that be the virtual triage, nurse hotline, or GP appointment.
 
 ## 7.7 Level 1 GP Appointments Data Flow Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDGPAppointments.drawio.png)
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDGPAppointments.drawio.png)<br>
+The level 1 GP apointments data flow diagram has the first process assign patient to GP which will pair one patient with a GP and once the accepts the GP and patient information will be sent to create appointment. In create appointment both the GP and the patient are added to the appointment. Once the appointment is completed then the diagnose patient process takes the diagnosis from the GP and then gives it to the patient.
 
 # 8. Entity Relationship Model
 
