@@ -44,15 +44,15 @@ The Swimlane Diagram shows how the client, Mister Ed and the hospital interact t
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/HotlineNurseStateDiagram.drawio.png)
 
 ## 6.2 Emergency Department Manager Statemachine Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/drawio_pngs/ED_Manager_SMD.drawio.png)
-The EDM's behavior consists mainly of one step activities where they either toggle a toggle-switch or adjust a slider and resume their previous activity. This is shown in the diagram above where the EDM starts in the StatisticsGUI and uses the current and past statistics to determine how they adjust wait room capacity, reprioritize the waitlist or schedule staff. After the EDM makes each change, the EDM returns to the StatisticsGUI allowing the EDM to view the immediate effects on their emergency department.
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/drawio_pngs/ED_Manager_SMD.drawio.png)<br>
+The EDM's behavior consists mainly of one step activities where they either toggle a toggle-switch or adjust a slider and resume their previous activity. This is shown in the diagram above where the EDM starts in the StatisticsGUI and uses the current and past statistics to determine how they adjust wait room capacity, reprioritize the waitlist or schedule staff. After the EDM makes each change, the EDM returns to the StatisticsGUI allowing the EDM to view the immediate effects on their emergency department.<br>
 
 ## 6.3 General Practioner Statemachine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/GeneralPractitionerStateDiagram.drawio.png)
 
 ## 6.4 Patient Basic State Machine Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/drawio_pngs/PatienLogin_SMD.drawio.png)
-The first patient sequence diagram, outlines the most basic patient process. The patient creates an account if they does not already have an account, they login and then they view ED wait times in the Mr. ED HospitalWaitTimesGUI. Viewing the wait times here in the GUI means the patient can avoid a trip to the hospital and a long wait in the ER when not necessary.
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/drawio_pngs/PatienLogin_SMD.drawio.png)<br>
+The first patient sequence diagram, outlines the most basic patient process. The patient creates an account if they does not already have an account, they login and then they view ED wait times in the Mr. ED HospitalWaitTimesGUI. Viewing the wait times here in the GUI means the patient can avoid a trip to the hospital and a long wait in the ER when not necessary.<br>
 
 ## 6.5 Patient Complex Statemachine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/PatientStateDiagram.drawio.png)
