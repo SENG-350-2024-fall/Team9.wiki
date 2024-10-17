@@ -79,7 +79,7 @@ The level 0 data flow diagram is one level deeper than the context level diagram
 ## 7.7 Level 1 GP Appointments Data Flow Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDGPAppointments.drawio.png)
 
-# 8. Entity Relationship Diagram
+# 8. Entity Relationship Model
 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/elior_diagrams_images/ERD.drawio.png)
 
