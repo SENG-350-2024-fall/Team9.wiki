@@ -147,7 +147,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 
 # Emergency Department Manager Actor<br>
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/ED_Manager_UseCaseDiagram.drawio.png)
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/drawio_pngs/ED_Manager_UseCaseDiagram.drawio.png)
 ---
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
