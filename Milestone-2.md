@@ -54,9 +54,11 @@ The second patient sequence diagram outlines the more complex procedures in the 
 # 7. Data Flow Diagrams - Oliver
 ## 7.1 Context Level Data Flow Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/DFDContextLevel.drawio.png)<br>
+The context level data flow diagram shows the highest level of how data moves from the system to the different actors. The patient has the most data flows with two data flows going into the system and four data flows coming out of the system. This shows how important the patient is for the system. The emergency department manager has data flows related to the ER. They receive ER statistics and then inpput ER waitlist edits. The nurse has data flows for the nurse hotline. This includes accepting patient calls, giving patients advice, and receiving patient calls. The general practitioner has data flows that are all about creating appointments with the patient. They receive patient appointments and then approve those appointments and give diagnoses back.
 
 ## 7.2 Level 0 Data Flow Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/DFDLevel0.drawio.png)<br>
+The level 0 data flow diagram is one level deeper than the context level diagram. We are now showing the many parts of the system and how data flows not only from the actors to the system, but also how data flows between different parts of the system. The system is split up into five parts. The first part being the nurse hotline where lots of data flows from and to the nurse as they will be the ones manning the nurse hotline. Additionally, stuff like the patient information and symptoms will flow into the nurse hotline as it will help the nurses asses the patients. The second part of the system is the virtual triage. Here the patient will send the data about their and an assessment will be made about where the patient should go next and the patients information will be sent accordingly.
 
 ## 7.3 Level 1 Nurse Hotline Data Flow Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDNurseHotline.drawio.png)
