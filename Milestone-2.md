@@ -86,7 +86,7 @@ The level 1 GP apointments data flow diagram has the first process assign patien
 
 # 8. Entity Relationship Model
 
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/elior_diagrams_images/ERD.drawio%20v2.png)
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/drawio_pngs/ERD.drawio%20v2.png)
 
 The diagram illustrates the flow of patient information and decision-making in the Mr. ED system, which directs patients to the appropriate healthcare services based on their condition. Patients provide personal details such as name, injury, contact info, and appointment time, which the system processes. The attributes that represent primary keys are highlighted in blue: the contact info and appointment time for the Patient entity, and the prescription for medication provided by the General Practitioner.
 
