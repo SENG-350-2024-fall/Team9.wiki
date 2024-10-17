@@ -58,6 +58,12 @@ The second patient sequence diagram outlines the more complex procedures in the 
 ## 7.2 Level 0 Data Flow Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/DFDLevel0.drawio.png)<br>
 
+## 7.3 Level 1 Nurse Hotline Data Flow Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDNurseHotline.drawio.png)
+
+## 7.4 Level 1 Virtual Triage Data Flow Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDVirtualTriage.drawio.png)
+
 # 8. Entity Relationship Diagram
 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/elior_diagrams_images/ERD.drawio.png)
