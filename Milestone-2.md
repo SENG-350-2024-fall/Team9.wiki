@@ -12,11 +12,11 @@ In Milestone 2, we completed ...
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/Mister_ED_ClassDiagram.drawio.png)<br>
 In the Class Diagram for the Mr. ED system, the Hotline Nurses interact with the system through receiving calls placed by patients. The Mr. ED system categorizes Hotline Nurses as hospital employees. When a patient makes a call, the system pairs the patient with one of the Hotline Nurses in the hospital employees group, then the patient and hotline nurse can conduct their call. Because the Hotline Nurse only directly interacts with the system, the diagram only has the "interacts with" arrow to the System class outgoing from the Hotline Nurse class. By the ED Manager class methods, the ED Manager primarily and extensively engages with the Mr. ED system which the diagram shows with the "interacts with" arrow to the system class. All the supported methods for the ED Manager class only require the ED Manager to access the relevant sub-system within the application with no need for the ED Manager to retrieve additional information in the real world. These methods include manageEDWaitlist(), reorganizeAppointments() and toggleWaitRoomCapacity() which involve viewing and changing the wait time if the ED Manager desires a change in the wait time, per the ED Manager use cases. Importantly, affected persons will have access to updated information from any changes the ED manager makes in the system. autoScheduleStaffShifts() also relies on system-specific interaction, with the software recognizing the dynamic staffing needs of the ED and eventually contacting staff if needed as shown in the ED Manager use case diagram. Overall, the process of the ED manager performing these operations does indirectly regulate the behavior of the patients. Therefore, the Patient and ED manager classes share a “manages” relationship in the diagram going from the ED Manager class to the Patient class. Moving on to the General Practitioner(GP) class, the GP class's methods mostly involve system-only interactions as shown by the "interacts with" arrow from the GP class to the System class. Apart from system usage, Patient to GP meetings make up the GP's activities outside of the Mr. ED system. While such activities outside of the Mr. ED application exceed the system scope, these in person relations necessitate the need for an "attends to" pointer from the GP class to the Patient class. Like the GP, the patient class also has it's primary interaction with the Mr. ED application represented by the "interacts with" link from the Patient class to the System class. These interactions include the patient listing their symptoms in registerForVirtualTriage() and filling in their medical details in createAccount(). As the patient is the central concern of Mr. ED's existence, the Patient Class also shares relationships with every other class as shown in the above diagram. Lastly, given that the Mr. ED application provides the medium for any interaction to occur, the System class includes all the fields and methods necessary to facilitate the relationships between the other classes and itself.<br>  
 
-# 3. Collaboration Diagram - Justin
+# 3. Collaboration Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/JustinWork/Collaboration.png)<br>
 The Collaboration Diagram covers the general flow of signing up, entering health data and receiving an appointment. There are two potential errors including invalid sign up info or triage request. Otherwise, the system moves smoothly through the actors. The Mister Ed system triages and then sends emails to both the patient and healthcare professional.
 
-# 4. Sequence Models (group a)
+# 4. Sequence Models
 ## 4.1 Hotline Nurse(HN) Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/Nurse_Hotline_SequenceDiagram.drawio.png)<br>
 The diagram for the HN outlines the main sequence for the HN of responding to a patient call, logging the patient call if the patient desires then directing the patient after the call and sending the log transcript to the relevant hospital representative. Additionally, the HN can follow a subsequence in this diagram where the HN can view a summary of what a patient in the waitlist wishes to call about. Having the ability to view call summaries provides benefits such as letting each HN decide if they want to respond to a call or leave that call for a more appropriately qualified HN.   
@@ -34,28 +34,28 @@ The first patient sequence diagram, outlines the most basic patient process. The
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/P2_SequenceDiagram.drawio.png)<br>
 The second patient sequence diagram outlines the more complex procedures in the Mr. ED system, thus focusing on the virtual triaging functions.<br>
 
-# 5. Activity Diagram(group a) - Justin 
+# 5. Activity Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/JustinWork/swimlane.png)<br>
 The Swimlane Diagram shows how the client, Mister Ed and the hospital interact throughout the process of a triage request. The system adds the patient to the waitlist or sends them directly to the ER depending on Mister Ed’s analysis.
 
-# 6. State Machine Diagrams - Elior & Oliver<br>
+# 6. State Models <br>
 
-## 6.1 Hotline Nurse State Machine Diagram
+## 6.1 Hotline Nurse Statemachine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/HotlineNurseStateDiagram.drawio.png)
 
-## 6.2 Emergency Department Manager State Machine Diagram
+## 6.2 Emergency Department Manager Statemachine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/elior_diagrams_images/ED_Manager_SMD.drawio.png)
 
-## 6.3 General Practioner State Machine Diagram
+## 6.3 General Practioner Statemachine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/GeneralPractitionerStateDiagram.drawio.png)
 
 ## 6.4 Patient Basic State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/elior_diagrams_images/PatienLogin_SMD.drawio.png)
 
-## 6.5 Patient Complex State Machine Diagram
+## 6.5 Patient Complex Statemachine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/PatientStateDiagram.drawio.png)
 
-# 7. Data Flow Diagrams - Oliver
+# 7. Data Flow Models
 ## 7.1 Context Level Data Flow Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/DFDContextLevel.drawio.png)<br>
 The context level data flow diagram shows the highest level of how data moves from the system to the different actors. The patient has the most data flows with two data flows going into the system and four data flows coming out of the system. This shows how important the patient is for the system. The emergency department manager has data flows related to the ER. They receive ER statistics and then inpput ER waitlist edits. The nurse has data flows for the nurse hotline. This includes accepting patient calls, giving patients advice, and receiving patient calls. The general practitioner has data flows that are all about creating appointments with the patient. They receive patient appointments and then approve those appointments and give diagnoses back.
@@ -87,11 +87,11 @@ The diagram illustrates the flow of patient information and decision-making in t
 
 Based on the system's evaluation of the patient's condition, it either sends the patient to a General Practitioner for non-emergency care or places them in Emergency Department (ED) triage, managed by the Emergency Department Manager. The ED Manager tracks Emergency Department Availability and ensures patients are appropriately triaged based on resource availability and condition severity. For unusual cases, the system connects the patient to a hotline nurse for further evaluation. For non-emergency cases, the general practitioner provides a prescription for medication (a primary key) and updates the system with patient information. This diagram shows how the Mr. ED system integrates patient care, using available resources and triaging based on need.
 
-# 9. Component Diagram - Justin
+# 9. Component Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/JustinWork/Component.png)<br>
 The Component Diagram covers the connections between components of the system, including the databases and key functions. Notably the triage queue has a lot of connections as it needs to pull from the clients request, the patient database and the health professionals database. This portion performs the triage and is the core of the system. All the surrounding components support the triage by providing data, including the patients info and the health professionals schedule.
 
-# 10. Deployment Diagram - Justin
+# 10. Deployment Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/JustinWork/Deployment.png)<br>
 The Deployment Diagram covers the three machines interacting with each other throughout the triage process. The client's machine, the Mister Ed server and the health professionals machine. The client machine connects with the Mister Ed server via JDBC to send updates to the client database or the triage queue. The Mister Ed server is then able to process any requests internally using the health professionals schedule to set up an appointment to email to both the client and hospital.
 
