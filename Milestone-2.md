@@ -14,7 +14,7 @@ In the Class Diagram for the Mr. ED system, the Hotline Nurses interact with the
 
 # 3. Collaboration Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/JustinWork/Collaboration.png)<br>
-The Collaboration Diagram covers the general flow of signing up, entering health data and receiving an appointment. There are two potential errors including invalid sign up info or triage request. Otherwise, the system moves smoothly through the actors. The Mister Ed system triages and then sends emails to both the patient and healthcare professional.
+The Collaboration Diagram covers the general flow of signing up, entering health data and receiving an appointment. There are two potential errors including invalid sign up info or triage request. Otherwise, the system moves smoothly through the actors. The Mister Ed system triages and then sends emails to both the patient and relevant healthcare professionals.
 
 # 4. Sequence Models
 ## 4.1 Hotline Nurse(HN) Sequence Diagram
