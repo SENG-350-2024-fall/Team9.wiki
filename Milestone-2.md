@@ -40,22 +40,25 @@ The Swimlane Diagram shows how the client, Mister Ed and the hospital interact t
 
 # 6. State Models <br>
 
-## 6.1 Hotline Nurse Statemachine Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/HotlineNurseStateDiagram.drawio.png)
+## 6.1 Hotline Nurse State Machine Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/HotlineNurseStateDiagram.drawio.png)<br>
+
 
 ## 6.2 Emergency Department Manager Statemachine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/drawio_pngs/ED_Manager_SMD.drawio.png)<br>
 The EDM's behavior consists mainly of one step activities where they either toggle a toggle-switch or adjust a slider and resume their previous activity. This is shown in the diagram above where the EDM starts in the StatisticsGUI and uses the current and past statistics to determine how they adjust wait room capacity, reprioritize the waitlist or schedule staff. After the EDM makes each change, the EDM returns to the StatisticsGUI allowing the EDM to view the immediate effects on their emergency department.<br>
 
-## 6.3 General Practioner Statemachine Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/GeneralPractitionerStateDiagram.drawio.png)
+## 6.3 General Practioner State Machine Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/GeneralPractitionerStateDiagram.drawio.png)<br>
+The genral practitioner statmachine has five states. The initial state is the general practiotioner viewing their appointment that they have. If the GP decides that the symptoms of the patient are very severe then they can send the patient to the ER without having an appointment taking us to the sending patient to ER state. Once the patient is sent to the ER then the GP goes back to viewing their next appointment. Contrarly, if the GP aproves the appointment then we move to the In appointment state where the GP has to diagnose the patient to move to the prescribing state. Once in the prescribing state the GP has to make a decision about whether or not the patient needs a prescription. If the patient does need a prescription then we go to the receiving medication and once the patient has their medication then we go back to viewing appointments. If the patient does not need medication then we just go straight from prescribing back to viewing appointment.
 
 ## 6.4 Patient Basic State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/drawio_pngs/PatienLogin_SMD.drawio.png)<br>
 The first patient sequence diagram, outlines the most basic patient process. The patient creates an account if they does not already have an account, they login and then they view ED wait times in the Mr. ED HospitalWaitTimesGUI. Viewing the wait times here in the GUI means the patient can avoid a trip to the hospital and a long wait in the ER when not necessary.<br>
 
-## 6.5 Patient Complex Statemachine Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/PatientStateDiagram.drawio.png)
+## 6.5 Patient Complex State Machine Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/PatientStateDiagram.drawio.png)<br>
+The initial state of the patient complex state machine diagram is the login screen. At the login screen we only have one transition out and that is pateint logs in which goes to the home screen state. At the home screen we can either go back to the login screen with the pateint logs out transition, or we can go to the On call with nurse state, viewing waitlist state, or triage state. To get to the on call with nurse state we take the patient call nurse transition. To get to the viewing waitlist state the patient must select the waitlist, and finally to get to the triage pending state the patient must register for the virtual triage. Once on the call with the nurse we can easily get back to the home screen once the call ends, where as when viewing the wailist we can get back to the home screen when the patient exits. In the triage pending state there  is no way to get back to the home screen, the patient must enter their symptoms and then they can go to registered for triage. Once at registered for triage the patient can go back and forth between viewing triage response and registered for triage by selecting triage response and exiting triage response. Lastly, if the patient is in registered for triage then they may log out putting them in the logged out state.
 
 # 7. Data Flow Models
 ## 7.1 Context Level Data Flow Diagram
