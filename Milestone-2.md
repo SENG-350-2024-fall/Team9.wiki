@@ -42,7 +42,7 @@ The Swimlane Diagram shows how the client, Mister Ed and the hospital interact t
 
 ## 6.1 Hotline Nurse State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/HotlineNurseStateDiagram.drawio.png)<br>
-
+This state machine demonstrates the basic steps of the nurse hotline. We first start with the systme idle until the nurse logs in. They are then in the viewing wailist state and they can view the call summary before joining the call. When the nurse accepts the call they are then on the call with the patient, however they are not transcribing. If they would like to have a transcription of the call then they have to turn on auto log. Once the call ends, then the patient is directed to what they should do next and if the transcption is logged then it is stored in the database and we return to the viewing wailist state. Finally, when the nurse is done taking calls then they can log out and the system is idle again.
 
 ## 6.2 Emergency Department Manager Statemachine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/drawio_pngs/ED_Manager_SMD.drawio.png)<br>
