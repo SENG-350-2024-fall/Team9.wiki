@@ -6,7 +6,7 @@ In this milestone, we will link together the existing primary actor classes and 
 ## Milestone 4
 By this milestone we target to have refined and implemented the full feasible functionality of the Mr. ED System. 
 ## Pre Milestone 2 Report
-In Milestone 2, we completed ...
+In Milestone 2, we completed code representing the structure of all the primary actor classes in our class model.
 
 # 2. Class Model<br>
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/Mister_ED_ClassDiagram.drawio.png)<br>
