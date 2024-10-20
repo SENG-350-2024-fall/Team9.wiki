@@ -87,7 +87,7 @@ For the level 1 patients accounts data flow diagram, receive patient information
 
 ## 7.7 Level 1 GP Appointments Data Flow Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDGPAppointments.drawio.png)<br>
-The level 1 GP apointments data flow diagram has the first process assign patient to GP which will pair one patient with a GP and once the GP accepts, the patient information will be sent to create appointment. In create appointment both the GP and the patient are added to the appointment. Once the appointment is completed then the diagnose patient process takes the diagnosis from the GP and then gives it to the patient.
+The level 1 GP appointments data flow diagram has the first process assign patient to GP which will pair one patient with a GP. Once the GP accepts, the GP and patient information will be sent to create appointment. In create appointment, both the GP and the patient are added to the appointment. Once the appointment is completed then the diagnose patient process takes the diagnosis from the GP and then gives it to the patient.
 
 # 8. Entity Relationship Model
 
