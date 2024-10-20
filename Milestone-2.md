@@ -1,6 +1,6 @@
 # 1. Incremental Construction
 ## Milestone 2 
-In this milestone we will implement code representing the structure of all the primary actor classes in our class model. We will code these implementations in Java. All the java classes can be seen within the main branch.
+In this milestone we will implement code representing the structure of all the primary actor classes in our class model. We will code these implementations in Java. The java files for each primary actor can be found in the root directory of this repo.
 ## Milestone 3
 In this milestone, we will link together the existing primary actor classes and introduce code so these classes exhibit some basic functionality by producing meaningful command line output. We will also begin implementing the Mr. ED System class. The team will also discuss the feasibility of implementing 100% of the features and determine which functionality we may omit from the final system due to the impracticality of coding these items.
 ## Milestone 4
