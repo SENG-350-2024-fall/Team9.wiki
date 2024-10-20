@@ -83,7 +83,7 @@ Add patient to waitlist simply takes in a patient and their symptoms and then ad
 
 ## 7.6 Level 1 Patient Accounts Data Flow Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDPatientAccounts.drawio.png)<br>
-For the level 1 patients accounts data flow diagram recieve patient information takes in the medical history of the patient then sends it to add to patient database to send to the database. Access patient database gets patient information from the patient database and then sends it to the correct place whether that be the virtual triage, nurse hotline, or GP appointment.
+For the level 1 patients accounts data flow diagram, receive patient information takes in the medical history of the patient then sends it to add to patient database to send to the database. Access patient database gets patient information from the patient database and then sends it to the correct place whether that be the virtual triage, nurse hotline, or GP appointment.
 
 ## 7.7 Level 1 GP Appointments Data Flow Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDGPAppointments.drawio.png)<br>
