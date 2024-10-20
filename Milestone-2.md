@@ -75,7 +75,7 @@ The level 1 nurse hotline data flow diagram has three processes. The first one b
 
 ## 7.4 Level 1 Virtual Triage Data Flow Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDVirtualTriage.drawio.png)<br>
-Initially in the virtual triage data flow diagram the patient sends their symptoms to the receive patient symptoms process. From that process, the patient symptoms are sent to both the process patent symptoms and store patient symptoms process. In process patient symptoms, an assessment is made about the patient symptoms and what the patient should do next and this assessment is sent to the patient. The store patient symptoms process simply sends the patient's symptoms to the symptoms database.
+Initially, in the virtual triage data flow diagram, the patient sends their symptoms to the receive patient symptoms process. From that process, the patient symptoms are sent to both the process patent symptoms and store patient symptoms process. In process patient symptoms, an assessment is made about the patient symptoms and what the patient should do next and this assessment is sent to the patient. The store patient symptoms process simply sends the patient's symptoms to the symptoms database.
 
 ## 7.5 Level 1 Emergency Rooms Data Flow Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDEmergencyRooms.drawio.png)<br>
