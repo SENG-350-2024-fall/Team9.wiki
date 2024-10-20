@@ -29,7 +29,7 @@ adjust wait room capacity, reprioritize the waitlist or schedule staff. After th
 This diagram concentrates on the main behavior of the GP. In our system, this behavior consists of accepting appointments from Mr. ED, seeing the patient to address their condition and administering a prescription if the patient requires. The diagram also shows the odd case where the GP must override an appointment from Mr. ED and instruct Mr. ED that the patient should receive more immediate attention in an ER. 
 ## 4.4 Patient Basic Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/P1_SequenceDiagram.drawio.png)<br>
-The first patient sequence diagram, outlines the most basic patient process. The patient creates an account if they does not already have an account, they login and then they view ED wait times in the Mr. ED HospitalWaitTimesGUI. Viewing the wait times here in the GUI means the patient can avoid a trip to the hospital and a long wait in the ER when not necessary.<br>   
+The first patient sequence diagram, outlines the most basic patient process. The patient creates an account if they do not already have an account, they login and then they view ED wait times in the Mr. ED HospitalWaitTimesGUI. Viewing the wait times here in the GUI means the patient can avoid a trip to the hospital and a long wait in the ER when not necessary.<br>   
 ## 4.5 Patient Complex Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M2/P2_SequenceDiagram.drawio.png)<br>
 The second patient sequence diagram outlines the more complex procedures in the Mr. ED system, thus focusing on the virtual triaging functions.<br>
