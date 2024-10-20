@@ -14,7 +14,7 @@ In the Class Diagram for the Mr. ED system, the Hotline Nurses interact with the
 
 # 3. Collaboration Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/JustinWork/collaboration2.png)<br>
-The Collaboration Diagram covers the general flow of signing up, entering health data and receiving an appointment. There are two potential errors including invalid sign up info or triage request. Otherwise, the system moves smoothly through the actors. The Mister Ed system triages and then sends emails to both the patient and relevant healthcare professionals.
+The Collaboration Diagram covers the general flow of signing up, entering health data and receiving an appointment. There are two potential errors including invalid sign up info or triage request. Otherwise, the system moves smoothly through the actors. The Mister ED System first grabs a triage request from a patient and then determines the seriousness of the request. Afterwards it schedules an appointment in conjunction with the Hospital before sending the schedule information to the patient. This model represents the ideal process, however it does not capture some nuances, such as skipping the scheduling step in the case of an emergency or the patient needing to call a nurse hotline. In these cases a message can simply be sent to the patient without the need for scheduling. The main actor present is the patient as it is going through the flow of events from a patient request. Additional actors that are not directly shown in the diagram are the healthcare professional viewing the scheduling data and the Mister ED System Manager managing ensuring the Mister ED System runs smoothly.
 
 # 4. Sequence Models
 ## 4.1 Hotline Nurse(HN) Sequence Diagram
@@ -36,7 +36,7 @@ The second patient sequence diagram outlines the more complex procedures in the 
 
 # 5. Activity Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/JustinWork/swimlane2.png)<br>
-The Swimlane Diagram shows how the client, Mister Ed and the hospital interact throughout the process of a triage request. The system adds the patient to the waitlist or sends them directly to the ER depending on Mister Ed’s analysis.
+The Swimlane Diagram shows is based on the based on Sequence Model 4.5 as it shows the process of a patient to send and receive a response off of a triage request. It shows how the client, Mister Ed and the hospital interact throughout the process of a triage request. The system adds the patient to the waitlist or sends them directly to the ER or notifys them to call a nurse hotline depending on the Mister ED Systems analysis. A key feature is the triage results decision between the healthcare professionals. It determines what steps you can skip, but they all end back at sending a notification to the patient on how they can proceed. The response to the patient will be in different forms depending on the triage response, such as an appointment or simply a number to call for the hotline nurse.
 
 # 6. State Models <br>
 
@@ -99,11 +99,12 @@ Based on the system's evaluation of the patient's condition, it either sends the
 
 # 9. Component Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/JustinWork/component2.png)<br>
-The Component Diagram covers the connections between components of the system, including the databases and key functions. Notably the triage queue has a lot of connections as it needs to pull from the clients request, the patient database and the health professionals database. This portion performs the triage and is the core of the system. All the surrounding components support the triage by providing data, including the patients info and the health professionals schedule.
+The Component Diagram covers the connections between components of the system, including the databases and key functions. Notably the triage queue has a lot of connections as it needs to pull from the clients request, the patient database and the health professionals database. This portion performs the triage and is the core of the system. All the surrounding components support the triage by providing data, including the patients info and the health professionals schedule. To delineate between the software architecture the components start with "C:" and the databases start with "DB:".
+The flow of data can be seen by the direction of the connections and a brief label to describe the connection purpose.
 
 # 10. Deployment Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/JustinWork/deployment2.png)<br>
-The Deployment Diagram covers the three machines interacting with each other throughout the triage process. The client's machine, the Mister Ed server and the health professionals machine. The client machine connects with the Mister Ed server via JDBC to send updates to the client database or the triage queue. The Mister Ed server is then able to process any requests internally using the health professionals schedule to set up an appointment to email to both the client and hospital.
+The Deployment Diagram covers the three machines interacting with each other throughout the triage process. The client's machine, the Mister Ed server and the health professionals machine. The client machine connects with the Mister Ed server via JDBC to send updates to the client database or the triage queue. The Mister Ed server is then able to process any requests internally using the health professionals schedule to set up an appointment to email to both the client and hospital. At a high level it shows how the machines connect and their key components. To delineate between the software architecture the components start with "C:", the databases start with "DB:", and the physical systems are labelled within the 3D boxes.
 
 # 11. Contributions
 ## Amir Abdullahi
