@@ -54,7 +54,7 @@ The genral practitioner statmachine has five states. The initial state is the ge
 
 ## 6.4 Patient Basic State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/drawio_pngs/PatienLogin_SMD.drawio.png)<br>
-The first patient sequence diagram, outlines the most basic patient process. The patient creates an account if they does not already have an account, they login and then they view ED wait times in the Mr. ED HospitalWaitTimesGUI. Viewing the wait times here in the GUI means the patient can avoid a trip to the hospital and a long wait in the ER when not necessary.<br>
+The first patient sequence diagram, outlines the most basic patient process. The patient creates an account if they do not already have an account, they login and then they view ED wait times in the Mr. ED HospitalWaitTimesGUI. Viewing the wait times here in the GUI means the patient can avoid a trip to the hospital and a long wait in the ER when not necessary.<br>
 
 ## 6.5 Patient Complex State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/PatientStateDiagram.drawio.png)<br>
