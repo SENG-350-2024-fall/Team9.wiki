@@ -71,7 +71,7 @@ The level 0 data flow diagram is one level deeper than the context level diagram
 
 ## 7.3 Level 1 Nurse Hotline Data Flow Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDNurseHotline.drawio.png)<br>
-The level 1 nurse hotline data flow diagram has three processes. The first one being the assign patient to nurse which will pair one patient and one nurse together. Once this happens the process will give the patient and nurse informationn to the create call process where the nurse and the patient will be added to a call. Additionally, the patient symptoms will be sent to the nurse through the receive symptoms process so that the nurse can make assesments based on the patients symptoms.
+The level 1 nurse hotline data flow diagram has three processes. The first one being the assign patient to nurse which will pair one patient and one nurse together. Once this happens, the process will give the patient and nurse information to the create call process where the nurse and the patient will be added to a call. Additionally, the patient symptoms will be sent to the nurse through the receive symptoms process so that the nurse can make assessments based on the patients symptoms.
 
 ## 7.4 Level 1 Virtual Triage Data Flow Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone2/Level1DFDVirtualTriage.drawio.png)<br>
