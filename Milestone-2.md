@@ -104,7 +104,7 @@ The flow of data can be seen by the direction of the connections and a brief lab
 
 # 10. Deployment Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/JustinWork/deployment2.png)<br>
-The Deployment Diagram covers the three machines interacting with each other throughout the triage process. The client's machine, the Mister Ed server and the health professionals machine. The client machine connects with the Mister Ed server via JDBC to send updates to the client database or the triage queue. The Mister Ed server is then able to process any requests internally using the health professionals schedule to set up an appointment to email to both the client and hospital. At a high level, the model shows how the machines connect and their key components. To delineate within the software architecture, the components start with "C:", the databases start with "DB:", and the physical systems are labelled within the 3D boxes.
+The Deployment Diagram covers the three machines interacting with each other throughout the triage process. The client's machine, the Mister ED server and the health professionals machine. The client machine connects with the Mister ED server via JDBC to send updates to the client database or the triage queue. The Mister ED server is then able to process any requests internally using the health professionals schedule to set up an appointment to email to both the client and hospital. At a high level, the model shows how the machines connect and their key components. To delineate within the software architecture, the components start with "C:", the databases start with "DB:", and the physical systems are labelled within the 3D boxes.
 
 # 11. Contributions
 ## Amir Abdullahi
