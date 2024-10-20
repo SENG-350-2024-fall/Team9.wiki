@@ -99,7 +99,7 @@ Based on the system's evaluation of the patient's condition, the system either s
 
 # 9. Component Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/JustinWork/component2.png)<br>
-The Component Diagram covers the connections between components of the system, including the databases and key functions. Notably the triage queue has a lot of connections as it needs to pull from the clients request, the patient database and the health professionals database. This portion performs the triage and is the core of the system. All the surrounding components support the triage by providing data, including the patients info and the health professionals schedule. To delineate within the software architecture, the components start with "C:" and the databases start with "DB:".
+The Component Diagram covers the connections between components of the system, including the databases and key functions. Notably, the triage queue has a lot of connections as it needs to pull from the clients request, the patient database and the health professionals database. This triage queue portion performs the triage and is the core of the system. All the surrounding components support the triage by providing data, including the patients info and the health professionals schedule. To delineate within the software architecture, the components start with "C:" and the databases start with "DB:".
 The flow of data can be seen by the direction of the connections and a brief label to describe the connection purpose.
 
 # 10. Deployment Model
