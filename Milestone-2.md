@@ -35,7 +35,7 @@ The first patient sequence diagram, outlines the most basic patient process. The
 The second patient sequence diagram outlines the more complex procedures in the Mr. ED system, thus focusing on the virtual triaging functions.<br>
 
 # 5. Activity Model
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/JustinWork/swimlane2.png)<br>
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/JustinWork/swimlane3.png)<br>
 The Swimlane Diagram shows is based on the based on Sequence Model 4.5 as it shows the process of a patient to send and receive a response off of a triage request. It shows how the client, Mister Ed and the hospital interact throughout the process of a triage request. The system adds the patient to the waitlist or sends them directly to the ER or notifys them to call a nurse hotline depending on the Mister ED Systems analysis. A key feature is the triage results decision between the healthcare professionals. It determines what steps you can skip, but they all end back at sending a notification to the patient on how they can proceed. The response to the patient will be in different forms depending on the triage response, such as an appointment or simply a number to call for the hotline nurse.
 
 # 6. State Models <br>
