@@ -1,8 +1,15 @@
 # 1. Incremental Construction 
 ## Milestone 3
-We will do ... .
+- Create our main code file
+- Create a function to prompt patient for contact information and injury
+- Create function to connect to hotline nurse
+- Create function to add to general practionner waitlist
+- Create function to add to emergency room waitlist
+- Update use case diagram for patient since no account can be created
+
+
 ## Milestone 4
-We will do ... .
+- GUI for system
 
 # 2. Architectural Tactic for Availability
 Work through the checklist to decide how to address your system's quality attribute of Availability. Select appropriate architectural tactics to ensure availability based on your decisions. Your architecture should use at least five architectural availability tactics. Implement the code for these five architectural tactics in your project. On your Wiki, create a section "Architecture Tactics - Availability" where you (1) include your checklist, (2) the architecture tactic you selected, (3) how this tactic is manifested in your design, and (4) how you plan to test whether your quality attribute objective will be met. 
