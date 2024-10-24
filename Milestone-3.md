@@ -5,7 +5,7 @@
 - Create function to connect to hotline nurse
 - Create function to add to general practionner waitlist
 - Create function to add to emergency room waitlist
-- Update use case diagram for patient since no account can be created
+- Update the Patient use case diagram as we will not store data, so patients cannot create accounts, thus also removing the need for the login and logout use cases
 
 
 ## Milestone 4
