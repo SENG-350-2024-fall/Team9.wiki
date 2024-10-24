@@ -1,4 +1,8 @@
 # 1. Incremental Construction 
+## Milestone 3
+We will do ... .
+## Milestone 4
+We will do ... .
 
 # 2. Stuff
 
