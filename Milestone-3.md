@@ -20,7 +20,7 @@ For your project, identify and plan at least five design patterns in your design
 # 4. Design Diagrams and System Description
 ## 4.1 Patient Actor Use Case Diagram (PUCD)
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/PatientUseCaseDiagramV2.drawio.png)<br>
-We updated the Patient use case diagram as we will not store data, so patients will not have accounts. Since patient will not have accounts we removed the create account use case from the original PUCD. Given that patients will not have accounts, they also can not log in or out of any account so we removed those use cases too. 
+We updated the Patient use case diagram as we will not store data, so patients will not have accounts. Since patient will not have accounts, we removed the create account use case from the original PUCD. Given that patients will not have accounts, they also can not log in or out of any account so we removed those use cases too. 
 
 ## 4.2 Update all the other previous UML Diagrams and the System Description according to feasibility and changed requirements. This should be in detail as to why they were changed and not feasible.
 
