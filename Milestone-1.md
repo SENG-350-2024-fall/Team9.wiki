@@ -24,7 +24,7 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 | **Description**                             | Nurses can use Mr. ED to view summary of patient condition awaiting call.                                                        |
 | **Actors**                                  | - Nurse (Primary)<br> - System (Mr. ED)<br> - Patient                                                                         |
 | **Assumptions**                             | - The patient provided a description of their condition to Mr. ED prior to getting on the hotline.                                 |
-| **Steps**                                   | 1. Nurse selects "Hotline Waitlist" in Mr. ED app.<br> 2. Nurse selects a patient.<br> 3. Nurse selects the patient's sumamry.   |
+| **Steps**                                   | 1. Nurse selects "Hotline Waitlist" in Mr. ED app.<br> 2. Nurse selects a patient.<br> 3. Nurse selects the patient's sumary.   |
 | **Variations (Optional)**                   | NA.                                                                                                                              |
 | **Non-Functional (Optional)**               | - Summary must be provided to nurse in a concise format that allows the nurse to quickly understand the patient's condition.       |
 | **Issues**                                  | - Will the summary of the patient's condition provide enough information for the nurse responding to the call?                     | 
