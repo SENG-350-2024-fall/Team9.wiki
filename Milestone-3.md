@@ -1,4 +1,6 @@
-# 1. Stuff
+# 1. Incremental Construction 
+
+# 2. Stuff
 
 # 2. Contributions
 ## Amir Abdullahi
