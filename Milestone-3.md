@@ -26,9 +26,11 @@ We updated the Patient use case diagram as we will not store data, so patients w
 The system will not support accounts. Thus, we removed account creation and log in/out methods from the Patient Class. Also removed joinCall() and joinHotlineQueue() and incorporated these methods into callNurseHotline(). We deemed implementing autoScheduleStaffShifts() unfeasibel so we removed this method from the ED Manager Class. 
 
 ## 4.3 Patient Basic State Machine Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/PatientLogin_SMD.drawio.png)
 The system will not support accounts. Thus, we removed account creation and log in/out states from the Patient Basic State Machine Diagram.
 
 ## 4.4 Update all the other previous UML Diagrams and the System Description according to feasibility and changed requirements. This should be in detail as to why they were changed and not feasible.
+![Diagram Description]()
 
 # 5. Contributions
 ## Amir Abdullahi
