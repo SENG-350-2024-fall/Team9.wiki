@@ -28,7 +28,7 @@ The system will not support accounts to limit the risk to user data. Thus, we re
 ED Manager Class Notes:<br> 
 We deemed implementing autoScheduleStaffShifts() unfeasible so we removed this method.
 Mr. ED Main Class Notes:<br> 
-The system does not need know the capacity of hospital wait rooms. It will just hold the percentage capacity that the ED manager sets. Thus we removed WaitRoomCapacities: Array from the Mr. ED Main Class attributes. GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed methods for emailing prescriptions from this class.<br> 
+The system does not need know the capacity of hospital wait rooms. It will just hold the percentage capacity that the ED manager sets. Thus we removed WaitRoomCapacities: Array from the Mr. ED Main Class attributes. GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed methods for emailing prescriptions from this class. GPs execute appointment override so we can assume the system will always accept these overrides. Thus, Mr. ED Main Class does not need acceptPractitionerOverride().<br> 
 General Practitioner (GP) Class Notes:<br> 
 Seeing and diagnosing patients is an in person activity. So we removed these methods from this class. GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed log prescription method from this class. 
 
