@@ -17,7 +17,7 @@ Work through the checklist to decide how to address your system's quality attrib
 # 3. Design Patterns
 For your project, identify and plan at least five design patterns in your design and system. It should be a pattern that you implement. On your Wiki, create a section, "Design Patterns," where you describe each design pattern in general and how they manifest in your design and system. Implement the code for these five design patterns in your project.
 
-# 4. Design Diagrams and System Description
+# 4. Updated Design Diagrams and System Description
 ## 4.1 Patient Actor Use Case Diagram (PUCD)
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/PatientUseCaseDiagramV2.drawio.png)<br>
 We updated the Patient use case diagram as we will not store data, so patients will not have accounts. Since patient will not have accounts, we removed the create account use case from the original PUCD. Given that patients will not have accounts, they also can not log in or out of any account so we removed those use cases too. 
@@ -37,9 +37,26 @@ The system will not support accounts. Thus, we removed account creation and log 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_EDM_SequenceDiagram.png)<br>
 The system will no longer include autoscheduling from the Mister Ed's system to organize the hospital staff for the EDM.
 
-## 4.5 Update all the other previous UML Diagrams and the System Description according to feasibility and changed requirements. This should be in detail as to why they were changed and not feasible.
+## 4.5 Patient Basic Sequence Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_Patient_Basic_SequenceDiagram.png)<br>
+
+## 4.6 Patient Complex Sequence Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20P2_SequenceDiagram.drawio.png)<br>
+
+## 4.7 Activity Model
 ![Diagram Description]()<br>
 
+## 4.8 Emergency Department Manager State Machine Diagram
+![Diagram Description]()<br>
+
+## 4.9 Patient Basic State Machine Diagram
+![Diagram Description]()<br>
+
+## 4.9 Patient Complex State Machine Diagram
+![Diagram Description]()<br>
+
+## 4.10 Component Model
+![Diagram Description]()<br>
 
 
 # 5. Contributions
