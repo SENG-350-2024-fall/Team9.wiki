@@ -21,6 +21,7 @@ For your project, identify and plan at least five design patterns in your design
 ## 4.1 Patient Actor Use Case Diagram (PUCD)
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/PatientUseCaseDiagramV2.drawio.png)<br>
 We updated the Patient use case diagram as we will not store data, so patients will not have accounts. Since patient will not have accounts, we removed the create account use case from the original PUCD. Given that patients will not have accounts, they also can not log in or out of any account so we removed those use cases too. 
+
 ## 4.2 Class Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/Mister_ED_ClassDiagram.drawio.png)<br>
 Patient Class Notes:<br>
@@ -38,7 +39,7 @@ The system will no longer include autoscheduling from the Mister Ed's system to 
 
 ## 4.4 Patient Basic State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Patient%20Basic%20SMD.png)<br>
-The system will not support accounts. Thus, we removed account creation and log in/out states from the Patient Basic State Machine Diagram.
+The system will not support accounts. Thus, we removed account creation and log in/out states from the Patient Basic State Machine Diagram and modified the diagram to only describe viewing nearby hospitals and their wait times.
 
 ## 4.5 Patient Basic Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_Patient_Basic_SequenceDiagram.png)<br>
