@@ -58,6 +58,8 @@ The system will no longer include autoscheduling from the Mister Ed's system to 
 ## 4.10 Component Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Component.png)<br>
 
+## 4.11 General Practitioner Use Case Diagram 
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/GP_UseCaseDiagram.drawio.png)
 
 # 5. Contributions
 ## Amir Abdullahi
