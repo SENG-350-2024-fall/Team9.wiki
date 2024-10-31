@@ -53,9 +53,6 @@ The system will no longer include autoscheduling from the Mister Ed's system to 
 ## 4.8 Emergency Department Manager State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20ED_Manager_SMD.png)<br>
 
-## 4.9 Patient Basic State Machine Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Patient%20Basic%20SMD.png)<br>
-
 ## 4.9 Patient Complex State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20Complex%20PatientStateDiagram.png)<br>
 
