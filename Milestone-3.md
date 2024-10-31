@@ -64,6 +64,7 @@ The system will no longer include autoscheduling from the Mister Ed's system to 
 
 ## 4.11 General Practitioner Use Case Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/General_Practitioner_UseCaseDiagram.drawio.png)
+Accepting patients should include seeing and diagnosing patients so we added the required includes arrows. GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed log prescription use cases from this class. 
 
 # 5. Contributions
 ## Amir Abdullahi
