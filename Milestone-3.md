@@ -64,7 +64,7 @@ The system will no longer include autoscheduling from the Mister Ed's system to 
 
 ## 4.11 General Practitioner Use Case Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/General_Practitioner_UseCaseDiagram.drawio.png)<br>
-Accepting patients should include seeing and diagnosing patients so we added the required includes arrows. GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed visuals relating to prescription handling from this class. The system should set up appointments without input from the GP. The GP's only input on the appointment setup should be overriding the appointments after set up shown by the includes arrow from override to set up use cases.  
+Accepting patients should include seeing and diagnosing patients so we added the required includes arrows. GPs can send prescription by email, so Mr. ED does not need to handle that data. Thus, we removed visuals relating to prescription handling from this class. The system should set up appointments without input from the GP. The GP's only input on the appointment setup should be overriding the appointments after set up shown by the includes arrow from override to set up use cases.  
 
 # 5. Contributions
 ## Amir Abdullahi
