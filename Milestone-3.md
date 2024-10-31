@@ -18,10 +18,6 @@ Work through the checklist to decide how to address your system's quality attrib
 For your project, identify and plan at least five design patterns in your design and system. It should be a pattern that you implement. On your Wiki, create a section, "Design Patterns," where you describe each design pattern in general and how they manifest in your design and system. Implement the code for these five design patterns in your project.
 
 # 4. Updated Design Diagrams and System Description
-## 4.1 Patient Actor Use Case Diagram (PUCD)
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/PatientUseCaseDiagramV2.drawio.png)<br>
-We updated the Patient use case diagram as we will not store data, so patients will not have accounts. Since patient will not have accounts, we removed the create account use case from the original PUCD. Given that patients will not have accounts, they also can not log in or out of any account so we removed those use cases too. We removed view virtual triage response use case as this involves analyzing a patients medical history and since, for security, the system will only have access to current patient symptoms and not medical history. We renamed view waitlist into join  and view waitlist to better reflect what occurs in the use case. We then combined get waitlist into this new join & view waitlist use case to reduce redundancy.
-
 ## 4.2 Class Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/Mister_ED_ClassDiagram.drawio.png)<br>
 Patient Class Notes:<br>
@@ -32,6 +28,10 @@ Mr. ED Main Class Notes:<br>
 The system does not need know the capacity of hospital wait rooms. It will just hold the percentage capacity that the ED manager sets. Thus we removed WaitRoomCapacities: Array from the Mr. ED Main Class attributes. GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed methods for emailing prescriptions from this class. GPs execute appointment override so we can assume the system will always accept these overrides. Thus, Mr. ED Main Class does not need acceptPractitionerOverride().<br> 
 General Practitioner (GP) Class Notes:<br> 
 Seeing and diagnosing patients is an in person activity. So we removed these methods from this class. GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed log prescription method from this class. 
+
+## 4.2 Patient Actor Use Case Diagram (PUCD)
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/PatientUseCaseDiagramV2.drawio.png)<br>
+We updated the Patient use case diagram as we will not store data, so patients will not have accounts. Since patient will not have accounts, we removed the create account use case from the original PUCD. Given that patients will not have accounts, they also can not log in or out of any account so we removed those use cases too. We removed view virtual triage response use case as this involves analyzing a patients medical history and since, for security, the system will only have access to current patient symptoms and not medical history. We renamed view waitlist into join  and view waitlist to better reflect what occurs in the use case. We then combined get waitlist into this new join & view waitlist use case to reduce redundancy.
 
 ## 4.3 Emergency Department Manager (EDM) Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_EDM_SequenceDiagram.png)<br>
