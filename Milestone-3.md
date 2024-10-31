@@ -23,7 +23,7 @@ For your project, identify and plan at least five design patterns in your design
 We updated the Patient use case diagram as we will not store data, so patients will not have accounts. Since patient will not have accounts, we removed the create account use case from the original PUCD. Given that patients will not have accounts, they also can not log in or out of any account so we removed those use cases too. 
 ## 4.2 Class Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/Mister_ED_ClassDiagram.drawio.png)<br>
-We made changes to the Patient Class. The system will not support accounts. Thus, we removed account creation and log in/out methods. Additionally, we removed joinCall() and joinHotlineQueue() and incorporated these methods into callNurseHotline(). We removed configureCallSettings() this is an ability we want to reserve for the Hotline Nurse through autoLogPatientCall(). In the ED Manager Class, we deemed implementing autoScheduleStaffShifts() unfeasible so we removed this method.
+We made changes to the Patient Class. The system will not support accounts. Thus, we removed account creation and log in/out methods. Additionally, we removed joinCall() and joinHotlineQueue() and incorporated these methods into callNurseHotline(). We also removed configureCallSettings() as this is an ability we want to restrict to the Hotline Nurse, for security reasons, through autoLogPatientCall(). In the ED Manager Class, we deemed implementing autoScheduleStaffShifts() unfeasible so we removed this method.
 
 
 ## 4.3 Patient Basic State Machine Diagram
