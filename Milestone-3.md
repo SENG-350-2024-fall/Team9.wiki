@@ -18,7 +18,7 @@ Work through the checklist to decide how to address your system's quality attrib
 For your project, identify and plan at least five design patterns in your design and system. It should be a pattern that you implement. On your Wiki, create a section, "Design Patterns," where you describe each design pattern in general and how they manifest in your design and system. Implement the code for these five design patterns in your project.
 
 # 4. Updated Design Diagrams and System Description
-## 4.2 Class Diagram 
+## 4.1 Class Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/Mister_ED_ClassDiagram.drawio.png)<br>
 Patient Class Notes:<br>
 The system will not support accounts to limit the risk to user data. Thus, we removed account creation and log in/out methods. Additionally, we removed joinCall() and joinHotlineQueue() and incorporated these methods into callNurseHotline(). We also removed configureCallSettings() as this is an ability we want to restrict to the Hotline Nurse, for security reasons, through autoLogPatientCall(). We removed viewVirtualTriageResponse as this involves analyzing a patients medical history since, for security, the system will only have access to current patient symptoms and not medical history.<br> 
