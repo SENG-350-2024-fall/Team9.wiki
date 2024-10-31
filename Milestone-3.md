@@ -33,39 +33,35 @@ Seeing and diagnosing patients is an in person activity. So we removed these met
 ### 4.2.1 Patient Actor Use Case Diagram (PUCD)
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/PatientUseCaseDiagramV2.drawio.png)<br>
 We updated the Patient use case diagram as we will not store data, so patients will not have accounts. Since patient will not have accounts, we removed the create account use case from the original PUCD. Given that patients will not have accounts, they also can not log in or out of any account so we removed those use cases too. We removed view virtual triage response use case as this involves analyzing a patients medical history and since, for security, the system will only have access to current patient symptoms and not medical history. We renamed view waitlist into join and view waitlist to better reflect what occurs in the use case. We then combined get waitlist into this new join & view waitlist use case to reduce redundancy.
-
 ### 4.2.2 General Practitioner Use Case Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/General_Practitioner_UseCaseDiagram.drawio.png)<br>
 Accepting patients should include seeing and diagnosing patients, so we added the required includes arrows. GPs can send prescription by email, so Mr. ED does not need to handle that data. Thus, we removed visuals relating to prescription handling from this class. The system should set up appointments without input from the GP. The GP's only input on the appointment setup should be overriding the appointments after the setup. This input is shown by the includes arrow from override to setup use cases.  
 
-## 4.3 Emergency Department Manager (EDM) Sequence Diagram
+## 4.2 Updated Sequence Diagrams
+### 4.2.1 Emergency Department Manager (EDM) Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_EDM_SequenceDiagram.png)<br>
 The system will no longer include autoscheduling from the Mister Ed's system to organize the hospital staff for the EDM.
+### 4.2.2 Patient Basic Sequence Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_Patient_Basic_SequenceDiagram.png)<br>
+### 4.2.3 Patient Complex Sequence Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20P2_SequenceDiagram.drawio.png)<br>
+## 4.2.4 General Practitioner Sequence Diagram 
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/GP_SequenceDiagram.drawio.png)<br>
 
-## 4.4 Patient Basic State Machine Diagram
+## 4.3 Updated State Machine Diagrams
+## 4.3.1 Patient Basic State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Patient%20Basic%20SMD.png)<br>
 The system will not support accounts. Thus, we removed account creation and log in/out states from the Patient Basic State Machine Diagram and modified the diagram to only describe viewing nearby hospitals and their wait times.
-
-## 4.5 Patient Basic Sequence Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_Patient_Basic_SequenceDiagram.png)<br>
-
-## 4.6 Patient Complex Sequence Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20P2_SequenceDiagram.drawio.png)<br>
+### 4.3.2 Emergency Department Manager State Machine Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20ED_Manager_SMD.png)<br>
+### 4.3.3 Patient Complex State Machine Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20Complex%20PatientStateDiagram.png)<br>
 
 ## 4.7 Activity Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Activity%20Model.png)<br>
 
-## 4.8 Emergency Department Manager State Machine Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20ED_Manager_SMD.png)<br>
-
-## 4.9 Patient Complex State Machine Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20Complex%20PatientStateDiagram.png)<br>
-
 ## 4.10 Component Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Component.png)<br>
-
-## 4.12 
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/GP_SequenceDiagram.drawio.png)<br>
 
 # 5. Contributions
 ## Amir Abdullahi
