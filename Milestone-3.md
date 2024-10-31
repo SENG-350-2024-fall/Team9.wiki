@@ -24,7 +24,7 @@ We updated the Patient use case diagram as we will not store data, so patients w
 ## 4.2 Class Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/Mister_ED_ClassDiagram.drawio.png)<br>
 Patient Class Changes:<br>
-The system will not support accounts to limit the risk to user data. Thus, we removed account creation and log in/out methods. Additionally, we removed joinCall() and joinHotlineQueue() and incorporated these methods into callNurseHotline(). We also removed configureCallSettings() as this is an ability we want to restrict to the Hotline Nurse, for security reasons, through autoLogPatientCall(). 
+The system will not support accounts to limit the risk to user data. Thus, we removed account creation and log in/out methods. Additionally, we removed joinCall() and joinHotlineQueue() and incorporated these methods into callNurseHotline(). We also removed configureCallSettings() as this is an ability we want to restrict to the Hotline Nurse, for security reasons, through autoLogPatientCall().<br> 
 ED Manager Class Changes:<br> 
 We deemed implementing autoScheduleStaffShifts() unfeasible so we removed this method.
 
