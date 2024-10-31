@@ -64,7 +64,7 @@ The system will not support accounts. Thus, we removed account creation and log 
 Accepting patients should include seeing and diagnosing patients, so we added the required includes arrows. GPs can send prescription by email, so Mr. ED does not need to handle that data. Thus, we removed visuals relating to prescription handling from this class. The system should set up appointments without input from the GP. The GP's only input on the appointment setup should be overriding the appointments after the setup. This input is shown by the includes arrow from override to setup use cases.  
 
 ## 4.12 
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/commit/a116798bb808cf2f9188ee54ad6fc4ead081ced8)<br>
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/GP_SequenceDiagram.drawio.png)<br>
 
 # 5. Contributions
 ## Amir Abdullahi
