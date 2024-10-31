@@ -32,8 +32,15 @@ We deemed implementing autoScheduleStaffShifts() unfeasible so we removed this m
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/PatientLogin_SMD.drawio.png)<br>
 The system will not support accounts. Thus, we removed account creation and log in/out states from the Patient Basic State Machine Diagram.
 
-## 4.4 Update all the other previous UML Diagrams and the System Description according to feasibility and changed requirements. This should be in detail as to why they were changed and not feasible.
+
+## 4.4 Emergency Department Manager (EDM) Sequence Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_EDM_SequenceDiagram.png)<br>
+The system will no longer include autoscheduling from the Mister Ed's system to organize the hospital staff for the EDM.
+
+## 4.5 Update all the other previous UML Diagrams and the System Description according to feasibility and changed requirements. This should be in detail as to why they were changed and not feasible.
 ![Diagram Description]()<br>
+
+
 
 # 5. Contributions
 ## Amir Abdullahi
