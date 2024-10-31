@@ -20,7 +20,7 @@ For your project, identify and plan at least five design patterns in your design
 # 4. Updated Design Diagrams and System Description
 ## 4.1 Patient Actor Use Case Diagram (PUCD)
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/PatientUseCaseDiagramV2.drawio.png)<br>
-We updated the Patient use case diagram as we will not store data, so patients will not have accounts. Since patient will not have accounts, we removed the create account use case from the original PUCD. Given that patients will not have accounts, they also can not log in or out of any account so we removed those use cases too. 
+We updated the Patient use case diagram as we will not store data, so patients will not have accounts. Since patient will not have accounts, we removed the create account use case from the original PUCD. Given that patients will not have accounts, they also can not log in or out of any account so we removed those use cases too. We removed view virtual triage response use case as this involves analyzing a patients medical history since, for security, the system will only have access to current patient symptoms and not medical history. We renamed view waitlist into join  and view waitlist to better reflect what occurs in the use case. We then combined get waitlist into this new join & view waitlist use case to reduce redundancy.
 
 ## 4.2 Class Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/Mister_ED_ClassDiagram.drawio.png)<br>
