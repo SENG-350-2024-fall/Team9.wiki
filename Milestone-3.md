@@ -33,7 +33,7 @@ General Practitioner (GP) Class Notes:<br>
 Seeing and diagnosing patients is an in person activity. So we removed these methods from this class. GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed log prescription method from this class. 
 
 ## 4.3 Patient Basic State Machine Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Patient%20Basic%20SMD.pngg)<br>
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Patient%20Basic%20SMD.png)<br>
 The system will not support accounts. Thus, we removed account creation and log in/out states from the Patient Basic State Machine Diagram.
 
 
