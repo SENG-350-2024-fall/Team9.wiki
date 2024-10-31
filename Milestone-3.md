@@ -32,14 +32,13 @@ The system does not need know the capacity of hospital wait rooms. It will just 
 General Practitioner (GP) Class Notes:<br> 
 Seeing and diagnosing patients is an in person activity. So we removed these methods from this class. GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed log prescription method from this class. 
 
-## 4.3 Patient Basic State Machine Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Patient%20Basic%20SMD.png)<br>
-The system will not support accounts. Thus, we removed account creation and log in/out states from the Patient Basic State Machine Diagram.
-
-
-## 4.4 Emergency Department Manager (EDM) Sequence Diagram
+## 4.3 Emergency Department Manager (EDM) Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_EDM_SequenceDiagram.png)<br>
 The system will no longer include autoscheduling from the Mister Ed's system to organize the hospital staff for the EDM.
+
+## 4.4 Patient Basic State Machine Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Patient%20Basic%20SMD.png)<br>
+The system will not support accounts. Thus, we removed account creation and log in/out states from the Patient Basic State Machine Diagram.
 
 ## 4.5 Patient Basic Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_Patient_Basic_SequenceDiagram.png)<br>
