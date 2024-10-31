@@ -27,6 +27,8 @@ Patient Class Notes:<br>
 The system will not support accounts to limit the risk to user data. Thus, we removed account creation and log in/out methods. Additionally, we removed joinCall() and joinHotlineQueue() and incorporated these methods into callNurseHotline(). We also removed configureCallSettings() as this is an ability we want to restrict to the Hotline Nurse, for security reasons, through autoLogPatientCall().<br> 
 ED Manager Class Notes:<br> 
 We deemed implementing autoScheduleStaffShifts() unfeasible so we removed this method.
+Mr. ED Main Class Notes:<br> 
+The system does not need know the capacity of hospital wait rooms. It will just hold the percentage capacity that the ED manager sets. Thus we removed WaitRoomCapacities: Array from the Mr. ED Main Class attributes.
 
 ## 4.3 Patient Basic State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/PatientLogin_SMD.drawio.png)<br>
