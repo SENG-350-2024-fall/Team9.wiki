@@ -20,11 +20,11 @@ Work through the checklist to decide how to address your system's quality attrib
 
 | Tactic       | Manifestation                         | Tactic Test Summary                                                                           |
 |--------------|---------------------------------------|-----------------------------------------------------------------------------------------------|
-| Redundancy   | Store backup data of call summaries   | Run the system overnight, check in the morning if the system stored backup data               |
-| Exceptions   | Exception detection                   | Delete call_summaries.txt, for example, to see if the system handles situation gracefully     |
-| Timestamp    | Timestamp patient inputs & directives | Check timestamps to ensure patients are not directed without providing any info               |
-| Heartbeat    | Print heartbeat message periodically  | Run the system overnight, check later if the heartbeat messages printed as expected           |
-| Sanity Check |                                       |                 |
+| Redundancy   | Store backup data of call summaries   | Test the system overnight, check in the morning if the system stored backup data              |
+| Exceptions   | Exception detection                   | Delete call_summaries.txt, for example, to test if the system handles situation gracefully    |
+| Timestamp    | Timestamp patient inputs & directives | Check timestamps to test that patients are not directed without them providing any info       |
+| Heartbeat    | Print heartbeat message periodically  | Test the system overnight, check later if the heartbeat messages printed as expected          |
+| Sanity Check | Check that ipinfo.io/json is ok       | Test that the sanity check detects when there is a connection issue with ipinfo.io/json       |
 
 # 3. Design Patterns
 For your project, identify and plan at least five design patterns in your design and system. It should be a pattern that you implement. On your Wiki, create a section, "Design Patterns," where you describe each design pattern in general and how they manifest in your design and system. Implement the code for these five design patterns in your project.
