@@ -14,7 +14,7 @@ Work through the checklist to decide how to address your system's quality attrib
 ## Checklist/Questions for Availability Monitoring
 * What monitoring tools or services are in place to observe system health?
 * How does the monitoring system handle alerting in case of an anomaly?
-* Is data replication used to enhance availability, and if so, how is consistency managed across replicas?
+* Is data replication used to enhance availability?
 * How frequently is data synchronized between replicas, and what is the impact on system performance?
 * Are there mechanisms to ensure data reliability?
 
