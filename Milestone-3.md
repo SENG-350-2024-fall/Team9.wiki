@@ -21,10 +21,10 @@ Work through the checklist to decide how to address your system's quality attrib
 * Are there mechanisms to handle eventual consistency and ensure data reliability?
 * Are alerts configured to notify the appropriate teams of availability issues promptly?
 
-| Tactic     | Manifestation                       | Tactic Test Plan                                                                |
-|------------|-------------------------------------|---------------------------------------------------------------------------------|
-| Redundancy | Store backup data of call summaries | Run the system overnight, check in the morning if the system stored backup data |
-| Tactic 2   |                                     |                 |
+| Tactic     | Manifestation                       | Tactic Test Plan                                                                                |
+|------------|-------------------------------------|-------------------------------------------------------------------------------------------------|
+| Redundancy | Store backup data of call summaries | Run the system overnight, check in the morning if the system stored backup data                 |
+| Tactic 2   | Exception Handling                  | Delete call summaries file, for example, to see if the system manages this situation gracefully |
 | Tactic 3   |                                     |                 |
 | Tactic 4   |                                     |                 |
 | Tactic 5   |                                     |                 |
