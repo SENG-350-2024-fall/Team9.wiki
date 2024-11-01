@@ -16,7 +16,7 @@ Work through the checklist to decide how to address your system's quality attrib
 * How does the monitoring system handle alerting in case of an anomaly?
 * Is data replication used to enhance availability, and if so, how is consistency managed across replicas?
 * How frequently is data synchronized between replicas, and what is the impact on system performance?
-* Are there mechanisms to handle eventual consistency and ensure data reliability?
+* Are there mechanisms to ensure data reliability?
 
 | Tactic      | Manifestation                         | Tactic Test Summary                                                                            |
 |-------------|---------------------------------------|------------------------------------------------------------------------------------------------|
