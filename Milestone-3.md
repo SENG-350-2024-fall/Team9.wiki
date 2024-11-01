@@ -69,7 +69,7 @@ The system will not support accounts. Thus, we removed account creation and log 
 ### 4.3.2 Emergency Department Manager State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20ED_Manager_SMD.png)<br>
 ### 4.3.3 Patient Complex State Machine Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20Complex%20PatientStateDiagram.png)<br>
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20PatientComplexSMD.drawio.png)<br>
 
 ## 4.7 Activity Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Activity%20Model.png)<br>
