@@ -19,13 +19,13 @@ Work through the checklist to decide how to address your system's quality attrib
 * Are there mechanisms to handle eventual consistency and ensure data reliability?
 * Are alerts configured to notify the appropriate teams of availability issues promptly?
 
-| Tactic     | Manifestation                       | Tactic Test Plan                                                                                |
-|------------|-------------------------------------|-------------------------------------------------------------------------------------------------|
-| Redundancy | Store backup data of call summaries | Run the system overnight, check in the morning if the system stored backup data                 |
-| Tactic 2   | Exception Handling                  | Delete call summaries file, for example, to see if the system manages this situation gracefully |
-| Timestamp  | Timestamp all call summary data     |                 |
-| Tactic 4   |                                     |                 |
-| Tactic 5   |                                     |                 |
+| Tactic     | Manifestation                         | Tactic Test Plan                                                                                |
+|------------|---------------------------------------|-------------------------------------------------------------------------------------------------|
+| Redundancy | Store backup data of call summaries   | Run the system overnight, check in the morning if the system stored backup data                 |
+| Exceptions | Exception handling                    | Delete call summaries file, for example, to see if the system manages this situation gracefully |
+| Timestamp  | Timestamp patient inputs & directives | Check timestamps to ensure patients are not directed without providing any info                 |
+| Tactic 4   |                                       |                 |
+| Tactic 5   |                                       |                 |
 
 # 3. Design Patterns
 For your project, identify and plan at least five design patterns in your design and system. It should be a pattern that you implement. On your Wiki, create a section, "Design Patterns," where you describe each design pattern in general and how they manifest in your design and system. Implement the code for these five design patterns in your project.
