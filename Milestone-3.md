@@ -21,13 +21,13 @@ Work through the checklist to decide how to address your system's quality attrib
 * Are there mechanisms to handle eventual consistency and ensure data reliability?
 * Are alerts configured to notify the appropriate teams of availability issues promptly?
 
-| Tactic     | Manifestation                      | Tactic Test Plan                                                                |
-|------------|------------------------------------|---------------------------------------------------------------------------------|
-| Redundancy | Store backup data of call summaries| Run the system overnight, check in the morning if the system stored backup data |
-| Tactic 2   |                                    |                 |
-| Tactic 3   |                                    |                 |
-| Tactic 4   |                                    |                 |
-| Tactic 5   |                                    |                 |
+| Tactic     | Manifestation                       | Tactic Test Plan                                                                |
+|------------|-------------------------------------|---------------------------------------------------------------------------------|
+| Redundancy | Store backup data of call summaries | Run the system overnight, check in the morning if the system stored backup data |
+| Tactic 2   |                                     |                 |
+| Tactic 3   |                                     |                 |
+| Tactic 4   |                                     |                 |
+| Tactic 5   |                                     |                 |
 
 # 3. Design Patterns
 For your project, identify and plan at least five design patterns in your design and system. It should be a pattern that you implement. On your Wiki, create a section, "Design Patterns," where you describe each design pattern in general and how they manifest in your design and system. Implement the code for these five design patterns in your project.
