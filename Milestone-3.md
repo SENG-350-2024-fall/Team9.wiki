@@ -3,10 +3,8 @@
 - Create our main code file
 - Create a function to prompt patient for contact information and injury
 - Create function to connect to hotline nurse
-- Create function to add to general practionner waitlist
+- Create function to add to general practitioner waitlist
 - Create function to add to emergency room waitlist
-- Update the Patient use case diagram as we will not store data, so patients cannot create accounts, thus also removing the need for the login and logout use cases
-
 
 ## Milestone 4
 - GUI for system
