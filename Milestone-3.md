@@ -23,7 +23,7 @@ Work through the checklist to decide how to address your system's quality attrib
 | Redundancy  | Store backup data of call summaries   | Run the system overnight, check in the morning if the system stored backup data                |
 | Exceptions  | Exception detection                   | Delete call_summaries.txt, for example, to see if the system handles this situation gracefully |
 | Timestamp   | Timestamp patient inputs & directives | Check timestamps to ensure patients are not directed without providing any info                |
-| Degradation |                                       | Check that view nearby hospital is dr |
+| Heartbeat   | Print heartbeat message periodically  | Run the system overnight, check later if the heartbeat messages printed as expected            |
 | Tactic 5   |                                        |                 |
 
 # 3. Design Patterns
