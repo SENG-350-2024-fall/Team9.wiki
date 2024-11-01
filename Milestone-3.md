@@ -10,14 +10,14 @@
 - GUI for system
 
 # 2. Architectural Tactic for Availability
-## Checklist/Questions for Availability Monitoring
+## 2.1 Checklist/Questions for Availability Monitoring
 * What monitoring tools or services are in place to observe system health?
 * How does the monitoring system handle alerting in case of an anomaly?
 * Is data replication used to enhance availability?
 * How frequently is data synchronized between replicas, and what is the impact on system performance?
 * Are there mechanisms to ensure data reliability?
 
-## Tactics, Manifestations and Tactic Test Summaries        
+## 2.2 Tactics, Manifestations and Tactic Test Summaries        
 | Tactic       | Manifestation                         | Tactic Test Summary                                                                           |
 |--------------|---------------------------------------|-----------------------------------------------------------------------------------------------|
 | Redundancy   | Store backup data of call summaries   | Test the system overnight, check in the morning if the system stored backup data              |
