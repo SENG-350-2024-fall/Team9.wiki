@@ -10,7 +10,6 @@
 - GUI for system
 
 # 2. Architectural Tactic for Availability
-Work through the checklist to decide how to address your system's quality attribute of Availability. Select appropriate architectural tactics to ensure availability based on your decisions. Your architecture should use at least five architectural availability tactics. Implement the code for these five architectural tactics in your project. On your Wiki, create a section "Architecture Tactics - Availability" where you (1) include your checklist or set of questions/criteria to assess and evaluate architecture tactic, (2) the architecture tactic you selected, (3) how this tactic is manifested in your design, and (4) how you plan to test whether your quality attribute objective will be met. 
 ## Checklist/Questions for Availability Monitoring
 * What monitoring tools or services are in place to observe system health?
 * How does the monitoring system handle alerting in case of an anomaly?
@@ -18,6 +17,7 @@ Work through the checklist to decide how to address your system's quality attrib
 * How frequently is data synchronized between replicas, and what is the impact on system performance?
 * Are there mechanisms to ensure data reliability?
 
+## Tactics, Manifestations and Tactic Test Summaries        
 | Tactic       | Manifestation                         | Tactic Test Summary                                                                           |
 |--------------|---------------------------------------|-----------------------------------------------------------------------------------------------|
 | Redundancy   | Store backup data of call summaries   | Test the system overnight, check in the morning if the system stored backup data              |
