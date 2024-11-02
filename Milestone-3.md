@@ -35,7 +35,7 @@ We implemented the chain of responsibility design pattern in the triage process 
 * Finally, the GP will pass the patient on to the ED if the patient's case is still to severe for the GP to handle.
 ## 3.2 Observer
 We used the observer pattern because we realized it is helpful that Mr. ED can notify all patients in the system at once (see ObserverComponents.java). With the observer pattern in our design, all patients get the message "Mr. ED notifying all patients." by default. But, we can change the string that the message contains to provide more useful information as needed.
-# 3.3 Observer 
+## 3.3 Decorator
 Because Nurses can have various specializations ...
 
 # 4. Updated Design Diagrams and System Description
