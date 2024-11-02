@@ -28,6 +28,8 @@
 
 # 3. Design Patterns
 For your project, identify and plan at least five design patterns in your design and system. It should be a pattern that you implement. On your Wiki, create a section, "Design Patterns," where you describe each design pattern in general and how they manifest in your design and system. Implement the code for these five design patterns in your project.
+## 3.1 Chain of Responsibility 
+We implemented the chain of responsibility design pattern in the triage process of our Mr. ED system (see the file ResponsibilityChain.java). We want patients to be handling by a hotline nurse (HN), general practitioner (GP) or an emergency department (ED) ordered by severity. The big picture of this handling chain is as follows. The patient is first handled by an HN if possible. If the HN cannot handle the patient due to the patient's case severity, the HN will pass the patient on to the GP. Finally, the GP will pass the patient on to the ED if the patient's case is still to severe for the GP to handle.
 
 # 4. Updated Design Diagrams and System Description
 ## 4.1 Class Diagram 
