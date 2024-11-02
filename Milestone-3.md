@@ -33,6 +33,7 @@ We implemented the chain of responsibility design pattern in the triage process 
 * The patient is first handled by an HN if possible.
 * If the HN cannot handle the patient due to the patient's case severity, the HN will pass the patient on to the GP. 
 * Finally, the GP will pass the patient on to the ED if the patient's case is still to severe for the GP to handle.
+## 3.2 Observer
 
 # 4. Updated Design Diagrams and System Description
 ## 4.1 Class Diagram 
