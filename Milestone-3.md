@@ -21,7 +21,7 @@
 | Tactic       | Manifestation                         | Tactic Test Summary                                                                           |
 |--------------|---------------------------------------|-----------------------------------------------------------------------------------------------|
 | Redundancy   | Store backup data of call summaries   | Test the system overnight, check in the morning if the system stored backup data              |
-| Exceptions   | Exception detection                   | Delete call_summaries.txt, for example, to test if the system handles situation gracefully    |
+| Exceptions   | Exception detection                   | Delete call_summaries.txt, for example, to test if the system handles situation logically     |
 | Timestamp    | Timestamp heartbeat outputs           | Check timestamps to test that events happen in the correct sequence                           |
 | Heartbeat    | Print heartbeat message periodically  | Test the system overnight, check later if the heartbeat messages printed as expected          |
 | Sanity Check | Check that ipinfo.io/json is ok       | Test that the sanity check detects when there is a connection issue with ipinfo.io/json       |
