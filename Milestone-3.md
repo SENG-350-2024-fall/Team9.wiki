@@ -14,6 +14,7 @@
 - Completed code for all actors in the system with command line output 
 - Completed integration of availability tactics and design patterns
 - ED Manager code is mostly stubs but we will replace the stubs with functional code where feasible
+- Hotline Nurse still needs code for autoLogPatientCall() and directPatientAfterCall()
 
 # 2. Architectural Tactic for Availability
 ## 2.1 Checklist/Questions for Availability Monitoring
