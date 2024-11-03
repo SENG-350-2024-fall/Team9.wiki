@@ -155,8 +155,14 @@ We made the following change to the Level 1 Emergency Rooms Data Flow Diagram:
 - Since the system analyzes patients based on their severity, the Virtual Triage data store now sends the Patient Severity data flow
 ### 4.6.6 Level 1 Patient Accounts Data Flow Diagram
 Because our Mr. ED system will not support accounts as explained in Section 4.1.2, there is no longer a data flow diagram for patient accounts. 
-### 4.6.7 Level 1 GP Appointments Data Flow Diagram
+### 4.6.7 Level 1 General Practitioner (GP) Appointments Data Flow Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/Level1DFDGPAppointments.drawio.png)<br>
+We made the following changes to the Level 1 GP Appointments Data Flow Diagram:
+- Replaced Patient Accounts data store with Virtual Triage data store since our Mr. ED system will not support accounts as explained in Section 4.1.2 
+- The Virtual Triage data store sends Patient Appointment flow to the GP Appointments Process since the triage actually sets up the GP's appointments 
+- Instead of diagnoses, the GP data store now sends Approvals/Overrides flows for appointments where the patient does not necessarily require a diagnoses or for cases where the GP must override the scheduled appointment and send the patient to emergency 
+- The Diagnose Patient process now goes by Approve/Override Appointment corresponding to the Approvals/Overrides flows now sent by the GP (the GP will still diagnose patients here in appointments if appropriate)
+- The Approve/Override Appointment process sends Appointment Completion data to the Patient data store which represents info that the GP conducted the appointment and diagnosed the patient as required or overrode the appointment and sent the patient to emergency.
 
 ## 4.7 Updated Entity Relationship Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/ERD.drawio.png)
