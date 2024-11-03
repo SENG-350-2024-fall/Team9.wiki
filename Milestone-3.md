@@ -13,6 +13,7 @@
 - Improving code quality 
 - Code for hotline nurse autoLogPatientCall() and directPatientAfterCall()
 - Code for general practitioner overriding appointments and sending a patient straight to the ER
+- Anything we may have missed looking over in the previous milestones 
 
 ## Pre Milestone 3 Report 
 - Completed code for all actors in the system with command line output 
@@ -92,7 +93,7 @@ We modified the GP sequence diagram by removing sequences segments handling pres
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_Patient_Basic_SequenceDiagram.png)<br>
 As explained in Section 4.1.2, our Mr. ED system will not support accounts. Thus, we removed account creation and log in/out sequence segments from the Patient Basic State Machine Diagram and modified the diagram to only describe viewing nearby hospitals and their wait times.
 ### 4.3.5 Patient Complex Sequence Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20P2_SequenceDiagram.drawio.png)<br>
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20P2_SequenceDiagram.drawio.png)<br>
 As explained in Section 4.1.2, patients will not have a view virtual triage response option due to security regarding patients medical history data and the complexity of functionally analyzing that data. Therefore we removed sequence segments relating to viewing virtual triage response from the above diagram. Additionally, we renamed LoginGUI to HomePageGUi and HomePageGUi to MrEDSystemGUI to better reflect the patient position in the sequence. Lastly, we shifted the WaitListGUI sequence segment from the middle to the end of the sequence. Having WaitListGUI at the end of the sequence more accurately communicates when the patient enters that sequence segement. 
 
 ## 4.4 Updated Activity Diagram
@@ -125,7 +126,7 @@ We made one minor change, renaming the patient's injury attribute with severity 
 
 ## 4.8 Updated  Component Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Component.png)<br>
-
+We removed the sign up component since our Mr. ED system will not support accounts (see Section 4.1.2). As patients will not have account we also removed Patient DB since we will not be storing 
 
 ## 4.9 Updated System Description 
 The Mr. ED's system will serve patients who require medical attention. The system will ask them to provide the severity of their ailment and provide personal information. Based on registration data, the Mr. ED system will guide the patient through a "virtual triage" which will queue the patient’s based on the current queue of patients and the severity of the health issue. The system will then decide whether the patient needs emergency care, general practitioner care or a nurse hotline call. If the patient needs to visit an emergency department, they will wait at home for their appointment according to the current wait time from the Mr. ED's system. If the patient is not present for their given appointment time, the Emergency Department Manager, who is responsible for maintaining patient flow in the emergency department, may bump any absent patients off. Notifications will inform patients when they can visit the emergency department, update them on the progress of their condition's assessment, and provide guidance on any actions they should take. The Mr. ED's system also has functionality that allows the Emergency Department Manager to view and track statistics of their emergency department.<br>
