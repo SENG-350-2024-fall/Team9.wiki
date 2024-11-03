@@ -55,13 +55,13 @@ Because members of the same family may share the same info such as phone number 
 # 4. Updated Design Diagrams and System Description
 ## 4.1 Class Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/Mister_ED_ClassDiagram.drawio.png)<br>
-Mr. ED Main Class Notes:<br> 
-The system does not need know the capacity of hospital wait rooms. It will just hold the percentage capacity that the ED manager sets. Thus we removed WaitRoomCapacities: Array from the Mr. ED Main Class attributes. GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed methods for emailing prescriptions from this class. GPs execute appointment override so we can assume the system will always accept these overrides. Thus, Mr. ED Main Class does not need acceptPractitionerOverride().<br> 
-Patient Class Notes:<br>
+### 4.1.1 Mr. ED Main Class Changes/Notes
+The system does not need know the capacity of hospital wait rooms. It will just hold the percentage capacity that the ED manager sets. Thus we removed "WaitRoomCapacities: Array" from the Mr. ED Main Class attributes. GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed methods for emailing prescriptions from this class. GPs execute appointment override so we can assume the system will always accept these overrides. Thus, Mr. ED Main Class does not need acceptPractitionerOverride().
+### 4.1.2 Patient Class Changes/Notes
 The system will not support accounts to limit the risk to user data. Thus, we removed account creation and log in/out methods. Additionally, we removed joinCall() and joinHotlineQueue() and incorporated these methods into callNurseHotline(). We also removed configureCallSettings() as this is an ability we want to restrict to the Hotline Nurse, for security reasons, through autoLogPatientCall(). We removed viewVirtualTriageResponse as this involves analyzing a patients medical history since, for security, the system will only have access to current patient symptoms and not medical history. We renamed viewWaitlist() into join&ViewWaitlist() to better reflect what occurs. <br> 
-ED Manager Class Notes:<br> 
+### 4.1.3 ED Manager Class Changes/Notes 
 We deemed implementing autoScheduleStaffShifts() unfeasible so we removed this method.<br>
-General Practitioner (GP) Class Notes:<br> 
+### 4.1.4 General Practitioner (GP) Class Changes/Notes
 Seeing and diagnosing patients is an in person activity. So we removed these methods from this class. GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed log prescription method from this class. 
 
 ## 4.2 Updated Use Case Diagrams
