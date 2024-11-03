@@ -1,22 +1,26 @@
 # 1. Incremental Construction 
 ## Milestone 3
-- Create our main code file
-- Create a function to prompt patient for contact information and injury
-- Create function to connect to hotline nurse
-- Create function to add to general practitioner waitlist
-- Create function to add to emergency room waitlist
+- Create and complete our main code files and files for each system actor 
+- Represent system functionality using command line interface 
+- Apply availability tactics to the implemented code 
+- Apply design patterns to the implemented code
 
 ## Milestone 4
 - GUI for system
 - Replacing some print statements with more concrete functionality
+- Improving code quality 
+
+## Pre Milestone 3 Report 
+- Completed code for all actors in the system 
+- ED Manager code is mostly stubs but we will replace the stubs with functional code where feasible
 
 # 2. Architectural Tactic for Availability
 ## 2.1 Checklist/Questions for Availability Monitoring
-* What monitoring tools or services are in place to observe system health?
-* How does the monitoring system handle alerting in case of an anomaly?
-* Is data replication used to enhance availability?
-* How frequently is data synchronized between replicas, and what is the impact on system performance?
-* Are there mechanisms to ensure data reliability?
+- What monitoring tools or services are in place to observe system health?
+- How does the monitoring system handle alerting in case of an anomaly?
+- Is data replication used to enhance availability?
+- How frequently is data synchronized between replicas, and what is the impact on system performance?
+- Are there mechanisms to ensure data reliability?
 
 ## 2.2 Tactics, Manifestations and Tactic Test Summaries        
 | Tactic       | Manifestation                         | Tactic Test Summary                                                                           |
@@ -31,9 +35,9 @@
 For your project, identify and plan at least five design patterns in your design and system. It should be a pattern that you implement. On your Wiki, create a section, "Design Patterns," where you describe each design pattern in general and how they manifest in your design and system. Implement the code for these five design patterns in your project.
 ## 3.1 Chain of Responsibility 
 We implemented the chain of responsibility design pattern in the triage process of our Mr. ED system (see the file ResponsibilityChain.java). We want patients to be handling by a hotline nurse (HN), general practitioner (GP) or an emergency department (ED) ordered by severity. The big picture of this handling chain is as follows: 
-* The patient is first handled by an HN if possible.
-* If the HN cannot handle the patient due to the patient's case severity, the HN will pass the patient on to the GP. 
-* Finally, the GP will pass the patient on to the ED if the patient's case is still to severe for the GP to handle.
+- The patient is first handled by an HN if possible.
+- If the HN cannot handle the patient due to the patient's case severity, the HN will pass the patient on to the GP. 
+- Finally, the GP will pass the patient on to the ED if the patient's case is still to severe for the GP to handle.
 ## 3.2 Observer
 We used the observer pattern because we realized it is helpful that Mr. ED can notify all patients in the system at once (see ObserverComponents.java). With the observer pattern in our design, all patients get the message "Mr. ED notifying all patients." by default. But, we can change the string that the message contains to provide more useful information as needed.
 ## 3.3 Decorator
