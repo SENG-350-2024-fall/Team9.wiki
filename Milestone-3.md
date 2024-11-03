@@ -87,7 +87,7 @@ We deemed implementing autoScheduleStaffShifts() unfeasible. Thus, the sequence 
 ### 4.3.4 General Practitioner (GP) Sequence Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/GP_SequenceDiagram.drawio.png)<br>
 Modified GP sequence diagram by removing sequences segments handling prescriptions to align with the changes made to the GP's use cases as described in Section 4.2.2 above. 
-### 4.4.4 Hotline Nurse (HN) Sequence Diagram
+### 4.3.5 Hotline Nurse (HN) Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/Nurse_Hotline_SequenceDiagram.drawio.png)
 The current design of our Mr. ED system now has the waitlist and call summary in the same view. Therefore, the HN diagram should not have a separate sequence segment for the call summary views. So, we combined the waitlist and call summary into one sequence segment to align with the our system's implementation. 
 
