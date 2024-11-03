@@ -71,6 +71,8 @@ We updated the Patient use case diagram as we will not store data, so patients w
 ### 4.2.2 General Practitioner Use Case Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/General_Practitioner_UseCaseDiagram.drawio.png)<br>
 Accepting patients should include seeing and diagnosing patients, so we added the required includes arrows. GPs can send prescription by email, so Mr. ED does not need to handle that data. Thus, we removed visuals relating to prescription handling from this class. The system should set up appointments without input from the GP. The GP's only input on the appointment setup should be overriding the appointments after the setup. This input is shown by the includes arrow from override to setup use cases.  
+### 4.2.3 Emergency Department Manager Use Case Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/ED_Manager_UseCaseDiagram.drawio.png)
 
 ## 4.2 Updated Sequence Diagrams
 ### 4.2.1 Emergency Department Manager (EDM) Sequence Diagram
