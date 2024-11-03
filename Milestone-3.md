@@ -125,9 +125,9 @@ We made the following changes to the Context Level Data Flow Diagram:
 - Changed Medical History and Information data flow to Patient Info as the system will not use medical history data as explained in Section 4.1.2
 - Removed Diagnoses data flow as there's cases where the appointment is a consultation and the patient does not necessarily require a diagnoses
 - Renamed Approve Appointments data flow to Approve/Override Appointments to account for cases when the general practitioner (GP) overrides appointments
-### 4.6.2 Level O Data Flow Diagram
+### 4.6.2 Level 0 Data Flow Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/DFDLevel0.drawio.png)<br>
-We made the following changes to the Level O Data Flow Diagram: 
+We made the following changes to the Level 0 Data Flow Diagram: 
 - Removed Patient Accounts process since our Mr. ED system will not support accounts as explained in Section 4.1.2 
 - Removed data flows relating to the Patient Accounts process since we removed the Patient Accounts process
 - Patient now sends the Patient Info flow to the Virtual Triage process as the system won't store this info in accounts as explained in Section 4.1.2 
