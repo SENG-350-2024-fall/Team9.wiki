@@ -59,7 +59,7 @@ Because members of the same family may share the same info such as phone number 
 ### 4.1.1 Mr. ED Main Class Changes/Notes
 The system does not need know the capacity of hospital wait rooms. It will just hold the percentage capacity that the ED manager sets. Thus we removed "WaitRoomCapacities: Array" from the Mr. ED Main Class attributes. GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed methods for emailing prescriptions from this class. GPs execute appointment override so we can assume the system will always accept these overrides. Thus, Mr. ED Main Class does not need acceptPractitionerOverride().
 ### 4.1.2 Patient Class Changes/Notes
-The system will not support accounts to limit the risk to user data. Thus, we removed account creation and log in/out methods. Additionally, we removed joinCall() and joinHotlineQueue() and incorporated these methods into callNurseHotline(). We also removed configureCallSettings() as this is an ability we want to restrict to the Hotline Nurse, for security reasons, through autoLogPatientCall(). We removed viewVirtualTriageResponse as this involves analyzing a patients medical history since, for security, the system will only have access to current patient symptoms and not medical history. We renamed viewWaitlist() into join&ViewWaitlist() to better reflect what occurs.
+The system will not support accounts to limit the risk to user data. Thus, we removed account creation and log in/out methods. Additionally, we removed joinCall() and joinHotlineQueue() and incorporated these methods into callNurseHotline(). We also removed configureCallSettings() as this is an ability we want to restrict to the Hotline Nurse, for security reasons, through autoLogPatientCall(). We removed viewVirtualTriageResponse as this involves analyzing a patients medical history since, for security and simplicity, the system will only have access to current patient symptoms and not medical history. We renamed viewWaitlist() into join&ViewWaitlist() to better reflect what occurs.
 ### 4.1.3 ED Manager Class Changes/Notes 
 We deemed implementing autoScheduleStaffShifts() unfeasible so we removed this method.
 ### 4.1.4 General Practitioner (GP) Class Changes/Notes
@@ -91,8 +91,7 @@ Modified GP sequence diagram by removing sequences segments handling prescriptio
 As explained in Section 4.1.2, our Mr. ED system will not support accounts. Thus, we removed account creation and log in/out sequence segments from the Patient Basic State Machine Diagram and modified the diagram to only describe viewing nearby hospitals and their wait times.
 ### 4.3.5 Patient Complex Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20P2_SequenceDiagram.drawio.png)<br>
-
-
+As explained in Section 4.1.2, patients will not have a view virtual triage response option due to security regarding patients medical history data and the complexity of functionally analyzing that data. Therefore we removed sequence segments relating to viewing virtual triage response from the above diagram. 
 
 ## 4.4 Updated State Machine Diagrams
 ### 4.4.1 Emergency Department Manager State Machine Diagram
