@@ -125,7 +125,7 @@ As explained in Section 4.1.2, patients will not have a view virtual triage resp
 We made one minor change, renaming the patient's injury attribute with severity since severity is the key measure our system now uses to assess patients.
 
 ## 4.8 Updated Component Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Component.drawio.png)<br>
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20ComponentDiagram.drawio.png)<br>
 The only change we made is replacing the Sign Up component with the Enters Info component. This change makes the above diagram consistent with our Mr. ED system not supporting accounts (see Section 4.1.2). 
 
 ## 4.9 Updated System Description 
