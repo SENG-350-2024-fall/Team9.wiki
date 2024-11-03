@@ -85,7 +85,7 @@ The current design of our Mr. ED system now has the waitlist and call summary in
 We deemed implementing autoScheduleStaffShifts() unfeasible. Thus, the sequence diagram for the EDM no longer includes sequence segments for auto scheduling shifts for the hospital staff in the emergency department of the EDM.
 ### 4.3.3 General Practitioner (GP) Sequence Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/GP_SequenceDiagram.drawio.png)<br>
-Modified GP sequence diagram by removing sequences segments handling prescriptions to align with the changes made to the GP's use cases as described in Section 4.2.2 above. Note that the message appointment complete assumes there's cases where the appointment was maybe a consultation and the patient does not actually require a diagnoses.  
+We modified the GP sequence diagram by removing sequences segments handling prescriptions to align with the changes made to the GP's use cases as described in Section 4.2.2 above. Note that the message "appointment complete" assumes there's cases where the appointment was maybe a consultation and the patient does not actually require a diagnoses.  
 ### 4.3.4 Patient Basic Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_Patient_Basic_SequenceDiagram.png)<br>
 As explained in Section 4.1.2, our Mr. ED system will not support accounts. Thus, we removed account creation and log in/out sequence segments from the Patient Basic State Machine Diagram and modified the diagram to only describe viewing nearby hospitals and their wait times.
