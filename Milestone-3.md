@@ -104,6 +104,7 @@ The current design of our Mr. ED system now has the waitlist and call summary in
 implementation. Additionally, as explained in Section 4.1.2, our Mr. ED system will not support accounts. Therefore, we removed state transitions for logging in/out.
 ### 4.5.2 Emergency Department Manager State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20ED_Manager_SMD.png)<br>
+We deemed implementing autoScheduleStaffShifts() unfeasible. Thus, the state diagram for the EDM no longer includes states for auto scheduling shifts for the hospital staff in the emergency department of the EDM. We also added a state for rescheduling due to patients running late for their appointments to delineate this rescheduling function outside of the more general processes in the using WaitRoomManagerGUI state. 
 
 ## 4.5.? Patient Basic State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Patient%20Basic%20SMD.png)<br>
