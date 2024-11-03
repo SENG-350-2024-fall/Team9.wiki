@@ -11,7 +11,8 @@
 - Improving code quality 
 
 ## Pre Milestone 3 Report 
-- Completed code for all actors in the system 
+- Completed code for all actors in the system with command line output 
+- Completed integration of availability tactics and design patterns
 - ED Manager code is mostly stubs but we will replace the stubs with functional code where feasible
 
 # 2. Architectural Tactic for Availability
