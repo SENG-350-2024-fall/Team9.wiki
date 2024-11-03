@@ -91,7 +91,7 @@ Modified GP sequence diagram by removing sequences segments handling prescriptio
 As explained in Section 4.1.2, our Mr. ED system will not support accounts. Thus, we removed account creation and log in/out sequence segments from the Patient Basic State Machine Diagram and modified the diagram to only describe viewing nearby hospitals and their wait times.
 ### 4.3.5 Patient Complex Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20P2_SequenceDiagram.drawio.png)<br>
-As explained in Section 4.1.2, patients will not have a view virtual triage response option due to security regarding patients medical history data and the complexity of functionally analyzing that data. Therefore we removed sequence segments relating to viewing virtual triage response from the above diagram. 
+As explained in Section 4.1.2, patients will not have a view virtual triage response option due to security regarding patients medical history data and the complexity of functionally analyzing that data. Therefore we removed sequence segments relating to viewing virtual triage response from the above diagram. Additionally, we renamed LoginGUI to HomePageGUi and HomePageGUi to MrEDSystemGUI to better reflect the patient position in the sequence. Lastly, we shifted the WaitListGUI sequence segment from the middle to the end of the sequence. Having WaitListGUI at the end of the sequence more accurately communicates when the patient enters that sequence segement. 
 
 ## 4.4 Updated State Machine Diagrams
 ### 4.4.1 Emergency Department Manager State Machine Diagram
