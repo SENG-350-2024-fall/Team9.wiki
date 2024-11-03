@@ -62,7 +62,7 @@ The system will not support accounts to limit the risk to user data. Thus, we re
 ### 4.1.3 ED Manager Class Changes/Notes 
 We deemed implementing autoScheduleStaffShifts() unfeasible so we removed this method.<br>
 ### 4.1.4 General Practitioner (GP) Class Changes/Notes
-Seeing and diagnosing patients is an in person activity. So we removed these methods from this class. GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed log prescription method from this class. 
+Seeing and diagnosing patients is an in person activity. So we removed these methods from this class. Furthermore, GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed log prescription method from this class. 
 
 ## 4.2 Updated Use Case Diagrams
 ### 4.2.1 Patient Actor Use Case Diagram (PUCD)
