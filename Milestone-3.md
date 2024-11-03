@@ -8,6 +8,7 @@
 
 ## Milestone 4
 - GUI for system
+- Replacing some print statements with more concrete functionality
 
 # 2. Architectural Tactic for Availability
 ## 2.1 Checklist/Questions for Availability Monitoring
