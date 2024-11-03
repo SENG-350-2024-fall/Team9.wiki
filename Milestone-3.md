@@ -6,6 +6,7 @@
 - Apply design patterns to the implemented code
 
 ## Milestone 4
+- More specific notifications for communicating info to patients 
 - GUI for system
 - Replacing some ED manager print statements with more concrete functionality
 - Improving code quality 
