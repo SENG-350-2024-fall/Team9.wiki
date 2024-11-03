@@ -82,7 +82,7 @@ We deemed implementing autoScheduleStaffShifts() unfeasible so we removed that u
 We deemed implementing autoScheduleStaffShifts() unfeasible. Thus, the sequence diagram for the EDM no longer includes sequence segments for auto scheduling shifts for the hospital staff in the emergency department of the EDM.
 ### 4.3.2 Patient Basic Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_Patient_Basic_SequenceDiagram.png)<br>
-The system will not support accounts. Thus, we removed account creation and log in/out sequence segments from the Patient Basic State Machine Diagram and modified the diagram to only describe viewing nearby hospitals and their wait times.
+As explained in Section 4.1.2, our Mr. ED system will not support accounts. Thus, we removed account creation and log in/out sequence segments from the Patient Basic State Machine Diagram and modified the diagram to only describe viewing nearby hospitals and their wait times.
 ### 4.3.3 Patient Complex Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20P2_SequenceDiagram.drawio.png)<br>
 ### 4.3.4 General Practitioner (GP) Sequence Diagram 
