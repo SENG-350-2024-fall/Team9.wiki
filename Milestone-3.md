@@ -156,7 +156,7 @@ We made the following change to the Level 1 Emergency Rooms Data Flow Diagram:
 ### 4.6.6 Level 1 Patient Accounts Data Flow Diagram
 Because our Mr. ED system will not support accounts as explained in Section 4.1.2, there is no longer a data flow diagram for patient accounts. 
 ### 4.6.7 Level 1 GP Appointments Data Flow Diagram
-![Diagram Description]()
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/Level1DFDGPAppointments.drawio.png)<br>
 
 ## 4.7 Updated Entity Relationship Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/ERD.drawio.png)
