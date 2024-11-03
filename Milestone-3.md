@@ -176,10 +176,16 @@ The Mr. ED's system will serve patients who require medical attention. The syste
 
 # 5. Contributions
 ## Amir Abdullahi
-He contributed stuff, he did a fantastic job!   
+- Updated diagrams from previous milestones that were not relevant anymore with descriptions.
+- Updated system description from milestone 1 
+- Implemented availability tactics and design patterns 
+- Did coding for the class Patient.java and Main.java
 ## Elior Desage
-Updated the diagrams and descriptions from previous milestones that were not relevant anymore. 
+- Updated diagrams from previous milestones that were not relevant anymore with descriptions. 
 ## Justin Paetkau
-He contributed stuff, he did a spectacular job! 
+- Did coding for the class ED_Manager.java
+- Did coding for GeneralPractitioner.java
+- Did coding for the class Main.java
 ## Oliver Goodrum:<br> 
-He contributed stuff, he did a terrific job!
+- Did coding for HotlineNurse.java
+- Did coding for the class Main.java
