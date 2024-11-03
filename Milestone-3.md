@@ -86,7 +86,7 @@ The system will no longer include autoscheduling from the Mister Ed's system to 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20P2_SequenceDiagram.drawio.png)<br>
 ## 4.2.4 General Practitioner (GP) Sequence Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/GP_SequenceDiagram.drawio.png)<br>
-Modified GP sequence diagram by removing sequences segments handling prescriptions to align with the changes made to the GP's use cases as described in 4.2.2. 
+Modified GP sequence diagram by removing sequences segments handling prescriptions to align with the changes made to the GP's use cases as described in Section 4.2.2. 
 
 ## 4.3 Updated State Machine Diagrams
 ## 4.3.1 Patient Basic State Machine Diagram
