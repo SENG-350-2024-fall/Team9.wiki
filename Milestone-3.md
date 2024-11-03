@@ -117,11 +117,17 @@ As explained in Section 4.1.2, our Mr. ED system will not support accounts. Thus
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20PatientComplexSMD.drawio.png)<br>
 As explained in Section 4.1.2, patients will not have a view virtual triage response option due to security regarding patients medical history data and the complexity of functionally analyzing that data. Therefore we removed states relating to viewing virtual triage response from the above diagram. Additionally, we shifted the Registered for Triage state to serve more as the focal point of the system. We focalized the Registered for Triage state as it is from this state where each patient will split off to seeing the general practitioner, going to the emergency department, calling the hotline nurse or viewing waitlist and thus completing their task. We also modified the necessary transitions to support focalizing the Registered for Triage state as shown above. Also as explained in Section 4.1.2, our Mr. ED system will not support accounts. Thus, we removed account creation and log in/out states from the Patient Complex State Machine Diagram. 
 
-## 4.? Component Model
+## 4.6 Updated Data Flow Diagrams
+
+## 4.7 Updated Entity Relationship Diagram 
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/ERD.drawio.png)
+We made one minor change, renaming the patient's injury attribute with severity since severity is the key measure our system now uses to assess patients.
+
+## 4.8 Updated  Component Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Component.png)<br>
 
 
-## 4.? Updated System Description 
+## 4.9 Updated System Description 
 The Mr. ED's system will serve patients who require medical attention. The system will ask them to provide the severity of their ailment and provide personal information. Based on registration data, the Mr. ED system will guide the patient through a "virtual triage" which will queue the patient’s based on the current queue of patients and the severity of the health issue. The system will then decide whether the patient needs emergency care, general practitioner care or a nurse hotline call. If the patient needs to visit an emergency department, they will wait at home for their appointment according to the current wait time from the Mr. ED's system. If the patient is not present for their given appointment time, the Emergency Department Manager, who is responsible for maintaining patient flow in the emergency department, may bump any absent patients off. Notifications will inform patients when they can visit the emergency department, update them on the progress of their condition's assessment, and provide guidance on any actions they should take. The Mr. ED's system also has functionality that allows the Emergency Department Manager to view and track statistics of their emergency department.<br>
 
 # 5. Contributions
