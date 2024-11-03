@@ -100,11 +100,11 @@ As explained in Section 4.1.2, our Mr. ED system will not support accounts. Ther
 ## 4.5 Updated State Machine Diagrams
 ### 4.5.1 Hotline Nurse (HN) State Machine Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/HotlineNurseStateDiagram.drawio.png)<br>
-The current design of our Mr. ED system now has the waitlist and call summary in the same view. Therefore, the HN diagram should not have a separate state for the call summary views. So, we combined the waitlist and call summary into one sequence segment to align with the our system's 
+The current design of our Mr. ED system now has the waitlist and call summary in the same view. Therefore, the HN diagram should not have a separate state for the call summary views. So, we combined the waitlist and call summary into one state to align with the our system's 
 implementation. Additionally, as explained in Section 4.1.2, our Mr. ED system will not support accounts. Therefore, we removed state transitions for logging in/out.
-
 ### 4.5.2 Emergency Department Manager State Machine Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20ED_Manager_SMD.png)<br>
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20ED_Manager_SMD.png)<br>
+
 ## 4.5.? Patient Basic State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Patient%20Basic%20SMD.png)<br>
 As explained in Section 4.1.2, our Mr. ED system will not support accounts. Thus, we removed account creation and log in/out states from the Patient Basic State Machine Diagram and modified the diagram to only describe viewing nearby hospitals and their wait times.
