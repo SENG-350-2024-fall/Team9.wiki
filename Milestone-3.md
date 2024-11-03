@@ -36,7 +36,7 @@ We implemented the chain of responsibility design pattern in the triage process 
 ## 3.2 Observer
 We used the observer pattern because we realized it is helpful that Mr. ED can notify all patients in the system at once (see ObserverComponents.java). With the observer pattern in our design, all patients get the message "Mr. ED notifying all patients." by default. But, we can change the string that the message contains to provide more useful information as needed.
 ## 3.3 Decorator
-Because Nurses can have various specializations ...
+Nurse can have various combinations of specializations. Therefore, we realized we should be able to decorate our hotline nurses to help our patients identify and connect to the hotline nurse best suited to address that patient's issue (see DecoratorComponents.java).
 
 # 4. Updated Design Diagrams and System Description
 ## 4.1 Class Diagram 
