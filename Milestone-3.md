@@ -4,6 +4,7 @@
 - Represent system functionality using command line interface 
 - Apply availability tactics to the implemented code 
 - Apply design patterns to the implemented code
+- Use text files and java list objects to mock databases as needed
 
 ## Milestone 4
 - More specific notifications for communicating info to patients 
@@ -16,6 +17,7 @@
 ## Pre Milestone 3 Report 
 - Completed code for all actors in the system with command line output 
 - Completed integration of availability tactics and design patterns
+- Used text files and java list objects to mock databases as needed
 - ED manager code is mostly stubs but we will replace the stubs with functional code where feasible
 - Hotline nurse still needs code for autoLogPatientCall() and directPatientAfterCall()
 - General practitioner still needs code for overriding appointments and sending a patient straight to the ER
