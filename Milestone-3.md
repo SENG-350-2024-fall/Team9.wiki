@@ -7,15 +7,17 @@
 
 ## Milestone 4
 - GUI for system
-- Replacing some print statements with more concrete functionality
+- Replacing some ED manager print statements with more concrete functionality
 - Improving code quality 
+- Code for hotline nurse autoLogPatientCall() and directPatientAfterCall()
+- Code for general practitioner overriding appointments and sending a patient straight to the ER
 
 ## Pre Milestone 3 Report 
 - Completed code for all actors in the system with command line output 
 - Completed integration of availability tactics and design patterns
-- ED Manager code is mostly stubs but we will replace the stubs with functional code where feasible
-- Hotline Nurse still needs code for autoLogPatientCall() and directPatientAfterCall()
-- General Practitioner still needs code for overriding appointments and sending a patient straight to the ER
+- ED manager code is mostly stubs but we will replace the stubs with functional code where feasible
+- Hotline nurse still needs code for autoLogPatientCall() and directPatientAfterCall()
+- General practitioner still needs code for overriding appointments and sending a patient straight to the ER
 
 # 2. Architectural Tactic for Availability
 ## 2.1 Checklist/Questions for Availability Monitoring
