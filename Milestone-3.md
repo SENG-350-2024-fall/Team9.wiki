@@ -137,9 +137,15 @@ We made the following changes to the Level 0 Data Flow Diagram:
 - Instead of Patient Symptoms, the Virtual Triage process now sends Patient Appointment to the GP Appointments Process since the triage actually sets up the appointments for the GP 
 - Instead of Patient Symptoms, the Virtual Triage process now sends Patient Severity to the Emergency Department Process since the Emergency Department actually further sorts the patients based on the severity of each patient
 ### 4.6.3 Level 1 Nurse Hotline Diagram 
-![Diagram Description]()
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/Level1DFDNurseHotline.drawio.png)
 We made the following changes to the Level 1 Nurse Hotline Diagram: 
-- Re
+- Replaced Patient Accounts data store with Virtual Triage data store since our Mr. ED system will not support accounts as explained in Section 4.1.2 
+- The Virtual Triage data store now sends the Call Summary flow to the Assign Patient to Nurse process as the summary is how the nurses delegate patients
+### 4.6.4 7.4 Level 1 Virtual Triage Data Flow Diagram
+![Diagram Description]()
+We made the following changes to the 7.4 Level 1 Virtual Triage Data Flow Diagram:
+-
+
 
 ## 4.7 Updated Entity Relationship Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/ERD.drawio.png)
