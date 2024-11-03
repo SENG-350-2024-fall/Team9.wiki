@@ -15,6 +15,7 @@
 - Completed integration of availability tactics and design patterns
 - ED Manager code is mostly stubs but we will replace the stubs with functional code where feasible
 - Hotline Nurse still needs code for autoLogPatientCall() and directPatientAfterCall()
+- General Practitioner still needs code for overriding appointments and sending a patient straight to the ER
 
 # 2. Architectural Tactic for Availability
 ## 2.1 Checklist/Questions for Availability Monitoring
