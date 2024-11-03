@@ -37,6 +37,8 @@ We implemented the chain of responsibility design pattern in the triage process 
 We used the observer pattern because we realized it is helpful that Mr. ED can notify all patients in the system at once (see ObserverComponents.java). With the observer pattern in our design, all patients get the message "Mr. ED notifying all patients." by default. But, we can change the string that the message contains to provide more useful information as needed.
 ## 3.3 Decorator
 Nurse can have various combinations of specializations. Therefore, we realized we should be able to decorate our hotline nurses to help our patients identify and connect to the hotline nurse best suited to address that patient's issue (see DecoratorComponents.java). Using decorators, when a patient connects to a hotline nurse, the system inform the patient of the nurses basic capabilities by default. Subsequently, depending on the patient's info the system may inform the patient that their nurse specializes in geriatric, pediatric and/or respiratory care. 
+# 3.4 Singleton
+We use singleton to ensure that we only have one instance of our Heartbeat, SanityCheck and Backup threads given that we only need one of each object to coordinate actions across the system. This use of singleton can be seen in Heartbeat.java, Backup.java and SanityCheck.java.
 
 # 4. Updated Design Diagrams and System Description
 ## 4.1 Class Diagram 
