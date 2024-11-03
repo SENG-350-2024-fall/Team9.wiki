@@ -118,7 +118,13 @@ As explained in Section 4.1.2, our Mr. ED system will not support accounts. Thus
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20PatientComplexSMD.drawio.png)<br>
 As explained in Section 4.1.2, patients will not have a view virtual triage response option due to security regarding patients medical history data and the complexity of functionally analyzing that data. Therefore we removed states relating to viewing virtual triage response from the above diagram. Additionally, we shifted the Registered for Triage state to serve more as the focal point of the system. We focalized the Registered for Triage state as it is from this state where each patient will split off to seeing the general practitioner, going to the emergency department, calling the hotline nurse or viewing waitlist and thus completing their task. We also modified the necessary transitions to support focalizing the Registered for Triage state as shown above. Also as explained in Section 4.1.2, our Mr. ED system will not support accounts. Thus, we removed account creation and log in/out states from the Patient Complex State Machine Diagram. 
 
-## 4.6 Updated Data Flow Diagrams
+## 4.6 Updated Data Flow Diagrams 
+### 4.6.1 Context Level Data Flow Diagram (CLDFD)
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/DFDContextLevel.drawio.png)
+We made the following changes to the CLDFD. 
+- Changed Medical History and Information data flow to Patient Info as the system will not use medical history data as explained in Section 4.1.2
+- Removed Diagnoses data flow as there's cases where the appointment was a consultation and the patient does not necessarily require a diagnoses
+- Renamed Approve Appointments data flow to Approve/Override Appointments to account for cases when the general practitioner overrides appointments
 
 ## 4.7 Updated Entity Relationship Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/ERD.drawio.png)
