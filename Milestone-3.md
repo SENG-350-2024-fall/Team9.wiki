@@ -77,27 +77,29 @@ Accepting patients should include seeing and diagnosing patients, so we added th
 We deemed implementing autoScheduleStaffShifts() unfeasible so we removed that use case. Additionally, due to some misunderstanding the Milestone 1 EDM use case diagram did not communicate some the use cases effectively. Therefore we made changes to remedy this situation in Milestone 3 as shown above.
 
 ## 4.3 Updated Sequence Diagrams
-### 4.3.1 Emergency Department Manager (EDM) Sequence Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_EDM_SequenceDiagram.png)<br>
-We deemed implementing autoScheduleStaffShifts() unfeasible. Thus, the sequence diagram for the EDM no longer includes sequence segments for auto scheduling shifts for the hospital staff in the emergency department of the EDM.
-### 4.3.2 Patient Basic Sequence Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_Patient_Basic_SequenceDiagram.png)<br>
-As explained in Section 4.1.2, our Mr. ED system will not support accounts. Thus, we removed account creation and log in/out sequence segments from the Patient Basic State Machine Diagram and modified the diagram to only describe viewing nearby hospitals and their wait times.
-### 4.3.3 Patient Complex Sequence Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20P2_SequenceDiagram.drawio.png)<br>
-### 4.3.4 General Practitioner (GP) Sequence Diagram 
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/GP_SequenceDiagram.drawio.png)<br>
-Modified GP sequence diagram by removing sequences segments handling prescriptions to align with the changes made to the GP's use cases as described in Section 4.2.2 above. 
-### 4.3.5 Hotline Nurse (HN) Sequence Diagram
+### 4.3.1 Hotline Nurse (HN) Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/Nurse_Hotline_SequenceDiagram.drawio.png)
 The current design of our Mr. ED system now has the waitlist and call summary in the same view. Therefore, the HN diagram should not have a separate sequence segment for the call summary views. So, we combined the waitlist and call summary into one sequence segment to align with the our system's implementation. 
+### 4.3.2 Emergency Department Manager (EDM) Sequence Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_EDM_SequenceDiagram.png)<br>
+We deemed implementing autoScheduleStaffShifts() unfeasible. Thus, the sequence diagram for the EDM no longer includes sequence segments for auto scheduling shifts for the hospital staff in the emergency department of the EDM.
+### 4.3.3 General Practitioner (GP) Sequence Diagram 
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/GP_SequenceDiagram.drawio.png)<br>
+Modified GP sequence diagram by removing sequences segments handling prescriptions to align with the changes made to the GP's use cases as described in Section 4.2.2 above. 
+### 4.3.4 Patient Basic Sequence Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_Patient_Basic_SequenceDiagram.png)<br>
+As explained in Section 4.1.2, our Mr. ED system will not support accounts. Thus, we removed account creation and log in/out sequence segments from the Patient Basic State Machine Diagram and modified the diagram to only describe viewing nearby hospitals and their wait times.
+### 4.3.5 Patient Complex Sequence Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20P2_SequenceDiagram.drawio.png)<br>
+
+
 
 ## 4.4 Updated State Machine Diagrams
-## 4.4.1 Patient Basic State Machine Diagram
+### 4.4.1 Emergency Department Manager State Machine Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20ED_Manager_SMD.png)<br>
+## 4.4.2 Patient Basic State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Patient%20Basic%20SMD.png)<br>
 The system will not support accounts. Thus, we removed account creation and log in/out states from the Patient Basic State Machine Diagram and modified the diagram to only describe viewing nearby hospitals and their wait times.
-### 4.4.2 Emergency Department Manager State Machine Diagram
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20ED_Manager_SMD.png)<br>
 ### 4.4.3 Patient Complex State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20PatientComplexSMD.drawio.png)<br>
 
