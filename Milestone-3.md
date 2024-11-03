@@ -4,7 +4,7 @@
 - Represent system functionality using command line interface 
 - Apply availability tactics to the implemented code 
 - Apply design patterns to the implemented code
-- Use text files and java list objects to mock databases as needed
+- Use text files, lists and/or other objects to represent databases as needed
 
 ## Milestone 4
 - More specific notifications for communicating info to patients 
@@ -150,10 +150,13 @@ We made the following changes to the Level 1 Virtual Triage Data Flow Diagram:
 - Since the Receive Patient Symptoms process now goes by Receive Patient Severity it now sends the Patient Severity data flow
 - Since Receive Patient Severity sends the Patient Severity data flow, the Process Patient Symptoms process now goes by Process Patient Severity  
 ### 4.6.5 Level 1 Emergency Rooms Data Flow Diagram
-![Diagram Description]()<br>
-We made the following changes to the Level 1 Emergency Rooms Data Flow Diagram:
--
-
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/Level1EmergencyRoomsDFD.drawio.png)<br>
+We made the following change to the Level 1 Emergency Rooms Data Flow Diagram:
+- Since the system analyzes patients based on their severity, the Virtual Triage data store now sends the Patient Severity data flow
+### 4.6.6 Level 1 Patient Accounts Data Flow Diagram
+Because our Mr. ED system will not support accounts as explained in Section 4.1.2, there is no longer a data flow diagram for patient accounts. 
+### 4.6.7 Level 1 GP Appointments Data Flow Diagram
+![Diagram Description]()
 
 ## 4.7 Updated Entity Relationship Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/ERD.drawio.png)
