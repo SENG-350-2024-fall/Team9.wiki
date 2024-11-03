@@ -39,6 +39,8 @@ We used the observer pattern because we realized it is helpful that Mr. ED can n
 Nurse can have various combinations of specializations. Therefore, we realized we should be able to decorate our hotline nurses to help our patients identify and connect to the hotline nurse best suited to address that patient's issue (see DecoratorComponents.java). Using decorators, when a patient connects to a hotline nurse, the system inform the patient of the nurses basic capabilities by default. Subsequently, depending on the patient's info the system may inform the patient that their nurse specializes in geriatric, pediatric and/or respiratory care. 
 ## 3.4 Singleton
 We use singleton to ensure that we only have one instance of our Heartbeat, SanityCheck and Backup threads given that we only need one of each object to coordinate actions across the system. This use of singleton can be seen in Heartbeat.java, Backup.java and SanityCheck.java.
+## 3.5 Prototype 
+Because members of the same family may share the same info such as phone number and email, we implemented the prototype pattern. With the prototype pattern the system can clone the family members and then only change the attributes of each family member that differ from the prototype. Using this pattern thus facilitates the system adding multiple patients who share some attributes (see Patient.java and Main.java).
 
 # 4. Updated Design Diagrams and System Description
 ## 4.1 Class Diagram 
