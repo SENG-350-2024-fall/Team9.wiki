@@ -84,26 +84,26 @@ We deemed implementing autoScheduleStaffShifts() unfeasible. Thus, the sequence 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_Patient_Basic_SequenceDiagram.png)<br>
 ### 4.3.3 Patient Complex Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20P2_SequenceDiagram.drawio.png)<br>
-## 4.2.4 General Practitioner (GP) Sequence Diagram 
+## 4.3.4 General Practitioner (GP) Sequence Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/GP_SequenceDiagram.drawio.png)<br>
-Modified GP sequence diagram by removing sequences segments handling prescriptions to align with the changes made to the GP's use cases as described in Section 4.2.2. 
+Modified GP sequence diagram by removing sequences segments handling prescriptions to align with the changes made to the GP's use cases as described in Section 4.2.2 above. 
 
-## 4.3 Updated State Machine Diagrams
-## 4.3.1 Patient Basic State Machine Diagram
+## 4.4 Updated State Machine Diagrams
+## 4.4.1 Patient Basic State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Patient%20Basic%20SMD.png)<br>
 The system will not support accounts. Thus, we removed account creation and log in/out states from the Patient Basic State Machine Diagram and modified the diagram to only describe viewing nearby hospitals and their wait times.
-### 4.3.2 Emergency Department Manager State Machine Diagram
+### 4.4.2 Emergency Department Manager State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20ED_Manager_SMD.png)<br>
-### 4.3.3 Patient Complex State Machine Diagram
+### 4.4.3 Patient Complex State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20PatientComplexSMD.drawio.png)<br>
 
-## 4.7 Activity Model
+## 4.? Activity Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Activity%20Model.png)<br>
 
-## 4.10 Component Model
+## 4.? Component Model
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Component.png)<br>
 
-## 4.11 Updated System Description 
+## 4.? Updated System Description 
 The Mr. ED's system will serve patients who require medical attention. The system will ask them to provide the severity of their ailment and provide personal information. Based on registration data, the Mr. ED system will guide the patient through a "virtual triage" which will queue the patient’s based on the current queue of patients and the severity of the health issue. The system will then decide whether the patient needs emergency care, general practitioner care or a nurse hotline call. If the patient needs to visit an emergency department, they will wait at home for their appointment according to the current wait time from the Mr. ED's system. If the patient is not present for their given appointment time, the Emergency Department Manager, who is responsible for maintaining patient flow in the emergency department, may bump any absent patients off. Notifications will inform patients when they can visit the emergency department, update them on the progress of their condition's assessment, and provide guidance on any actions they should take. The Mr. ED's system also has functionality that allows the Emergency Department Manager to view and track statistics of their emergency department.<br>
 
 # 5. Contributions
