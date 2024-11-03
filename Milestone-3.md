@@ -106,7 +106,7 @@ implementation. Additionally, as explained in Section 4.1.2, our Mr. ED system w
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20ED_Manager_SMD.png)<br>
 As explained in Section 4.1.3, we deemed implementing autoScheduleStaffShifts() unfeasible. Thus, the state diagram for the EDM no longer includes states for auto scheduling shifts for the hospital staff in the emergency department of the EDM. We also added a state for rescheduling due to patients running late for their appointments to delineate this rescheduling function outside of the more general processes in the using WaitRoomManagerGUI state. 
 ### 4.5.3 General Practitioner (GP) State Machine Diagram 
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/GeneralPractitionerStateDiagram.drawio.png)
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/GeneralPractitionerStateDiagram.drawio.png)<br>
 Modified GP state machine diagram by removing the states handling prescriptions to align with the changes made to the GP's use cases as described in Section 4.2.2 above. Furthermore, we renamed the GP Diagnoses Patient transition to Appointment Complete. This renamed transition now accounts for cases where the appointment was maybe a consultation and the patient does not actually require a diagnoses. Lastly, we renamed the Viewing Appointment state to Viewing Appointments to better cohere with what we want implemented in our system. 
 ### 4.5.4 Patient Basic State Machine Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated%20Patient%20Basic%20SMD.png)<br>
