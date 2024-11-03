@@ -58,9 +58,9 @@ Because members of the same family may share the same info such as phone number 
 ### 4.1.1 Mr. ED Main Class Changes/Notes
 The system does not need know the capacity of hospital wait rooms. It will just hold the percentage capacity that the ED manager sets. Thus we removed "WaitRoomCapacities: Array" from the Mr. ED Main Class attributes. GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed methods for emailing prescriptions from this class. GPs execute appointment override so we can assume the system will always accept these overrides. Thus, Mr. ED Main Class does not need acceptPractitionerOverride().
 ### 4.1.2 Patient Class Changes/Notes
-The system will not support accounts to limit the risk to user data. Thus, we removed account creation and log in/out methods. Additionally, we removed joinCall() and joinHotlineQueue() and incorporated these methods into callNurseHotline(). We also removed configureCallSettings() as this is an ability we want to restrict to the Hotline Nurse, for security reasons, through autoLogPatientCall(). We removed viewVirtualTriageResponse as this involves analyzing a patients medical history since, for security, the system will only have access to current patient symptoms and not medical history. We renamed viewWaitlist() into join&ViewWaitlist() to better reflect what occurs. <br> 
+The system will not support accounts to limit the risk to user data. Thus, we removed account creation and log in/out methods. Additionally, we removed joinCall() and joinHotlineQueue() and incorporated these methods into callNurseHotline(). We also removed configureCallSettings() as this is an ability we want to restrict to the Hotline Nurse, for security reasons, through autoLogPatientCall(). We removed viewVirtualTriageResponse as this involves analyzing a patients medical history since, for security, the system will only have access to current patient symptoms and not medical history. We renamed viewWaitlist() into join&ViewWaitlist() to better reflect what occurs.
 ### 4.1.3 ED Manager Class Changes/Notes 
-We deemed implementing autoScheduleStaffShifts() unfeasible so we removed this method.<br>
+We deemed implementing autoScheduleStaffShifts() unfeasible so we removed this method.
 ### 4.1.4 General Practitioner (GP) Class Changes/Notes
 Seeing and diagnosing patients is an in person activity. So we removed these methods from this class. Furthermore, GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed log prescription method from this class. 
 
@@ -71,8 +71,9 @@ We updated the Patient use case diagram as we will not store data, so patients w
 ### 4.2.2 General Practitioner Use Case Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/General_Practitioner_UseCaseDiagram.drawio.png)<br>
 Accepting patients should include seeing and diagnosing patients, so we added the required includes arrows. GPs can send prescription by email, so Mr. ED does not need to handle that data. Thus, we removed visuals relating to prescription handling from this class. The system should set up appointments without input from the GP. The GP's only input on the appointment setup should be overriding the appointments after the setup. This input is shown by the includes arrow from override to setup use cases.  
-### 4.2.3 Emergency Department Manager Use Case Diagram
+### 4.2.3 Emergency Department Manager (EDM) Use Case Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/ED_Manager_UseCaseDiagram.drawio.png)
+We deemed implementing autoScheduleStaffShifts() unfeasible so we removed that use case. Additionally, due to some misunderstanding the Milestone 1 EDM use case diagram did not communicate some the use cases effectively. Therefore we made changes to remedy this situation in Milestone 3 as shown above.
 
 ## 4.2 Updated Sequence Diagrams
 ### 4.2.1 Emergency Department Manager (EDM) Sequence Diagram
