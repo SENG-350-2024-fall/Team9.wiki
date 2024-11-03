@@ -61,7 +61,7 @@ The system does not need know the capacity of hospital wait rooms. It will just 
 ### 4.1.2 Patient Class Changes/Notes
 The system will not support accounts to limit the risk to user data. Thus, we removed account creation and log in/out methods. Additionally, we removed joinCall() and joinHotlineQueue() and incorporated these methods into callNurseHotline(). We also removed configureCallSettings() as this is an ability we want to restrict to the Hotline Nurse, for security reasons, through autoLogPatientCall(). We removed viewVirtualTriageResponse as this involves analyzing a patients medical history since, for security and simplicity, the system will only have access to current patient symptoms and not medical history. We renamed viewWaitlist() into join&ViewWaitlist() to better reflect what occurs.
 ### 4.1.3 ED Manager Class Changes/Notes 
-We deemed implementing autoScheduleStaffShifts() unfeasible so we removed this method.
+We deemed implementing autoScheduleStaffShifts() unfeasible so we removed this method. Initially, the intention was to perform autoScheduleStaffShifts() using analytical AI that could learn from past ED staff schedules. However, we realized that is not realistic given the learning outcomes for this course and the project timelines. 
 ### 4.1.4 General Practitioner (GP) Class Changes/Notes
 Seeing and diagnosing patients is an in person activity. So we removed these methods from this class. Furthermore, GPs can send prescription by email, Mr. ED does not need to handle that data. Thus, we removed log prescription method from this class. 
 
