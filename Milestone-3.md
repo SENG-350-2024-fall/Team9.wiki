@@ -76,13 +76,13 @@ Accepting patients should include seeing and diagnosing patients, so we added th
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/ED_Manager_UseCaseDiagram.drawio.png)
 We deemed implementing autoScheduleStaffShifts() unfeasible so we removed that use case. Additionally, due to some misunderstanding the Milestone 1 EDM use case diagram did not communicate some the use cases effectively. Therefore we made changes to remedy this situation in Milestone 3 as shown above.
 
-## 4.2 Updated Sequence Diagrams
-### 4.2.1 Emergency Department Manager (EDM) Sequence Diagram
+## 4.3 Updated Sequence Diagrams
+### 4.3.1 Emergency Department Manager (EDM) Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_EDM_SequenceDiagram.png)<br>
-The system will no longer include autoscheduling from the Mister Ed's system to organize the hospital staff for the EDM.
-### 4.2.2 Patient Basic Sequence Diagram
+We deemed implementing autoScheduleStaffShifts() unfeasible. Thus, the sequence diagram for the EDM no longer includes sequence segments for auto scheduling shifts for the hospital staff in the emergency department of the EDM.
+### 4.3.2 Patient Basic Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Updated_Patient_Basic_SequenceDiagram.png)<br>
-### 4.2.3 Patient Complex Sequence Diagram
+### 4.3.3 Patient Complex Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/M3/Update%20P2_SequenceDiagram.drawio.png)<br>
 ## 4.2.4 General Practitioner (GP) Sequence Diagram 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M3/GP_SequenceDiagram.drawio.png)<br>
