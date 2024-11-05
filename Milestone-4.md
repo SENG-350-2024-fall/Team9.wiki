@@ -1,6 +1,6 @@
 # 1. Contributions
 ## Amir Abdullahi
-- He did stuff, well done.
+- He did stuff, for real.
 ## Elior Desage
 - He did stuff, no cap.
 ## Justin Paetkau
