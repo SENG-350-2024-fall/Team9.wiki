@@ -21,7 +21,7 @@ Ensure you have the class diagrams for the design patterns from the previous mil
 
 ## Remaining Implementation Goals
 - More specific notifications for communicating info to patients 
-- GUI for system (low priot
+- GUI for system 
 - Replacing some ED manager print statements with more concrete functionality
 - Code for hotline nurse autoLogPatientCall() and directPatientAfterCall()
 - Code for general practitioner overriding appointments and sending a patient straight to the ER - Justin
