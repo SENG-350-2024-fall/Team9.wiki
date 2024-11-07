@@ -17,7 +17,19 @@ Document the plan and result of this review using the 6-step process on the Wiki
 Ensure you have the class diagrams for the design patterns from the previous milestone. Update all the previous UML Diagrams and the System Description according to feasibility and changed requirements. This should be in detail as to why they were changed and not feasible.
 
 # 4. Finish the implementation of your system<br>
-Specify the remaining implementation goals for this last sprint. Implement them and comment on the completion. Describe what goals were in the previous sprints, why they were shifted, and when they were completed.
+
+## Remaining Implementation Goals
+- More specific notifications for communicating info to patients 
+- GUI for system
+- Replacing some ED manager print statements with more concrete functionality
+- Improving code quality 
+- Code for hotline nurse autoLogPatientCall() and directPatientAfterCall()
+- Code for general practitioner overriding appointments and sending a patient straight to the ER
+- Anything we may have missed looking over in the previous milestones 
+## Comments on Goal Completion
+Implement the goals and comment on the completion of these goals... 
+
+Describe what goals were in the previous sprints, why they were shifted, and when they were completed.
 
 # 5. Contributions
 ## Amir Abdullahi
