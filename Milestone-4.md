@@ -1,4 +1,4 @@
-# 1. Build architecture documentation package. <br>
+# 1. Build architecture documentation package. - Elior & ? <br>
 
 Build an architecture documentation package for Analysts. Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views. 
 
