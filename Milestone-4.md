@@ -13,7 +13,7 @@ Plan the review of your architecture package with a question set. Conduct this r
 
 Document the plan and result of this review using the 6-step process on the Wiki.
 
-# 3. Design Diagrams and System Description<br>
+# 3. Design Diagrams and System Description - Amir <br>
 
 Ensure you have the class diagrams for the design patterns from the previous milestone. Update all the previous UML Diagrams and the System Description according to feasibility and changed requirements. This should be in detail as to why they were changed and not feasible.
 
