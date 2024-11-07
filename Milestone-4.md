@@ -25,9 +25,9 @@ Ensure you have the class diagrams for the design patterns from the previous mil
 - Replacing some ED manager print statements with more concrete functionality
 - Improving code quality 
 - Code for hotline nurse autoLogPatientCall() and directPatientAfterCall()
-- Code for general practitioner overriding appointments and sending a patient straight to the ER
+- Code for general practitioner overriding appointments and sending a patient straight to the ER - Justin
 - Anything we may have missed looking over in the previous milestones 
-- Update queues to use a csv so that updates to the queue persist through different runs.
+- Update queues to use a csv so that updates to the queue persist through different runs. - Justin
 ## Comments on Goal Completion
 Implement the goals and comment on the completion of these goals... 
 
