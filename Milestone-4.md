@@ -177,7 +177,7 @@ Given that an architecture analyst needs to assess if our architecture meets cri
 Developer Goal: The new software developer becomes familiar with the software of our Mr. ED system.<br>
 Analyst Goal: The architecture analyst completes their assessment.<br>
 ### 2.1.4 Outcomes
-We have two anticipated outcomes of this review. The first outcome is that we decide that our architecture documentation package either is or is not suitable for supporting the use of the architecture for its intended purpose. The second outcome is that we record the list of problems in our architecture documentation package that prevent the software developer from using the package to successfully performing their job.<br>
+We have two anticipated outcomes of this review. The first outcome is that we decide that our architecture documentation package either is or is not suitable for supporting the use of the architecture for its intended purpose. The second outcome is that we record the list of problems in our architecture documentation package that prevent the software developer or architecture analyst from using the package to successfully performing their job.<br>
 ### 2.1.5 Stakeholders 
 The stakeholders for the this architecture documentation package review are as follows.<br> 
 - Architecture Analyst 
