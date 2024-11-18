@@ -39,7 +39,6 @@ This SAD is organized into the following six sections:
    - Points where system can be parameterized(reused) or reconfigured in such cases including support for: plug-ins/add-ons and different OS versions
 4. Other Information 
    - Description and rationale for important design decisions
-   - Results of analysis, prototypes and experiments
    - Context diagram
 5. Parent View
    - Indicates which view this current view refines, if applicable
@@ -99,6 +98,54 @@ Testing and analysis confirm that the Mr. ED system meets its intended goals and
 
 ## 1.3 Views
 Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views. Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
+### 1.3.1 Module View
+#### 1.3.1.1 Primary Graphical Presentation
+   - Provides the information we want to convey about the view first
+   - Includes a key that explains the notation
+   - Shows elements and relations among them
+   - Identifies elements that are external to the scope of the view
+#### 1.3.1.2 Element Catalog
+   - Explains elements depicted in primary presentation and their properties using a table with element name and textual description
+   - Contains interface documentation and behavior documentation as needed
+#### 1.3.1.3 Variability Guide
+To be decided.
+#### 1.3.1.4 Other Information 
+   - Description and rationale for important design decisions
+   - Context diagram
+#### 1.3.1.5 Parent View
+Not applicable.
+### 1.3.2 C&C View
+#### 1.3.2.1 Primary Graphical Presentation
+   - Provides the information we want to convey about the view first
+   - Includes a key that explains the notation
+   - Shows elements and relations among them
+   - Identifies elements that are external to the scope of the view
+#### 1.3.2.2 Element Catalog
+   - Explains elements depicted in primary presentation and their properties using a table with element name and textual description
+   - Contains interface documentation and behavior documentation as needed
+#### 1.3.2.3 Variability Guide
+To be decided.
+#### 1.3.2.4 Other Information 
+   - Description and rationale for important design decisions
+   - Context diagram
+#### 1.3.2.5 Parent View
+Not applicable.
+### 1.3.3 Allocation View
+#### 1.3.3.1 Primary Graphical Presentation
+   - Provides the information we want to convey about the view first
+   - Includes a key that explains the notation
+   - Shows elements and relations among them
+   - Identifies elements that are external to the scope of the view
+#### 1.3.3.2 Element Catalog
+   - Explains elements depicted in primary presentation and their properties using a table with element name and textual description
+   - Contains interface documentation and behavior documentation as needed
+#### 1.3.3.3 Variability Guide
+To be decided.
+#### 1.3.3.4 Other Information 
+   - Description and rationale for important design decisions
+   - Context diagram
+#### 1.3.3.5 Parent View
+Not applicable.
 
 ## 1.4 Mapping Between Views
 Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
