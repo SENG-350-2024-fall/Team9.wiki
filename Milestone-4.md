@@ -28,6 +28,10 @@ The subject of the this architecture documentation package review is Section 1 o
 
 ## 2.3 Build or adapt appropriate question sets
 We plan the review of our architecture documentation package with the question set as follows.<br>
+### 2.3.1 Question set name 
+Supporting development.<br>
+### 2.3.2 Question Set Purpose
+Use this question set to determine whether the AD contains enough information to “drive” a conforming implementation or maintenance task. This helps ascertain whether development stakeholders have sufficient information to do their job and know when their job is completed. The focus is less on analysis and more on comprehension and completeness of the AD.<br>
 
 ## 2.4 Plan the details of the review
 We will perform full-reviews in class time on three days: Nov. 19, Nov. 20 and Nov 22. We will conduct this review three times with the members of three different SENG 350 groups on each of the three different days. Results of the review will be communicated in Section 2.6.<br>
