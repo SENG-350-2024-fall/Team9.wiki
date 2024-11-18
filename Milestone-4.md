@@ -43,9 +43,12 @@ We observed that...
 ### 2.6.2 Analysis and Comparison 
 The analysis and comparison of the results of the reviews conducted with three different SENG 350 groups after performing the review as detailed in Section 2.4 is as follows.<br>
 We observed that...
+
+
 # 3. Design Diagrams and System Description - Amir <br>
 
 Ensure you have the class diagrams for the design patterns from the previous milestone. Update all the previous UML Diagrams and the System Description according to feasibility and changed requirements. This should be in detail as to why they were changed and not feasible.
+
 
 # 4. Finish the implementation of your system<br>
 
@@ -61,6 +64,7 @@ Ensure you have the class diagrams for the design patterns from the previous mil
 Implement the goals and comment on the completion of these goals... 
 
 Describe what goals were in the previous sprints, why they were shifted, and when they were completed.
+
 
 # 5. Contributions
 ## Amir Abdullahi
