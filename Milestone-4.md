@@ -18,8 +18,14 @@ Sub-parts of this section provide information that will help readers or users of
 This SAD specifies the software architecture for the Mr. ED Medical Information System To Enhance Resources for Emergency Departments. All information regarding the software architecture may be found in this document, although much information is incorporated by reference to other documents.<br><br>
 The software architecture for a system is the structure or structures of that system, which comprise software elements, the externally-visible properties of those elements, and the relationships among them [Bass 2012]. "Externally visible" properties refers to those assumptions other elements can make of an element, such as its provided services, performance characteristics, fault handling, shared resource usage, and so on. This definition sets the standard for what information is included in this SAD, and what information is relegated to downstream documentation.<br><br>
 Although software architecture tends to focus on structural information, behavior of each element is part of the software architecture insofar as that behavior can be observed or discerned from the point of view of another element. This behavior is what allows elements to interact with each other, which is clearly part of the software architecture and will be documented in the SAD as such. Behavior is documented in the element catalog of each view.
-
-Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
+### 1.1.2 How the SAD Is Organized
+This SAD is organized into the following six sections:
+- The [Documentation Roadmap & Overview](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#11-documentation-roadmap-and-overview) provides information about this document and its intended audience. It provides the roadmap and document overview.
+- The [Architecture Background](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#12-architecture-background) provides information about the software architecture. It describes the background and rationale for the software architecture. It explains the constraints and influences that led to the current architecture, and it describes the major architectural approaches that have been utilized in the architecture.
+- The [Views](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#13-views) provides the most critical info in the SAD, with each view specifying a different system structure.
+- The [Mapping Between Views](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#14-mapping-between-views) specifies how elements in one view maps to elements in another view.
+- The [Referenced Materials](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#15-referenced-materials) provides look-up information for documents that are cited elsewhere in this SAD.
+- The [Glossary & Acronyms](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#16-glossary--acronyms) has definitions of technical terms used in the documentation that some readers may find unfamiliar. 
 
 ## 1.2 Architecture Background
 Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
