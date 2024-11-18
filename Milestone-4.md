@@ -39,9 +39,10 @@ We will perform the review as described in Section 2.4.<br>
 ## 2.6 Analyze and summarize results
 ### 2.6.1 Analysis and Summarization
 The analysis and summary of the results of the review after performing the review as detailed in Section 2.4 is as follows.<br>
+We observed that...
 ### 2.6.2 Analysis and Comparison 
 The analysis and comparison of the results of the reviews conducted with three different SENG 350 groups after performing the review as detailed in Section 2.4 is as follows.<br>
-
+We observed that...
 # 3. Design Diagrams and System Description - Amir <br>
 
 Ensure you have the class diagrams for the design patterns from the previous milestone. Update all the previous UML Diagrams and the System Description according to feasibility and changed requirements. This should be in detail as to why they were changed and not feasible.
