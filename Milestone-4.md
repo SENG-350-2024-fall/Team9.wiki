@@ -66,7 +66,7 @@ The analysis and comparison of the results of the reviews conducted with three d
 
 
 # 3. Design Diagrams and System Description - Amir
-[Diagram Description]!(https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/M4_Mister_ED_ClassDiagram.drawio.png)<br>
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/M4_Mister_ED_ClassDiagram.drawio.png)<br>
 I added the classes 
 
 
