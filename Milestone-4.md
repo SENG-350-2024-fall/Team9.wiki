@@ -167,16 +167,20 @@ Therefore, we plan to conduct a review of our architecture and architecture docu
 
 ## 2.1 Establish purpose of review
 ### 2.1.1 Purpose Description
-The purpose of this review is to review the suitability of our architecture documentation to support use of the architecture for its intended purpose.
-Specifically we want to know if a new software developer can use our architecture documentation package to familiarize themself with the software of our Mr. ED system.<br>
-### 2.1.2 Purpose Scenario
-Given that a new developer needs to implement functionality for a new feature or maintain existing code, when this developer reads through our architecture documentation package, then this developer should have acquired the necessary information to carry out their implementation or maintenance  task.<br>
+The purpose of this review is to review the suitability of our architecture documentation to support use of the architecture for its intended purpose. Specifically, we want to know if a new software developer can use our architecture documentation package to familiarize themself with the software of our Mr. ED system. Additionally, we want to know if an architecture analyst can use our architecture documentation package to conclude that our architecture either does or does not meet certain critical quality attribute requirements.<br>
+### 2.1.2 Purpose Scenarios
+#### 2.1.2.1 Developer Scenario
+Given that a new developer needs to implement functionality for a new feature or maintain existing code, when this developer reads through our architecture documentation package, then this developer should have acquired the necessary information to carry out their implementation or maintenance task.<br>
+#### 2.1.2.2 Analyst Scenario
+Given that an architecture analyst needs to assess if our architecture meets critical quality attribute requirements, when this analyst reads through our architecture documentation package, then this analyst should have acquired the necessary information to complete their assessment.<br> 
 ### 2.1.3 Goal 
-The new software developer becomes familiar with the software of our Mr. ED system.<br> 
+The new software developer becomes familiar with the software of our Mr. ED system.<br>
+The architecture analyst completes their assessment.<br>
 ### 2.1.4 Outcomes
 We have two anticipated outcomes of this review. The first outcome is that we decide that our architecture documentation package either is or is not suitable for supporting the use of the architecture for its intended purpose. The second outcome is that we record the list of problems in our architecture documentation package that prevent the software developer from using the package to successfully performing their job.<br>
 ### 2.1.5 Stakeholders 
 The stakeholders for the this architecture documentation package review are as follows.<br> 
+- Architecture Analyst 
 - Software Architect
 - Software Developer 
 
@@ -188,8 +192,9 @@ We plan the review of our architecture documentation package with the question s
 ### 2.3.1 Question set name 
 Supporting development.<br>
 ### 2.3.2 Question Set Purpose
-Use this question set to determine whether the architecture documentation contains enough information to “drive” a conforming implementation or maintenance task. This helps ascertain whether you, a new developer, have sufficient information to do your job and know when your job is completed. The focus is less on analysis and more on comprehension and completeness of the architecture documentation.<br>
+Use this question set to determine whether the architecture documentation contains enough information to “drive” an conforming inspection, implementation or maintenance task. This helps ascertain whether you, an architecture analyst or new developer have sufficient information to do your job and know when your job is completed. The focus is less on analysis and more on comprehension and completeness of the architecture documentation.<br>
 ### 2.3.3 Stakeholders and concerns
+Architecture analysts are concerned with how to conclude their assessment of the architecture.<br>
 Architects are concerned with whether the architecture documentation is ready to pass to software developers.<br> 
 Software Developers are concerned with when to enter test.<br> 
 ### 2.3.4 Questions
@@ -203,8 +208,9 @@ Software Developers are concerned with when to enter test.<br>
 - For each unit, can you determine what is needed (e.g., data, special hardware, other units) to test it?
 - For each unit, can you determine what constitutes test success criteria?
 - Can you test the system as a whole?
+- Can you identify open, partially resolved, or unresolved issues in the AD? 
 ### 2.3.4a Respondents
-Testers.<br>
+Testers or analysts as applicable.<br>
 ### 2.3.4b Expected Answers
 In all cases, our stakeholders should provide a convincing argument that the architecture documentation captures the important artifacts that allow one to implement our architecture. In addition to producing satisfactory answers, our respondents should note the ease or difficulty in using the architecture documentation to answer the questions.<br>
 ### 2.3.4c Criticality
