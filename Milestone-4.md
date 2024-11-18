@@ -11,6 +11,7 @@ Therefore, we plan to conduct a review of our architecture and architecture docu
 
 ## 2.1 Establish purpose of review
 The purpose of this review is to review the suitability of our architecture documentation to support use of the architecture for its intended purpose.
+Specifically we want to know if a new software developer can use our architecture documentation package to familiarize themself with the software of our Mr. ED system.
 
 ## 2.2 Establish the subject of the review
 
