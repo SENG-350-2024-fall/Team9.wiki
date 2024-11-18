@@ -39,6 +39,7 @@ order to implement the architecture.<br>
 Software developers are concerned with knowing what to update—that is, what they must do in
 order to maintain the architecture.<br>
 
+### 2.3.4 Questions, Respondents, Expected answers and Criticality
 | 2.3.4 Questions  | 2.3.4a Respondents | 2.3.4b Expected answers | 2.3.4c Criticality |
 |------------------|--------------------|-------------------------|--------------------|
 | Row 1, Col 1     | Row 1, Col 2     | Row 1, Col 3     | Row 1, Col 4     |
