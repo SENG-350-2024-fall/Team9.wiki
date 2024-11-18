@@ -9,23 +9,23 @@ Build the documentation package components below using the GitHub Wiki, [using t
 4. [Mapping Between Views](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#14-mapping-between-views---elior--amir)
 5. [Referenced Materials]()
 
-## 1.1 Documentation Roadmap & Overview - Elior & Amir
-Build this component of an architecture documentation package for Analysts...<br>
+## 1.1 Documentation Roadmap & Overview
+Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
 
-## 1.2 Architecture Background - Elior & Amir
-Build this component of an architecture documentation package for Analysts...<br>
+## 1.2 Architecture Background
+Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
 
-## 1.3 Views - Elior & Amir
-Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views. Build this component of an architecture documentation package for Analysts...<br>
+## 1.3 Views
+Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views. Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
 
-## 1.4 Mapping Between Views - Elior & Amir
-Build this component of an architecture documentation package for Analysts...<br>
+## 1.4 Mapping Between Views
+Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
 
-## 1.5 Referenced Materials - Elior & Amir
-Build this component of an architecture documentation package for Analysts...<br>
+## 1.5 Referenced Materials
+Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
 
-## 1.6 Glossary and Acronyms - Elior & Amir
-Build this component of an architecture documentation package for Analysts...<br>
+## 1.6 Glossary and Acronyms
+Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
 
 
 # 2. Plan and conduct the review of the software architecture package (6 Step Review Process)
