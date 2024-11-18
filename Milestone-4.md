@@ -10,8 +10,15 @@ As discussed in class, architecture and architecture documentation packages shou
 Therefore, we plan to conduct a review of our architecture and architecture documentation package as follows. 
 
 ## 2.1 Establish purpose of review
+### 2.1.1 Purpose Description
 The purpose of this review is to review the suitability of our architecture documentation to support use of the architecture for its intended purpose.
-Specifically we want to know if a new software developer can use our architecture documentation package to familiarize themself with the software of our Mr. ED system.
+Specifically we want to know if a new software developer can use our architecture documentation package to familiarize themself with the software of our Mr. ED system.<br>
+### 2.1.2 Purpose Scenario
+Given that a new developer needs to implement functionality for a new feature or maintain existing code, when this developer reads through our architecture documentation package, then this developer should have acquired the necessary information to carry out their implementation or maintenance  task.<br>
+### 2.1.3 Goal 
+The new software developer become familiar with the software of our Mr. ED system. 
+### 2.1.4 Outcomes
+
 
 ## 2.2 Establish the subject of the review
 
