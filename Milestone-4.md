@@ -34,17 +34,17 @@ Supporting development.<br>
 Use this question set to determine whether the AD contains enough information to “drive” a conforming implementation or maintenance task. This helps ascertain whether development stakeholders have sufficient information to do their job and know when their job is completed. The focus is less on analysis and more on comprehension and completeness of the AD.<br>
 ### 2.3.3 Stakeholders and concerns
 Architects are concerned with whether their AD is ready to pass to developers.<br> 
-Software developers are concerned with knowing what to build—that is, what they must do in
-order to implement the architecture.<br> 
-Software developers are concerned with knowing what to update—that is, what they must do in
-order to maintain the architecture.<br>
+Software Developers are concerned with when to enter test.<br> 
 
-### 2.3.4 Questions, Respondents, Expected answers and Criticality
-| 2.3.4 Questions  | 2.3.4a Respondents | 2.3.4b Expected answers | 2.3.4c Criticality |
-|------------------|--------------------|-------------------------|--------------------|
-| Row 1, Col 1     | Row 1, Col 2     | Row 1, Col 3     | Row 1, Col 4     |
-| Row 2, Col 1     | Row 2, Col 2     | Row 2, Col 3     | Row 2, Col 4     |
+### 2.3.4 Questions
+- Can you determine a test approach for the set of implementation units?
 
+### 2.3.4a Respondents
+Testers.<br>
+### 2.3.4b Expected Answers
+In all cases, our stakeholders should provide a convincing argument that our architecture documentation captures the important artifacts that allow one to implement our architecture. In addition to producing satisfactory answers, our respondents should note the ease or difficulty in using our architecture documentation to answer the questions.<br>
+### 2.3.4c Criticality
+Questions revealing incompleteness or misunderstanding of artifacts are the most critical. In this case, our architecture documentation is treated as a blueprint from which to build our system or to which our built system must conform.<br>
 
 ## 2.4 Plan the details of the review
 We will perform full-reviews in class time on three days: Nov. 19, Nov. 20 and Nov 22. We will conduct this review three times with the members of three different SENG 350 groups on each of the three different days. Results of the review will be communicated in Section 2.6.<br>
