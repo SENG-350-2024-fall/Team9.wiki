@@ -174,10 +174,8 @@ Given that a new developer needs to implement functionality for a new feature or
 #### 2.1.2.2 Analyst Scenario
 Given that an architecture analyst needs to assess if our architecture meets critical quality attribute requirements, when this analyst reads through our architecture documentation package, then this analyst should have acquired the necessary information to complete their assessment.<br> 
 ### 2.1.3 Goals 
-#### 2.1.3.1 Developer Goal
-The new software developer becomes familiar with the software of our Mr. ED system.<br>
-#### 2.1.3.2 Analyst Goal
-The architecture analyst completes their assessment.<br>
+Developer Goal: The new software developer becomes familiar with the software of our Mr. ED system.<br>
+Analyst Goal: The architecture analyst completes their assessment.<br>
 ### 2.1.4 Outcomes
 We have two anticipated outcomes of this review. The first outcome is that we decide that our architecture documentation package either is or is not suitable for supporting the use of the architecture for its intended purpose. The second outcome is that we record the list of problems in our architecture documentation package that prevent the software developer from using the package to successfully performing their job.<br>
 ### 2.1.5 Stakeholders 
