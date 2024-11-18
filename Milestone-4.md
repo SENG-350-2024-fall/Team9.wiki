@@ -5,7 +5,7 @@ Build the documentation package components below using the GitHub Wiki, [using t
 ## Table of Contents 
 1. [Documentation Roadmap & Overview](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#11-documentation-roadmap-and-overview)
 2. [Architecture Background](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#12-architecture-background)
-3. [Views](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#13-views---elior--amir)
+3. [Views](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#13-views)
 4. [Mapping Between Views](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#14-mapping-between-views)
 5. [Referenced Materials](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#15-referenced-materials)
 6. [Glossary & Acronyms](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#16-glossary-&-acronyms)
