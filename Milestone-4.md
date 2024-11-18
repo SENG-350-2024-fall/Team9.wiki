@@ -31,7 +31,11 @@ Analysts need a good amount of detail in module and C&C views and also a detaile
 Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
 
 ## 1.5 Referenced Materials
-Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
+| Short Name | Reference |
+|------------------|------------------|
+| [Bass 2012]      | Bass, Clements, Kazman, [Software Architecture in Practice](https://insights.sei.cmu.edu/library/software-architecture-in-practice-third-edition/), third edition. Addison Wesley, 2012. |
+| Row 2, Col 1    | Row 2, Col 2     |
+| Row 3, Col 1    | Row 3, Col 2     |
 
 ## 1.6 Glossary & Acronyms
 Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
