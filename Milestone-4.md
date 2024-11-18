@@ -1,4 +1,4 @@
-# 1. SENG-350-Fall-2024 Team 9's Mr.ED Software Architecture Documentation (SAD)
+# 1. Team 9's Mr.ED Software Architecture Documentation (SAD)
 ## 1.1 Documentation Roadmap and Overview - Elior & Amir
 Build this component of an architecture documentation package for Analysts.<br>
 
