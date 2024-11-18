@@ -16,9 +16,13 @@ Specifically we want to know if a new software developer can use our architectur
 ### 2.1.2 Purpose Scenario
 Given that a new developer needs to implement functionality for a new feature or maintain existing code, when this developer reads through our architecture documentation package, then this developer should have acquired the necessary information to carry out their implementation or maintenance  task.<br>
 ### 2.1.3 Goal 
-The new software developer become familiar with the software of our Mr. ED system. 
+The new software developer becomes familiar with the software of our Mr. ED system. 
 ### 2.1.4 Outcomes
 We have two anticipated outcomes of this review. The first outcome is that we decide that our architecture documentation package either is or is not suitable for supporting the use of the architecture for its intended purpose. The second outcome is that we record the list of problems in our architecture documentation package that prevent the software developer from using the package to successfully performing their job.
+### 2.1.5 Stakeholders 
+The stakeholders for the this architecture documentation package review are as follows. 
+- Software Architect
+- Software Developer 
 
 ## 2.2 Establish the subject of the review
 
