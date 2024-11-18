@@ -1,4 +1,4 @@
-# 1. Mr.ED's Software Architecture Documentation (SAD)
+# 1.  Build architecture documentation package
 Build the documentation package components below using the GitHub Wiki, [using this Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template) and [this template](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=146280255).<br>
 ## Mr.Ed's Software Architecture Documentation<br> SENG-350-2024-fall<br> Software Architecture Document (SAD)<br> Content Owner: Team 9
 
