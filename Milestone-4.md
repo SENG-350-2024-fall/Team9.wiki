@@ -1,5 +1,5 @@
-# 1. Software Architecture Documentation Package - Elior & ?
-Build a architecture documentation package for Analysts. Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views.<br> 
+# 1. Software Architecture Documentation Package 
+Elior & ? - Build a architecture documentation package for Analysts. Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views.<br> 
 Build the documentation package using the GitHub Wiki, [using this Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template) and [this template](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=146280255).<br>
 
 
