@@ -205,7 +205,7 @@ Describe what goals were in the previous sprints, why they were shifted, and whe
 ## Amir Abdullahi
 - He did Section 2 and Section 3 stuff, for real.
 ## Elior Desage
-- He did stuff, no cap.
+- Built the software architecture document.
 ## Justin Paetkau
 - He did stuff, on god.
 ## Oliver Goodrum:<br> 
