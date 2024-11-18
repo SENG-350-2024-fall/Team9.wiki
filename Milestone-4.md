@@ -22,10 +22,10 @@ Although software architecture tends to focus on structural information, behavio
 This SAD is organized into the following six sections:
 - The [Documentation Roadmap & Overview](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#11-documentation-roadmap-and-overview) provides information about this document and its intended audience. It provides the roadmap and document overview.
 - The [Architecture Background](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#12-architecture-background) provides information about the software architecture. It describes the background and rationale for the software architecture. It explains the constraints and influences that led to the current architecture, and it describes the major architectural approaches that have been utilized in the architecture.
-- The [Views](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#13-views) provides the most critical info in the SAD, with each view specifying a different system structure.
+- The [Views](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#13-views) provides the most critical info in this SAD, with each view specifying a different system structure.
 - The [Mapping Between Views](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#14-mapping-between-views) specifies how elements in one view maps to elements in another view.
 - The [Referenced Materials](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#15-referenced-materials) provides look-up information for documents that are cited elsewhere in this SAD.
-- The [Glossary & Acronyms](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#16-glossary--acronyms) defines technical terms used in the SAD that some readers may find unfamiliar. 
+- The [Glossary & Acronyms](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#16-glossary--acronyms) defines technical terms used in this SAD that some readers may find unfamiliar. 
 
 ## 1.2 Architecture Background
 Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
