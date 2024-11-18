@@ -11,7 +11,7 @@ Build the documentation package components below using the GitHub Wiki, [using t
 - [Glossary & Acronyms](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#16-glossary--acronyms)
 
 ## 1.1 Documentation Roadmap & Overview
-Sub-parts of this section provide information that will help readers or users of the Software Architecture Document (SAD) quickly find information that will enable them to do their jobs. This SAD follows the principle that documenting a software architecture is a matter of documenting the relevant views and then documenting information that applies to more than one view. Readers of the SAD seeking an overview should begin here, as should readers interested in finding particular information to answer a specific question.<br>
+Sub-parts of this section provide information that will help readers or users of this Software Architecture Document (SAD) quickly find information that will enable them to do their jobs. This SAD follows the principle that documenting a software architecture is a matter of documenting the relevant views and then documenting information that applies to more than one view. Readers of the SAD seeking an overview should begin here, as should readers interested in finding particular information to answer a specific question.<br>
 - How the SAD is organized explains the information that is found in each section of the SAD.
 - How a view is documented explains how architectural views are documented in this SAD.
 ### 1.1.1 Purpose and Scope of the SAD
