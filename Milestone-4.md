@@ -1,4 +1,6 @@
 # 1. Mr.ED's Software Architecture Documentation (SAD)
+Build the documentation package components below using the GitHub Wiki, [using this Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template) and [this template](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=146280255).<br>
+
 ## 1.1 Documentation Roadmap and Overview - Elior & Amir
 Build this component of an architecture documentation package for Analysts...<br>
 
@@ -16,8 +18,6 @@ Build this component of an architecture documentation package for Analysts...<br
 
 ## 1.6 Glossary and Acronyms - Elior & Amir
 Build this component of an architecture documentation package for Analysts...<br>
-
-Build the above documentation package components using the GitHub Wiki, [using this Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template) and [this template](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=146280255).<br>
 
 
 # 2. Plan and conduct the review of the software architecture package (6 Step Review Process)
