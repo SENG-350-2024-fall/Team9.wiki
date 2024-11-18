@@ -11,9 +11,13 @@ Build the documentation package components below using the GitHub Wiki, [using t
 - [Glossary & Acronyms](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#16-glossary--acronyms)
 
 ## 1.1 Documentation Roadmap & Overview
-Sub-parts of this section provide information that will help readers or users of the Software Architecture Document (SAD) quickly find information that will enable them to do their jobs. Readers of the SAD seeking an overview should begin here, as should readers interested in finding particular information to answer a specific question.<br>
+Sub-parts of this section provide information that will help readers or users of the Software Architecture Document (SAD) quickly find information that will enable them to do their jobs. This SAD follows the principle that documenting a software architecture is a matter of documenting the relevant views and then documenting information that applies to more than one view. Readers of the SAD seeking an overview should begin here, as should readers interested in finding particular information to answer a specific question.<br>
 - How the SAD is organized explains the information that is found in each section of the SAD.
 - How a view is documented explains how architectural views are documented in this SAD.
+### 1.1.1 Purpose and Scope of the SAD
+This SAD specifies the software architecture for the Mr. ED Medical Information System To Enhance Resources for Emergency Departments. All information regarding the software architecture may be found in this document, although much information is incorporated by reference to other documents.<br>
+The software architecture for a system is the structure or structures of that system, which comprise software elements, the externally-visible properties of those elements, and the relationships among them [Bass 2012]. "Externally visible" properties refers to those assumptions other elements can make of an element, such as its provided services, performance characteristics, fault handling, shared resource usage, and so on. This definition provides the basic litmus test for what information is included in this SAD, and what information is relegated to downstream documentation.<br>
+Although software architecture tends to focus on structural information, behavior of each element is part of the software architecture insofar as that behavior can be observed or discerned from the point of view of another element. This behavior is what allows elements to interact with each other, which is clearly part of the software architecture and will be documented in the SAD as such. Behavior is documented in the element catalog of each view.
 
 Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
 
