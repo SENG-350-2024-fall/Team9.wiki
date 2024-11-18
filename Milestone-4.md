@@ -1,10 +1,9 @@
-# 1. Architecture Documentation Package - Elior & ?
-Build an architecture documentation package for Analysts. Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views.<br> 
-
+# 1. Software Architecture Documentation Package - Elior & ?
+Build a architecture documentation package for Analysts. Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views.<br> 
 Build the documentation package using the GitHub Wiki, [using this Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template) and [this template](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=146280255).<br>
 
 
-# 2. Plan and conduct the review of the architecture package (6 Step Review Process)
+# 2. Plan and conduct the review of the software architecture package (6 Step Review Process)
 As discussed in class, architecture and architecture documentation packages should be reviewed to ensure they are fit for purpose. 
 Therefore, we plan to conduct a review of our architecture and architecture documentation package as follows.<br>
 
@@ -31,20 +30,27 @@ We plan the review of our architecture documentation package with the question s
 ### 2.3.1 Question set name 
 Supporting development.<br>
 ### 2.3.2 Question Set Purpose
-Use this question set to determine whether the AD contains enough information to “drive” a conforming implementation or maintenance task. This helps ascertain whether development stakeholders have sufficient information to do their job and know when their job is completed. The focus is less on analysis and more on comprehension and completeness of the AD.<br>
+Use this question set to determine whether the architecture documentation contains enough information to “drive” a conforming implementation or maintenance task. This helps ascertain whether you, a new developer, have sufficient information to do your job and know when your job is completed. The focus is less on analysis and more on comprehension and completeness of the architecture documentation.<br>
 ### 2.3.3 Stakeholders and concerns
-Architects are concerned with whether their AD is ready to pass to developers.<br> 
+Architects are concerned with whether the architecture documentation is ready to pass to software developers.<br> 
 Software Developers are concerned with when to enter test.<br> 
-
 ### 2.3.4 Questions
 - Can you determine a test approach for the set of implementation units?
-
+- Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.?
+- Can you determine what is likely to change and how it impacts your design?
+- Can you tell how solid each decision is?
+- Can you tell what needs to change as the result of entering a new cycle?
+- Do you understand how conformance to the AD will be determined?
+- Can you determine which units can be cost-effectively tested in isolation?
+- For each unit, can you determine what is needed (e.g., data, special hardware, other units) to test it?
+- For each unit, can you determine what constitutes test success criteria?
+- Can you test the system as a whole?
 ### 2.3.4a Respondents
 Testers.<br>
 ### 2.3.4b Expected Answers
-In all cases, our stakeholders should provide a convincing argument that our architecture documentation captures the important artifacts that allow one to implement our architecture. In addition to producing satisfactory answers, our respondents should note the ease or difficulty in using our architecture documentation to answer the questions.<br>
+In all cases, our stakeholders should provide a convincing argument that the architecture documentation captures the important artifacts that allow one to implement our architecture. In addition to producing satisfactory answers, our respondents should note the ease or difficulty in using the architecture documentation to answer the questions.<br>
 ### 2.3.4c Criticality
-Questions revealing incompleteness or misunderstanding of artifacts are the most critical. In this case, our architecture documentation is treated as a blueprint from which to build our system or to which our built system must conform.<br>
+Questions revealing incompleteness or misunderstanding of the review subject are the most critical. In this case, the architecture documentation is treated as a blueprint from which to build our system or to which our built system must conform.<br>
 
 ## 2.4 Plan the details of the review
 We will perform full-reviews in class time on three days: Nov. 19, Nov. 20 and Nov 22. We will conduct this review three times with the members of three different SENG 350 groups on each of the three different days. Results of the review will be communicated in Section 2.6.<br>
@@ -54,18 +60,16 @@ We will perform the review as described in Section 2.4.<br>
 
 ## 2.6 Analyze and summarize results
 ### 2.6.1 Analysis and Summarization
-The analysis and summary of the results of the review after performing the review as detailed in Section 2.4 is as follows...<br>
+The analysis and summary of the results of the review, after performing the review as detailed in Section 2.4, is as follows...<br>
 ### 2.6.2 Analysis and Comparison 
-The analysis and comparison of the results of the reviews conducted with three different SENG 350 groups after performing the review as detailed in Section 2.4 is as follows...<br>
+The analysis and comparison of the results of the reviews conducted with three different SENG 350 groups, after performing the review as detailed in Section 2.4, is as follows...<br>
 
 
 # 3. Design Diagrams and System Description - Amir
-
 Ensure you have the class diagrams for the design patterns from the previous milestone. Update all the previous UML Diagrams and the System Description according to feasibility and changed requirements. This should be in detail as to why they were changed and not feasible.<br>
 
 
 # 4. Finish the implementation of your system
-
 ## Remaining Implementation Goals
 - More specific notifications for communicating info to patients 
 - GUI for system 
@@ -76,8 +80,7 @@ Ensure you have the class diagrams for the design patterns from the previous mil
 - Update queues to use a csv so that updates to the queue persist through different runs. - Justin
 ## Comments on Goal Completion
 Implement the goals and comment on the completion of these goals... 
-
-Describe what goals were in the previous sprints, why they were shifted, and when they were completed.
+Describe what goals were in the previous sprints, why they were shifted, and when they were completed...
 
 
 # 5. Contributions
