@@ -2,16 +2,27 @@
 
 Build an architecture documentation package for Analysts. Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views. 
 
-Build the documentation package using the GitHub Wiki, [using this Template ](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template)and [this template](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=146280255).
+Build the documentation package using the GitHub Wiki, [using this Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template) and [this template](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=146280255).
 
 
-# 2. Plan and conduct the review of the architecture package<br>
-
+# 2. Plan and conduct the review of the architecture package (6 Step Review Process)<br>
 As discussed in class, architecture and architecture documentation packages should be reviewed to ensure they are fit for purpose. 
+Therefore, we plan to conduct a review of our architecture and architecture documentation package as follows. 
 
-Plan the review of your architecture package with a question set. Conduct this review three times with the members of three different groups on three different days. Analyze and compare results of the three groups. (We will use class time on Nov. 19, Nov. 20 and Nov 22 to conduct this review.)
+## 2.1 Establish purpose of review
 
-Document the plan and result of this review using the 6-step process on the Wiki.
+## 2.2 Establish the subject of the review
+
+## 2.3 Build or adapt appropriate question sets
+We plan the review of our architecture package with the question set as follows.<br>
+
+## 2.4 Plan the details of the review
+
+## 2.5 Perform the review
+We will perform the review in class time on three days: Nov. 19, Nov. 20 and Nov 22. We will conduct this review three times with the members of three different SENG 350 groups on each of the three different days.<br>
+
+## 2.6 Analyze and summarize results
+We will analyze and summarize results of the review after performing the review as scheduled in Section 2.5. This step will include analyzing and comparing results of the reviews conducted with three different SENG 350 groups.<br>
 
 # 3. Design Diagrams and System Description - Amir <br>
 
