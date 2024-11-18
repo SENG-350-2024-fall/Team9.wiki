@@ -66,7 +66,8 @@ The analysis and comparison of the results of the reviews conducted with three d
 
 
 # 3. Design Diagrams and System Description - Amir
-Ensure you have the class diagrams for the design patterns from the previous milestone. Update all the previous UML Diagrams and the System Description according to feasibility and changed requirements. This should be in detail as to why they were changed and not feasible.<br>
+[Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/M4_Mister_ED_ClassDiagram.drawio.png)<br>
+I added the classes 
 
 
 # 4. Finish the implementation of your system
