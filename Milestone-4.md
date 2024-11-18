@@ -25,7 +25,7 @@ This SAD is organized into the following six sections:
 - The [Views](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#13-views) provides the most critical info in the SAD, with each view specifying a different system structure.
 - The [Mapping Between Views](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#14-mapping-between-views) specifies how elements in one view maps to elements in another view.
 - The [Referenced Materials](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#15-referenced-materials) provides look-up information for documents that are cited elsewhere in this SAD.
-- The [Glossary & Acronyms](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#16-glossary--acronyms) has definitions of technical terms used in the documentation that some readers may find unfamiliar. 
+- The [Glossary & Acronyms](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#16-glossary--acronyms) defines technical terms used in the SAD that some readers may find unfamiliar. 
 
 ## 1.2 Architecture Background
 Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
