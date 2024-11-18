@@ -25,17 +25,22 @@ The stakeholders for the this architecture documentation package review are as f
 - Software Developer 
 
 ## 2.2 Establish the subject of the review
+The subject of the this architecture documentation package review is Section 1 of our Milestone 4 GitHub Wiki.<br>
 
 ## 2.3 Build or adapt appropriate question sets
-We plan the review of our architecture package with the question set as follows.<br>
+We plan the review of our architecture documentation package with the question set as follows.<br>
 
 ## 2.4 Plan the details of the review
+We will perform full-reviews in class time on three days: Nov. 19, Nov. 20 and Nov 22. We will conduct this review three times with the members of three different SENG 350 groups on each of the three different days. Results of the review will be communicated in Section 2.6.<br>
 
 ## 2.5 Perform the review
-We will perform the review in class time on three days: Nov. 19, Nov. 20 and Nov 22. We will conduct this review three times with the members of three different SENG 350 groups on each of the three different days.<br>
+We will perform the review as described in Section 2.4.<br>
 
 ## 2.6 Analyze and summarize results
-We will analyze and summarize results of the review after performing the review as scheduled in Section 2.5. This step will include analyzing and comparing results of the reviews conducted with three different SENG 350 groups.<br>
+### 2.6.1 Analysis and Summarization
+The analysis and summary of the results of the review after performing the review as detailed in Section 2.4 is as follows.<br>
+### 2.6.2 Analysis and Comparison 
+The analysis and comparison of the results of the reviews conducted with three different SENG 350 groups after performing the review as detailed in Section 2.4 is as follows.<br>
 
 # 3. Design Diagrams and System Description - Amir <br>
 
