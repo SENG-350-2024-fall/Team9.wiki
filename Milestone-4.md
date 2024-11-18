@@ -65,10 +65,16 @@ The analysis and summary of the results of the review, after performing the revi
 The analysis and comparison of the results of the reviews conducted with three different SENG 350 groups, after performing the review as detailed in Section 2.4, is as follows...<br>
 
 
-# 3. Design Diagrams and System Description - Amir
+# 3. Design Diagrams and System Description
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/M4_Mister_ED_ClassDiagram.drawio.png)<br>
-I added the classes 
-
+For the final version of our Mr. ED system's class diagram, we made the changes as follows:
+- Added the class HospitalLocalizer to better represent the source of hospital distance and hospital wait time data.
+- Added ... to class method fields where we omitted some of the class's methods due to triviality of those methods and to improve diagram readability. 
+- Added the method clone() to the patient class to indicate that the Patient class uses the prototype design pattern.
+- Added the SanityCheck, Backup and Heartbeat classes, which all include getSingletonInstance(), showing the classes use the singleton design pattern.
+- Added the DecoratorComponents.NurseDecorator class to indicate that our system implements the design decorator pattern on the HotlineNurse class.
+- Added the ObserverComponents.MrEDNotifier class to indicate that our system implements the design observer pattern on the Patient class.
+- Added the ResponsibilityChain.TriageHandler class to show that our system implements the chain of responsibility by delegating handled patients.
 
 # 4. Finish the implementation of your system
 ## Remaining Implementation Goals
@@ -86,7 +92,7 @@ Describe what goals were in the previous sprints, why they were shifted, and whe
 
 # 5. Contributions
 ## Amir Abdullahi
-- He did stuff, for real.
+- He did Section 2 and Section 3 stuff, for real.
 ## Elior Desage
 - He did stuff, no cap.
 ## Justin Paetkau
