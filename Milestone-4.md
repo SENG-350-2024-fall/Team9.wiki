@@ -26,6 +26,13 @@ This SAD is organized into the following six sections:
 - The [Mapping Between Views](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#14-mapping-between-views) specifies how elements in one view maps to elements in another view.
 - The [Referenced Materials](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#15-referenced-materials) provides look-up information for documents that are cited elsewhere in this SAD.
 - The [Glossary & Acronyms](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#16-glossary--acronyms) defines technical terms used in this SAD that some readers may find unfamiliar. 
+### How a View Is Documented
+1. Primary Graphical Presentation
+-- Provides the information we want to convey about the view first
+-- Includes a key that explains the notation
+-- Shows elements and relations among them
+-- Identifies elements that are external to scope of the view
+
 
 ## 1.2 Architecture Background
 Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
