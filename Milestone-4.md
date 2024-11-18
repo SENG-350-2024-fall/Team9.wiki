@@ -1,13 +1,12 @@
-# 1. Architecture Documentation Package - Elior & ? <br>
+# 1. Architecture Documentation Package - Elior & ?
+Build an architecture documentation package for Analysts. Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views.<br> 
 
-Build an architecture documentation package for Analysts. Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views. 
-
-Build the documentation package using the GitHub Wiki, [using this Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template) and [this template](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=146280255).
+Build the documentation package using the GitHub Wiki, [using this Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template) and [this template](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=146280255).<br>
 
 
-# 2. Plan and conduct the review of the architecture package (6 Step Review Process)<br>
+# 2. Plan and conduct the review of the architecture package (6 Step Review Process)
 As discussed in class, architecture and architecture documentation packages should be reviewed to ensure they are fit for purpose. 
-Therefore, we plan to conduct a review of our architecture and architecture documentation package as follows. 
+Therefore, we plan to conduct a review of our architecture and architecture documentation package as follows.<br>
 
 ## 2.1 Establish purpose of review
 ### 2.1.1 Purpose Description
@@ -16,11 +15,11 @@ Specifically we want to know if a new software developer can use our architectur
 ### 2.1.2 Purpose Scenario
 Given that a new developer needs to implement functionality for a new feature or maintain existing code, when this developer reads through our architecture documentation package, then this developer should have acquired the necessary information to carry out their implementation or maintenance  task.<br>
 ### 2.1.3 Goal 
-The new software developer becomes familiar with the software of our Mr. ED system. 
+The new software developer becomes familiar with the software of our Mr. ED system.<br> 
 ### 2.1.4 Outcomes
-We have two anticipated outcomes of this review. The first outcome is that we decide that our architecture documentation package either is or is not suitable for supporting the use of the architecture for its intended purpose. The second outcome is that we record the list of problems in our architecture documentation package that prevent the software developer from using the package to successfully performing their job.
+We have two anticipated outcomes of this review. The first outcome is that we decide that our architecture documentation package either is or is not suitable for supporting the use of the architecture for its intended purpose. The second outcome is that we record the list of problems in our architecture documentation package that prevent the software developer from using the package to successfully performing their job.<br>
 ### 2.1.5 Stakeholders 
-The stakeholders for the this architecture documentation package review are as follows. 
+The stakeholders for the this architecture documentation package review are as follows.<br> 
 - Software Architect
 - Software Developer 
 
@@ -43,12 +42,12 @@ The analysis and summary of the results of the review after performing the revie
 The analysis and comparison of the results of the reviews conducted with three different SENG 350 groups after performing the review as detailed in Section 2.4 is as follows...<br>
 
 
-# 3. Design Diagrams and System Description - Amir <br>
+# 3. Design Diagrams and System Description - Amir
 
-Ensure you have the class diagrams for the design patterns from the previous milestone. Update all the previous UML Diagrams and the System Description according to feasibility and changed requirements. This should be in detail as to why they were changed and not feasible.
+Ensure you have the class diagrams for the design patterns from the previous milestone. Update all the previous UML Diagrams and the System Description according to feasibility and changed requirements. This should be in detail as to why they were changed and not feasible.<br>
 
 
-# 4. Finish the implementation of your system<br>
+# 4. Finish the implementation of your system
 
 ## Remaining Implementation Goals
 - More specific notifications for communicating info to patients 
