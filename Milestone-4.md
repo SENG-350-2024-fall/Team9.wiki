@@ -10,6 +10,7 @@ As discussed in class, architecture and architecture documentation packages shou
 Therefore, we plan to conduct a review of our architecture and architecture documentation package as follows. 
 
 ## 2.1 Establish purpose of review
+The purpose of this review is to review the suitability of our architecture documentation to support use of the architecture for its intended purpose.
 
 ## 2.2 Establish the subject of the review
 
