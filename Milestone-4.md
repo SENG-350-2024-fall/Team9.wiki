@@ -1,21 +1,21 @@
 # 1. Mr.ED's Software Architecture Documentation (SAD)
 ## 1.1 Documentation Roadmap and Overview - Elior & Amir
-Build this component of an architecture documentation package for Analysts.<br>
+Build this component of an architecture documentation package for Analysts...<br>
 
 ## 1.2 Architecture Background - Elior & Amir
-Build this component of an architecture documentation package for Analysts.<br>
+Build this component of an architecture documentation package for Analysts...<br>
 
 ## 1.3 Views - Elior & Amir
-Build this component of an architecture documentation package for Analysts. Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views.<br>
+Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views. Build this component of an architecture documentation package for Analysts...<br>
 
 ## 1.4 Mapping Between Views - Elior & Amir
-Build this component of an architecture documentation package for Analysts.<br>
+Build this component of an architecture documentation package for Analysts...<br>
 
 ## 1.5 Referenced Materials - Elior & Amir
-Build this component of an architecture documentation package for Analysts.<br>
+Build this component of an architecture documentation package for Analysts...<br>
 
 ## 1.6 Glossary and Acronyms - Elior & Amir
-Build this component of an architecture documentation package for Analysts.<br>
+Build this component of an architecture documentation package for Analysts...<br>
 
 Build the above documentation package components using the GitHub Wiki, [using this Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template) and [this template](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=146280255).<br>
 
