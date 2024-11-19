@@ -235,6 +235,17 @@ We will perform the review as described in Section 2.4 as applicable.<br>
 ### 2.6.1 Analysis and Summarization
 The analysis and summary of the results of the review, after performing the review as detailed in Section 2.4, is as follows...<br>
 Nov. 19: NA
+- Can you determine a test approach for the set of implementation units? 
+- Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.? 
+- Can you determine what is likely to change and how it impacts your design? 
+- Can you tell how solid each decision is? 
+- Can you tell what needs to change as the result of entering a new cycle?
+- Do you understand how conformance to the AD will be determined?
+- Can you determine which units can be cost-effectively tested in isolation? Yes, different actor classes can be tested in isolation.
+- For each unit, can you determine what is needed (e.g., data, special hardware, etc...) to test it? No, testing requirements are currently not clear.
+- For each unit, can you determine what constitutes test success criteria? No, testing requirements are currently not clear.
+- Can you test the system as a whole? Yes, using white box testing of Main.java
+- Can you identify open, partially resolved, or unresolved issues in the AD? Not applicable, until the AD is completed.
 Nov. 20: ??
 Nov. 22: ??
 ### 2.6.2 Analysis and Comparison 
