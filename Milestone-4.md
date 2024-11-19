@@ -116,7 +116,7 @@ To be decided.
 Not applicable.
 ### 1.3.2 C&C View
 #### 1.3.2.1 Primary Graphical Presentation
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/C%26C.drawio.png)
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/be54e57d6fa866c36fcf704b364e7ca1b3a80e0d/AmirWork/M4/C%26CView.drawio.png)
    - Includes a key that explains the notation
 #### 1.3.2.2 Element Catalog
    - Explains elements depicted in primary presentation and their properties using a table with element name and textual description
