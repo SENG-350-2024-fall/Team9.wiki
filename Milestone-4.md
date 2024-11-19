@@ -164,11 +164,11 @@ Elior & Amir - Build this component of an architecture documentation package for
 | Row 2, Col 1    | Row 2, Col 2     |
 | Row 3, Col 1    | Row 3, Col 2     |
 
-## 1.6 Glossary & Acronyms
+## 1.6 Acronym Definitions & Glossary
 ### 1.6.1 Call Summary
 A call summary is a note that a patient, who will be calling the nurse hotline, provides that briefly describes their condition and any other reasons why they may be calling the nurse hotline. 
-### 1.6.2 Other Glossary/Acronyms Entry
-Add more subsections of 1.6 for more glossary/acronyms ntries as needed...
+### 1.6.2 Other Acronym Definition or Glossary Entry
+Add more subsections of 1.6 for more acronym definitions or glossary entries as needed...
 
 
 # 2. Plan and conduct the review of the software architecture package
