@@ -122,7 +122,7 @@ Not applicable.
    - Explains elements depicted in primary presentation and their properties using a table with element name and textual description
    - Contains interface documentation and behavior documentation as needed
 #### 1.3.2.3 Variability Guide
-The application code is reusable in any Java IDE. 
+To be decided. 
 #### 1.3.2.4 Other Information 
    - Description and rationale for important design decisions
 #### 1.3.2.5 Parent View
