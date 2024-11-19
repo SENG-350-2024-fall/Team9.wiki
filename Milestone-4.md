@@ -208,6 +208,34 @@ Architects are concerned with whether the architecture documentation is ready to
 Software Developers are concerned with when to enter test.<br> 
 ### 2.3.4 Questions
 - Can you determine a test approach for the set of implementation units?
+- Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.? 
+- Can you determine what is likely to change and how it impacts your design?
+- Can you tell how solid each decision is? 
+- Can you tell what needs to change as the result of entering a new cycle? 
+- Do you understand how conformance to the AD will be determined? 
+- Can you determine which units can be cost-effectively tested in isolation? 
+- For each unit, can you determine what is needed (e.g., data, special hardware, other units) to test it? 
+- For each unit, can you determine what constitutes test success criteria? 
+- Can you test the system as a whole? 
+- Can you identify open, partially resolved, or unresolved issues in the AD? 
+### 2.3.4a Respondents
+Testers or architecture analysts as applicable.<br>
+### 2.3.4b Expected Answers
+In all cases, our stakeholders should provide a convincing argument that the architecture documentation captures the important artifacts that allow one to implement our architecture. In addition to producing satisfactory answers, our respondents should note the ease or difficulty in using the architecture documentation to answer the questions.<br>
+### 2.3.4c Criticality
+Questions revealing incompleteness or misunderstanding of the review subject are the most critical. In this case, the architecture documentation is treated as a blueprint from which to build our system or to which our built system must conform.<br>
+
+## 2.4 Plan the details of the review
+We will perform full-reviews in class time on three days: Nov. 19, Nov. 20 and Nov 22. We will conduct this review three times with the members of three different SENG 350 groups on each of the three different days. Results of the review will be communicated in Section 2.6.<br>
+
+## 2.5 Perform the review
+We will perform the review as described in Section 2.4 as applicable.<br>
+
+## 2.6 Analyze and summarize results
+### 2.6.1 Analysis and Summarization
+The analysis and summary of the results of the review, after performing the review as detailed in Section 2.4, is as follows...<br>
+Nov. 19:
+- Can you determine a test approach for the set of implementation units?
   - Yes, testing via command line input. 
 - Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.? 
   - Yes, use parsing approach to ensure user command line input is appropriate. 
@@ -229,34 +257,6 @@ Software Developers are concerned with when to enter test.<br>
   - Yes, by doing black-box testing on Main.java.
 - Can you identify open, partially resolved, or unresolved issues in the AD? 
   - No, not until the AD is complete. 
-### 2.3.4a Respondents
-Testers or architecture analysts as applicable.<br>
-### 2.3.4b Expected Answers
-In all cases, our stakeholders should provide a convincing argument that the architecture documentation captures the important artifacts that allow one to implement our architecture. In addition to producing satisfactory answers, our respondents should note the ease or difficulty in using the architecture documentation to answer the questions.<br>
-### 2.3.4c Criticality
-Questions revealing incompleteness or misunderstanding of the review subject are the most critical. In this case, the architecture documentation is treated as a blueprint from which to build our system or to which our built system must conform.<br>
-
-## 2.4 Plan the details of the review
-We will perform full-reviews in class time on three days: Nov. 19, Nov. 20 and Nov 22. We will conduct this review three times with the members of three different SENG 350 groups on each of the three different days. Results of the review will be communicated in Section 2.6.<br>
-
-## 2.5 Perform the review
-We will perform the review as described in Section 2.4 as applicable.<br>
-
-## 2.6 Analyze and summarize results
-### 2.6.1 Analysis and Summarization
-The analysis and summary of the results of the review, after performing the review as detailed in Section 2.4, is as follows...<br>
-Nov. 19: NA
-- Can you determine a test approach for the set of implementation units? 
-- Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.? 
-- Can you determine what is likely to change and how it impacts your design? 
-- Can you tell how solid each decision is? 
-- Can you tell what needs to change as the result of entering a new cycle?
-- Do you understand how conformance to the AD will be determined?
-- Can you determine which units can be cost-effectively tested in isolation? Yes, different actor classes can be tested in isolation.
-- For each unit, can you determine what is needed (e.g., data, special hardware, etc...) to test it? No, testing requirements are currently not clear.
-- For each unit, can you determine what constitutes test success criteria? No, testing requirements are currently not clear.
-- Can you test the system as a whole? Yes, using white box testing of Main.java
-- Can you identify open, partially resolved, or unresolved issues in the AD? Not applicable, until the AD is completed.
 Nov. 20: ??
 Nov. 22: ??
 ### 2.6.2 Analysis and Comparison 
