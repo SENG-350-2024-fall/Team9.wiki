@@ -233,7 +233,7 @@ We will perform the review as described in Section 2.4 as applicable.<br>
 ## 2.6 Analyze and summarize results
 ### 2.6.1 Analysis and Summarization
 The analysis and summary of the results of the review, after performing the review as detailed in Section 2.4, is as follows...<br>
-#### 2.6.1.1 Nov. 19:
+#### 2.6.1.1 Results of Review on Nov. 19:
 - Can you determine a test approach for the set of implementation units?
   - Yes, testing via command line input. 
 - Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.? 
@@ -256,7 +256,7 @@ The analysis and summary of the results of the review, after performing the revi
   - No, not until the AD is complete. 
 - Can you determine what is likely to change and how it impacts your design?
   - Did not have time for this question.
-#### 2.6.1.2 Nov. 20:
+#### 2.6.1.2 Results of Review on Nov. 20:
 - Can you determine a test approach for the set of implementation units?
   - ...
 - Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.?
@@ -279,7 +279,7 @@ The analysis and summary of the results of the review, after performing the revi
   - ...
 - Can you determine what is likely to change and how it impacts your design?
   - ...
-#### 2.6.1.3 Nov. 22:
+#### 2.6.1.3 Results of Review on Nov. 22:
 - Can you determine a test approach for the set of implementation units?
   - ...
 - Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.?
