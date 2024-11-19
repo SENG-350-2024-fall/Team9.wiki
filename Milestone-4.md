@@ -116,10 +116,9 @@ To be decided.
 Not applicable.
 ### 1.3.2 C&C View
 #### 1.3.2.1 Primary Graphical Presentation
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/C%26C.drawio.png)
    - Provides the information we want to convey about the view first
    - Includes a key that explains the notation
-   - Shows elements and relations among them
-   - Identifies elements that are external to the scope of the view
 #### 1.3.2.2 Element Catalog
    - Explains elements depicted in primary presentation and their properties using a table with element name and textual description
    - Contains interface documentation and behavior documentation as needed
