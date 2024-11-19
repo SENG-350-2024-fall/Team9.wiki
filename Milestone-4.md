@@ -122,10 +122,13 @@ Not applicable.
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/C%26CView.drawio.png)
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/C%26CKey.drawio.png)
 #### 1.3.2.2 Primary Graphical Presentation Element Catalog
-| Element Name | Textual Description Including Explanation of Element and its Properties                                |
-|--------------|--------------------------------------------------------------------------------------------------------|
-|              | This is an example of a very wide column that contains much more content than the small first column.  |
-|              | Another long piece of text to demonstrate how the second column stretches to accommodate more content. |
+| Element Name | Textual Description Including Explanation of Element and its Properties                                                               |
+|--------------|---------------------------------------------------------------------------------------------------------------------------------------|
+| Patient      | User wishing to receive medical attention. Provides personal info/summary and severity and can view hospital distances and wait times.|
+| HN           | User who provides medical attention to patient over the phone. Can specialize in different medical fields. Views call summaries.      |
+| GP           | User who provides medical attention to patient via in person appointments scheduled by Mr. ED. Can redirect patients to ER.           |
+| EDM          | User who oversees their emergency department and patients in the emergency department. Can view emergency department statistics.      |
+| call_summaries.txt DB| Holds the call summaries [1.6.1] of patients so that the hotline nurses can reference these summaries.                        |
 #### 1.3.2.3 Variability Guide
 To be decided. 
 #### 1.3.2.4 Other Information 
@@ -164,7 +167,8 @@ Elior & Amir - Build this component of an architecture documentation package for
 
 ## 1.6 Glossary & Acronyms
 Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
-
+### 1.6.1 Call Summary
+A call summary is a note that a patient, who will be calling the nurse hotline, provides that briefly describes their condition and any other reasons why they may be calling the nurse hotline. 
 
 # 2. Plan and conduct the review of the software architecture package (6 Step Review Process)
 As discussed in class, architecture and architecture documentation packages should be reviewed to ensure they are fit for purpose. 
