@@ -120,7 +120,6 @@ Not applicable.
    - Includes a key that explains the notation
 #### 1.3.2.2 Element Catalog
    - Explains elements depicted in primary presentation and their properties using a table with element name and textual description
-   - Contains interface documentation and behavior documentation as needed
 #### 1.3.2.3 Variability Guide
 To be decided. 
 #### 1.3.2.4 Other Information 
