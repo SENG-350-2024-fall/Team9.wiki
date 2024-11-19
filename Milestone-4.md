@@ -123,7 +123,7 @@ Not applicable.
 #### 1.3.2.3 Variability Guide
 To be decided. 
 #### 1.3.2.4 Other Information 
-   - Description and rationale for important design decisions
+We made the choice to use a text file for call summary info due to the simplicity and anticipated load requirements of the system.
 #### 1.3.2.5 Parent View
 Not applicable.
 ### 1.3.3 Allocation View
