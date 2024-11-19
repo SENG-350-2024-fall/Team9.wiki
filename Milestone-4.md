@@ -261,6 +261,7 @@ For the final version of our Mr. ED system's class diagram, we made the changes 
 - Did not complete more specific notifications for communicating info to patients, why?
 ## 4.3 Shifted Goals
 - Describe what goals were in the previous sprints, why they were shifted, and when they were completed...
+- ...
 
 
 # 5. Contributions
