@@ -169,9 +169,9 @@ Elior & Amir - Build this component of an architecture documentation package for
 ### 1.6.1 Call Summary
 A call summary is a note that a patient, who will be calling the nurse hotline, provides that briefly describes their condition and any other reasons why they may be calling the nurse hotline. 
 
-# 2. Plan and conduct the review of the software architecture package (6 Step Review Process)
+# 2. Plan and conduct the review of the software architecture package
 As discussed in class, architecture and architecture documentation packages should be reviewed to ensure they are fit for purpose. 
-Therefore, we plan to conduct a review of our architecture and architecture documentation package as follows.<br>
+Therefore, we plan to conduct a review of our architecture and architecture documentation package using the 6 Step Review Process as follows.<br>
 
 ## 2.1 Establish purpose of review
 ### 2.1.1 Purpose Description
