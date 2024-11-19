@@ -207,17 +207,28 @@ Architecture analysts are concerned with how to conclude their assessment of the
 Architects are concerned with whether the architecture documentation is ready to pass to software developers.<br> 
 Software Developers are concerned with when to enter test.<br> 
 ### 2.3.4 Questions
-- Can you determine a test approach for the set of implementation units? Yes, testing via command line input. 
-- Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.? Yes, use parsing approach to ensure user command line input is appropriate. 
+- Can you determine a test approach for the set of implementation units?
+  - Yes, testing via command line input. 
+- Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.? 
+  - Yes, use parsing approach to ensure user command line input is appropriate. 
 - Can you determine what is likely to change and how it impacts your design?
-- Can you tell how solid each decision is? When rationale was provided, yes. 
-- Can you tell what needs to change as the result of entering a new cycle? Did not understand the question.
-- Do you understand how conformance to the AD will be determined? Did not understand the question. 
-- Can you determine which units can be cost-effectively tested in isolation? Yes, each actor class can be tested insolation.
-- For each unit, can you determine what is needed (e.g., data, special hardware, other units) to test it? No, such testing requirements are not clear.
-- For each unit, can you determine what constitutes test success criteria? No, such testing requirements are not clear.
-- Can you test the system as a whole? Yes, by doing black-box testing on Main.java.
-- Can you identify open, partially resolved, or unresolved issues in the AD? No, not until the AD is complete. 
+  -
+- Can you tell how solid each decision is? 
+  - When rationale was provided, yes. 
+- Can you tell what needs to change as the result of entering a new cycle? 
+  - Did not understand the question.
+- Do you understand how conformance to the AD will be determined? 
+  - Did not understand the question. 
+- Can you determine which units can be cost-effectively tested in isolation? 
+  - Yes, each actor class can be tested insolation.
+- For each unit, can you determine what is needed (e.g., data, special hardware, other units) to test it? 
+  - No, such testing requirements are not clear.
+- For each unit, can you determine what constitutes test success criteria? 
+ - No, such testing requirements are not clear.
+- Can you test the system as a whole? 
+  - Yes, by doing black-box testing on Main.java.
+- Can you identify open, partially resolved, or unresolved issues in the AD? 
+  - No, not until the AD is complete. 
 ### 2.3.4a Respondents
 Testers or architecture analysts as applicable.<br>
 ### 2.3.4b Expected Answers
