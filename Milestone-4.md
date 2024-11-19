@@ -210,7 +210,7 @@ Software Developers are concerned with when to enter test.<br>
 - Can you test the system as a whole?
 - Can you identify open, partially resolved, or unresolved issues in the AD? 
 ### 2.3.4a Respondents
-Testers or analysts as applicable.<br>
+Testers or architecture analysts as applicable.<br>
 ### 2.3.4b Expected Answers
 In all cases, our stakeholders should provide a convincing argument that the architecture documentation captures the important artifacts that allow one to implement our architecture. In addition to producing satisfactory answers, our respondents should note the ease or difficulty in using the architecture documentation to answer the questions.<br>
 ### 2.3.4c Criticality
