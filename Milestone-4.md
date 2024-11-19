@@ -229,7 +229,7 @@ Questions revealing incompleteness or misunderstanding of the review subject are
 We will perform full-reviews in class time on three days: Nov. 19, Nov. 20 and Nov 22. We will conduct this review three times with the members of three different SENG 350 groups on each of the three different days. Results of the review will be communicated in Section 2.6.<br>
 
 ## 2.5 Perform the review
-We will perform the review as described in Section 2.4.<br>
+We will perform the review as described in Section 2.4 as applicable.<br>
 
 ## 2.6 Analyze and summarize results
 ### 2.6.1 Analysis and Summarization
