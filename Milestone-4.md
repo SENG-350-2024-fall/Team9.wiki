@@ -94,7 +94,6 @@ Testing and analysis confirm that the Mr. ED system meets its intended goals and
 - High Availability: Achieved via redundancy, backups, and heartbeat monitoring.
 - Security: Focuses on current symptoms rather than persistent sensitive data.
 
-<br>
 
 ## 1.3 Views
 Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views. Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
@@ -123,12 +122,12 @@ Not applicable.
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/C%26CKey.drawio.png)
 #### 1.3.2.2 Primary Graphical Presentation Element Catalog
 | Element Name | Textual Description Including Explanation of Element and its Properties                                                               |
-|--------------|---------------------------------------------------------------------------------------------------------------------------------------|
-| Patient      | User wishing to receive medical attention. Provides personal info/summary and severity and can view hospital distances and wait times.|
-| HN           | User who provides medical attention to patient over the phone. Can specialize in different medical fields. Views call summaries.      |
-| GP           | User who provides medical attention to patient via in person appointments scheduled by Mr. ED. Can redirect patients to ER.           |
-| EDM          | User who oversees their emergency department and patients in the emergency department. Can view emergency department statistics.      |
-| call_summaries.txt DB| Holds the call summaries [1.6.1] of patients so that the hotline nurses can reference these summaries.                        |
+|-----------|---------------------------------------------------------------------------------------------------------------------------------------|
+| Patient   | User wishing to receive medical attention. Provides personal info/summary and severity and can view hospital distances and wait times.|
+| HN        | User who provides medical attention to patient over the phone. Can specialize in different medical fields. Views call summaries.      |
+| GP        | User who provides medical attention to patient via in person appointments scheduled by Mr. ED. Can redirect patients to ER.           |
+| EDM       | User who oversees their emergency department and patients in the emergency department. Can view emergency department statistics.      |
+| call_summaries.txt DB| Holds the call summaries [1.6.1] of patients so that the hotline nurses can reference these summaries.                     |
 #### 1.3.2.3 Variability Guide
 To be decided. 
 #### 1.3.2.4 Other Information 
@@ -258,7 +257,51 @@ The analysis and summary of the results of the review, after performing the revi
 - Can you determine what is likely to change and how it impacts your design?
   - Did not have time for this question.
 #### 2.6.1.2 Nov. 20:
+- Can you determine a test approach for the set of implementation units?
+  - ...
+- Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.?
+  - ...
+- Can you determine what is likely to change and how it impacts your design?
+  - ...
+- Can you tell how solid each decision is?
+  - ...
+- Can you tell what needs to change as the result of entering a new cycle? 
+  - ...
+- Do you understand how conformance to the AD will be determined?
+  - ...
+- Can you determine which units can be cost-effectively tested in isolation? 
+  - ...
+- For each unit, can you determine what is needed (e.g., data, special hardware, other units) to test it? 
+  - ...
+- For each unit, can you determine what constitutes test success criteria? 
+  - ...
+- Can you test the system as a whole? 
+  - ...
+- Can you identify open, partially resolved, or unresolved issues in the AD? 
+  - ...
 #### 2.6.1.3 Nov. 22:
+- Can you determine a test approach for the set of implementation units?
+  - ...
+- Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.?
+  - ...
+- Can you determine what is likely to change and how it impacts your design?
+  - ...
+- Can you tell how solid each decision is?
+  - ...
+- Can you tell what needs to change as the result of entering a new cycle? 
+  - ...
+- Do you understand how conformance to the AD will be determined?
+  - ...
+- Can you determine which units can be cost-effectively tested in isolation? 
+  - ...
+- For each unit, can you determine what is needed (e.g., data, special hardware, other units) to test it? 
+  - ...
+- For each unit, can you determine what constitutes test success criteria? 
+  - ...
+- Can you test the system as a whole? 
+  - ...
+- Can you identify open, partially resolved, or unresolved issues in the AD? 
+  - ...
 ### 2.6.2 Analysis and Comparison 
 The analysis and comparison of the results of the reviews conducted with three different SENG 350 groups, after performing the review as detailed in Section 2.4, is as follows...<br>
 
