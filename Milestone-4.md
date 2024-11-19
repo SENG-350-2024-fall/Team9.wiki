@@ -232,7 +232,7 @@ We will perform the review as described in Section 2.4 as applicable.<br>
 
 ## 2.6 Analyze and summarize results
 ### 2.6.1 Analysis and Summarization
-The analysis and summary of the results of the review, after performing the review as detailed in Section 2.4, is as follows...<br>
+The analysis and summary of the results of the review, after performing the review as detailed in Section 2.4, is as follows.<br>
 #### 2.6.1.1 Results of Review on Nov. 19
 - Can you determine a test approach for the set of implementation units?
   - Yes, testing via command line input. 
