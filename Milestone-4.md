@@ -234,13 +234,11 @@ We will perform the review as described in Section 2.4 as applicable.<br>
 ## 2.6 Analyze and summarize results
 ### 2.6.1 Analysis and Summarization
 The analysis and summary of the results of the review, after performing the review as detailed in Section 2.4, is as follows...<br>
-Nov. 19:
+#### 2.6.1.1 Nov. 19:
 - Can you determine a test approach for the set of implementation units?
   - Yes, testing via command line input. 
 - Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.? 
   - Yes, use parsing approach to ensure user command line input is appropriate. 
-- Can you determine what is likely to change and how it impacts your design?
-  - ...
 - Can you tell how solid each decision is? 
   - When rationale was provided, yes. 
 - Can you tell what needs to change as the result of entering a new cycle? 
@@ -257,8 +255,10 @@ Nov. 19:
   - Yes, by doing black-box testing on Main.java.
 - Can you identify open, partially resolved, or unresolved issues in the AD? 
   - No, not until the AD is complete. 
-Nov. 20: ??
-Nov. 22: ??
+- Can you determine what is likely to change and how it impacts your design?
+  - Did not have time for this question.
+#### 2.6.1.2 Nov. 20:
+#### 2.6.1.3 Nov. 22:
 ### 2.6.2 Analysis and Comparison 
 The analysis and comparison of the results of the reviews conducted with three different SENG 350 groups, after performing the review as detailed in Section 2.4, is as follows...<br>
 
