@@ -208,7 +208,6 @@ Software Developers are concerned with when to enter test.<br>
 ### 2.3.4 Questions
 - Can you determine a test approach for the set of implementation units?
 - Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.? 
-- Can you determine what is likely to change and how it impacts your design?
 - Can you tell how solid each decision is? 
 - Can you tell what needs to change as the result of entering a new cycle? 
 - Do you understand how conformance to the AD will be determined? 
@@ -217,6 +216,7 @@ Software Developers are concerned with when to enter test.<br>
 - For each unit, can you determine what constitutes test success criteria? 
 - Can you test the system as a whole? 
 - Can you identify open, partially resolved, or unresolved issues in the AD? 
+- Can you determine what is likely to change and how it impacts your design?
 ### 2.3.4a Respondents
 Testers or architecture analysts as applicable.<br>
 ### 2.3.4b Expected Answers
@@ -261,8 +261,6 @@ The analysis and summary of the results of the review, after performing the revi
   - ...
 - Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.?
   - ...
-- Can you determine what is likely to change and how it impacts your design?
-  - ...
 - Can you tell how solid each decision is?
   - ...
 - Can you tell what needs to change as the result of entering a new cycle? 
@@ -278,6 +276,8 @@ The analysis and summary of the results of the review, after performing the revi
 - Can you test the system as a whole? 
   - ...
 - Can you identify open, partially resolved, or unresolved issues in the AD? 
+  - ...
+- Can you determine what is likely to change and how it impacts your design?
   - ...
 #### 2.6.1.3 Nov. 22:
 - Can you determine a test approach for the set of implementation units?
@@ -301,6 +301,8 @@ The analysis and summary of the results of the review, after performing the revi
 - Can you test the system as a whole? 
   - ...
 - Can you identify open, partially resolved, or unresolved issues in the AD? 
+  - ...
+- Can you determine what is likely to change and how it impacts your design?
   - ...
 ### 2.6.2 Analysis and Comparison 
 The analysis and comparison of the results of the reviews conducted with three different SENG 350 groups, after performing the review as detailed in Section 2.4, is as follows...<br>
