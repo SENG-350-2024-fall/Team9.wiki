@@ -212,7 +212,7 @@ Software Developers are concerned with when to enter test.<br>
 - Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.? 
   - Yes, use parsing approach to ensure user command line input is appropriate. 
 - Can you determine what is likely to change and how it impacts your design?
-  -
+  - ...
 - Can you tell how solid each decision is? 
   - When rationale was provided, yes. 
 - Can you tell what needs to change as the result of entering a new cycle? 
@@ -224,7 +224,7 @@ Software Developers are concerned with when to enter test.<br>
 - For each unit, can you determine what is needed (e.g., data, special hardware, other units) to test it? 
   - No, such testing requirements are not clear.
 - For each unit, can you determine what constitutes test success criteria? 
- - No, such testing requirements are not clear.
+  - No, such testing requirements are not clear.
 - Can you test the system as a whole? 
   - Yes, by doing black-box testing on Main.java.
 - Can you identify open, partially resolved, or unresolved issues in the AD? 
