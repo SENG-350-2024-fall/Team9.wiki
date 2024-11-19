@@ -104,8 +104,11 @@ Analysts need a good amount of detail in module and C&C views and also a detaile
    - Includes a key that explains the notation
    - Shows elements and relations among them
    - Identifies elements that are external to the scope of the view
-#### 1.3.1.2 Element Catalog
-   - Explains elements depicted in primary presentation and their properties using a table with element name and textual description
+#### 1.3.1.2 Primary Graphical Presentation Element Catalog
+| Element Name | Textual Description Including Explanation of Element and its Properties                                |
+|--------------|--------------------------------------------------------------------------------------------------------|
+|              | This is an example of a very wide column that contains much more content than the small first column.  |
+|              | Another long piece of text to demonstrate how the second column stretches to accommodate more content. |
    - Contains interface documentation and behavior documentation as needed
 #### 1.3.1.3 Variability Guide
 To be decided.
@@ -118,8 +121,11 @@ Not applicable.
 #### 1.3.2.1 Primary Graphical Presentation
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/C%26CView.drawio.png)
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/C%26CKey.drawio.png)
-#### 1.3.2.2 Element Catalog
-   - Explains elements depicted in primary presentation and their properties using a table with element name and textual description
+#### 1.3.2.2 Primary Graphical Presentation Element Catalog
+| Element Name | Textual Description Including Explanation of Element and its Properties                                |
+|--------------|--------------------------------------------------------------------------------------------------------|
+|              | This is an example of a very wide column that contains much more content than the small first column.  |
+|              | Another long piece of text to demonstrate how the second column stretches to accommodate more content. |
 #### 1.3.2.3 Variability Guide
 To be decided. 
 #### 1.3.2.4 Other Information 
@@ -132,8 +138,11 @@ Not applicable.
    - Includes a key that explains the notation
    - Shows elements and relations among them
    - Identifies elements that are external to the scope of the view
-#### 1.3.3.2 Element Catalog
-   - Explains elements depicted in primary presentation and their properties using a table with element name and textual description
+#### 1.3.3.2 Primary Graphical Presentation Element Catalog
+| Element Name | Textual Description Including Explanation of Element and its Properties                                |
+|--------------|--------------------------------------------------------------------------------------------------------|
+|              | This is an example of a very wide column that contains much more content than the small first column.  |
+|              | Another long piece of text to demonstrate how the second column stretches to accommodate more content. |
    - Contains interface documentation and behavior documentation as needed
 #### 1.3.3.3 Variability Guide
 To be decided.
