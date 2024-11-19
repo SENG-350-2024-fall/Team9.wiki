@@ -117,16 +117,14 @@ Not applicable.
 ### 1.3.2 C&C View
 #### 1.3.2.1 Primary Graphical Presentation
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/C%26C.drawio.png)
-   - Provides the information we want to convey about the view first
    - Includes a key that explains the notation
 #### 1.3.2.2 Element Catalog
    - Explains elements depicted in primary presentation and their properties using a table with element name and textual description
    - Contains interface documentation and behavior documentation as needed
 #### 1.3.2.3 Variability Guide
-To be decided.
+The application code is reusable in any Java IDE. 
 #### 1.3.2.4 Other Information 
    - Description and rationale for important design decisions
-   - Context diagram
 #### 1.3.2.5 Parent View
 Not applicable.
 ### 1.3.3 Allocation View
