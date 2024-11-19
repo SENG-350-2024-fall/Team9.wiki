@@ -250,17 +250,17 @@ For the final version of our Mr. ED system's class diagram, we made the changes 
 - Added the ResponsibilityChain.TriageHandler class to show that our system implements the chain of responsibility by delegating handled patients.
 
 # 4. Finish the implementation of your system
-## Remaining Implementation Goals
-- More specific notifications for communicating info to patients 
-- GUI for system 
+4.1 ## Remaining Implementation Goals
 - Replacing some ED manager print statements with more concrete functionality
 - Code for hotline nurse autoLogPatientCall() and directPatientAfterCall()
 - Code for general practitioner overriding appointments and sending a patient straight to the ER - Justin
 - Anything we may have missed looking over in the previous milestones and/or improving code quality 
 - Update queues to use a csv so that updates to the queue persist through different runs. - Justin
-## Comments on Goal Completion
-Implement the goals and comment on the completion of these goals... 
-Describe what goals were in the previous sprints, why they were shifted, and when they were completed...
+4.2 ## Comments on Goal Completion (Implement the goals and comment on the completion of these goals...)
+- Did not do GUI for system, due to time constraints.
+- Did not complete more specific notifications for communicating info to patients, why?
+4.3 ## Shifted Goals
+- Describe what goals were in the previous sprints, why they were shifted, and when they were completed...
 
 
 # 5. Contributions
