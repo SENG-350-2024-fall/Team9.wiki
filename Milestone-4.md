@@ -144,14 +144,16 @@ Not applicable.
 #### 1.3.3.2 Primary Graphical Presentation Element Catalog
 | Element Name | Textual Description Including Explanation of Element and its Properties                                |
 |--------------|--------------------------------------------------------------------------------------------------------|
-|              | This is an example of a very wide column that contains much more content than the small first column.  |
-|              | Another long piece of text to demonstrate how the second column stretches to accommodate more content. |
+| DB Server    | The database server where we will store all of our information about patients and their symptoms, status, and medical information.  |
+| User Client  | The device that the user will access the Mister ED application from. This could be a laptop, phone, or tablet. |
+| Web Server   | This is where the users can make requests to the system to access information or features. |
    - Contains interface documentation and behavior documentation as needed
 #### 1.3.3.3 Variability Guide
-To be decided.
+We are currently using a text file as our database to store information, but if we want to scale up the system then we would have to use a different type of database, such as a MySQL database.
 #### 1.3.3.4 Other Information 
    - Description and rationale for important design decisions
    - Context diagram
+
 #### 1.3.3.5 Parent View
 Not applicable.
 
