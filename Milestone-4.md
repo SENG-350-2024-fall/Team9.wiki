@@ -326,7 +326,7 @@ For the final version of our Mr. ED system's class diagram, we made the changes 
 
 # 4. Finish the implementation of your system
 ## 4.1 Remaining Implementation Goals
-1. Replacing some ED manager print statements with more concrete functionality
+1. Replacing some ED manager print statements with more concrete functionality (Justin)
 2. Code for hotline nurse autoLogPatientCall() and directPatientAfterCall()
 3. Code for general practitioner overriding appointments and sending a patient straight to the ER - Justin
 4. Update queues to use a csv so that updates to the queue persist through different runs. - Justin
