@@ -145,11 +145,15 @@ Not applicable.
 | Element Name | Textual Description Including Explanation of Element and its Properties                                |
 |--------------|--------------------------------------------------------------------------------------------------------|
 | DB Server    | The database server where we will store all of our information about patients and their symptoms, status, and medical information.  |
-| User Client  | The device that the user will access the Mister ED application from. This could be a laptop, phone, or tablet. |
-| Web Server   | This is where the users can make requests to the system to access information or features. |
+| Patient Client| The device that the patient will access the Mister ED application from. This could be a laptop, phone, or tablet.                  |
+| Web Server   | This is where the users can make requests to the system to access information or features.                                          |
+| Nurse Client | The device that the nurse is using to access system, as well as make phone calls to the patients.                                   |
+| General Practitioner Client | The machine that the general practitioner will use to access the Mister ED system. Ideally, this would be some type of computer, whether that be a PC or a laptop. |
+| Emergency Room Manager Client | The device that the emergency room manager will use to access the Mister ED system. Ideally, this would be some type of computer, whether that be a PC or a laptop. |
+
    - Contains interface documentation and behavior documentation as needed
 #### 1.3.3.3 Variability Guide
-We are currently using a text file as our database to store information, but if we want to scale up the system then we would have to use a different type of database, such as a MySQL database.
+We are currently using a CSV file as our database to store information, but if we want to scale up the system then we would have to use a different type of database, such as a MySQL database.
 #### 1.3.3.4 Other Information 
    - Description and rationale for important design decisions
    - Context diagram
