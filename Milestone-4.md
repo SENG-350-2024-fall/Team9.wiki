@@ -140,7 +140,8 @@ Not applicable.
    - Includes a key that explains the notation
    - Shows elements and relations among them
    - Identifies elements that are external to the scope of the view
-![An allocation view](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone4/AllocationView.drawio.png)
+![allocation view](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone4/AllocationView.drawio.png)
+![allocation view key](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone4/AllocationViewKey.drawio.png)
 #### 1.3.3.2 Primary Graphical Presentation Element Catalog
 | Element Name | Textual Description Including Explanation of Element and its Properties                                |
 |--------------|--------------------------------------------------------------------------------------------------------|
