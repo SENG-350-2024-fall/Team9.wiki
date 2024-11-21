@@ -145,7 +145,7 @@ Not applicable.
 | Element Name | Textual Description Including Explanation of Element and its Properties                                |
 |--------------|--------------------------------------------------------------------------------------------------------|
 | DB Server    | The database server where we will store all of our information about patients and their symptoms, status, and medical information.  |
-| Patient Client| The device that the patient will access the Mister ED application from. This could be a laptop, phone, or tablet.                  |
+| Patient Client| The device that the patient will use to access the Mister ED application or make calls to the hotline nurse. This could be a computer, phone, or tablet. |
 | Web Server   | This is where the users can make requests to the system to access information or features.                                          |
 | Nurse Client | The device that the nurse is using to access system, as well as make phone calls to the patients.                                   |
 | General Practitioner Client | The machine that the general practitioner will use to access the Mister ED system. Ideally, this would be some type of computer, whether that be a PC or a laptop. |
