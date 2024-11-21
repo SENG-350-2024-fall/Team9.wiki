@@ -136,12 +136,9 @@ We made the choice to use a text file for call summary info due to the simplicit
 Not applicable.
 ### 1.3.3 Allocation View
 #### 1.3.3.1 Primary Graphical Presentation
-   - Provides the information we want to convey about the view first
-   - Includes a key that explains the notation
-   - Shows elements and relations among them
-   - Identifies elements that are external to the scope of the view
 ![allocation view](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone4/AllocationView.drawio.png)
 ![allocation view key](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone4/AllocationViewKey.drawio.png)
+
 #### 1.3.3.2 Primary Graphical Presentation Element Catalog
 | Element Name | Textual Description Including Explanation of Element and its Properties                                |
 |--------------|--------------------------------------------------------------------------------------------------------|
