@@ -34,6 +34,6 @@ Team3 Review Feedback
 15. Does the architecture support the stakeholders’ ability to perform their roles effectively?
     - ...
 16. Are inconsistencies between views documented and resolved?
-    - ...
+    - Did not see any inconsistencies. 
 17. Is the AD easy to navigate and comprehend for all stakeholders?
     - Yes. 
