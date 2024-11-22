@@ -128,11 +128,11 @@ Not applicable.
 | HN        | User who provides medical attention to patient over the phone. Can specialize in different medical fields. Views call summaries.      |
 | GP        | User who provides medical attention to patient via in person appointments scheduled by Mr. ED. Can redirect patients to ER.           |
 | EDM       | User who oversees their emergency department and patients in the emergency department. Can view emergency department statistics.      |
-| call_summaries.txt DB| Holds the call summaries [1.6.1] of patients so that the hotline nurses can reference these summaries.                     |
+| call_summaries | Holds the call summaries [1.6.1] of patients so that the hotline nurses can reference these summaries.                     |
 #### 1.3.2.3 Variability Guide
 To be decided. 
 #### 1.3.2.4 Other Information 
-We made the choice to use a text file for call summary info due to the simplicity and anticipated load requirements of the system.
+We made the choice to use a text file for call_summaries due to the simplicity and anticipated load requirements of the system.
 #### 1.3.2.5 Parent View
 Not applicable.
 ### 1.3.3 Allocation View
