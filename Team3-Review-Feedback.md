@@ -12,7 +12,7 @@ Team3 Review Feedback
     - 4b. Are these decisions tied to ASRs?
         - These decisions are not explicitly tied to ASRs as the ASRs are not clearly identified. But once can derive the ASRs from these decisions.
 5. Are the trade-offs between competing architectural decisions documented?
-    - ...
+    - The implemented architectural decisions did not compete with each other.  
 6. Are dependencies between components or modules well-defined?
     - ...
 7. Is the documentation sufficient for developers to implement the architecture?
