@@ -159,7 +159,7 @@ We use port 80 for our https communications as this is the default port for http
 Not applicable.
 
 ## 1.4 Mapping Between Views
-Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
+Elior & Oliver - Build this component of an architecture documentation package for Analysts...<br>
 
 ## 1.5 Referenced Materials
 | Short Name  | Reference |
@@ -337,7 +337,7 @@ For the final version of our Mr. ED system's class diagram, we made the changes 
 ## 4.2 Comments on Goal Completion (Implement the goals and comment on the completion of these goals...)
 1. Did not do GUI for system, due to time constraints.
 
-## 4.3 Shifted Goals
+## 4.3 Shifted Goals - Amir
 Describe what goals were in the previous sprints, why they were shifted, and when they were completed...
 
 
