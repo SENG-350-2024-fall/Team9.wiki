@@ -96,7 +96,8 @@ Testing and analysis confirm that the Mr. ED system meets its intended goals and
 
 
 ## 1.3 Views
-Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views. Elior & Amir - Build this component of an architecture documentation package for Analysts...<br>
+Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views.
+
 ### 1.3.1 Module View - Elior
 #### 1.3.1.1 Primary Graphical Presentation
    - Provides the information we want to convey about the view first
