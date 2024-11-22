@@ -319,7 +319,7 @@ The analysis and comparison of the results of the reviews conducted with three d
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/M4_Mister_ED_ClassDiagram.drawio.png)<br>
 For the final version of our Mr. ED system's class diagram, we made the changes as follows:
 - Added the class HospitalLocalizer to better represent the source of hospital distance and hospital wait time data.
-- Added ... to class method fields where we omitted some of the class's methods due to triviality of those methods and to improve diagram readability. 
+- Added "..." to class method fields where we omitted some of the class's methods due to triviality of those methods and to improve diagram readability. 
 - Added the method clone() to the patient class to indicate that the Patient class uses the prototype design pattern.
 - Added the SanityCheck, Backup and Heartbeat classes, which all include getSingletonInstance(), showing the classes use the singleton design pattern.
 - Added the DecoratorComponents.NurseDecorator class to indicate that our system implements the design decorator pattern on the HotlineNurse class.
