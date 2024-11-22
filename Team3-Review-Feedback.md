@@ -32,7 +32,8 @@ Team3 Review Feedback
 14. Are concerns prioritized and addressed adequately in the documentation?
     - Yes, the SAD follows the robust template from Carnegie Mellon University SENG. 
 15. Does the architecture support the stakeholders’ ability to perform their roles effectively?
-    - ...
+    - In the case of the architecture analyst stakeholder role, yes. 
+    - In the case of the developer role, I think more low level documentation is needed.  
 16. Are inconsistencies between views documented and resolved?
     - Did not see any inconsistencies. 
 17. Is the AD easy to navigate and comprehend for all stakeholders?
