@@ -311,7 +311,7 @@ The analysis and summary of the results of the review, after performing the revi
   - Yes, I can't fully understand the triage functionality based off of the AD. The GUI is partially resolved - still a work in progress.
 - Can you determine what is likely to change and how it impacts your design?
   - Yes, the heartbeat monitoring has the potential to change. Also, the backup server may be obsoleted, as it seems unnecessary.
-### 2.6.2 Analysis and Comparison 
+### 2.6.2 Analysis and Comparison - Amir
 The analysis and comparison of the results of the reviews conducted with three different SENG 350 groups, after performing the review as detailed in Section 2.4, is as follows...<br>
 
 
