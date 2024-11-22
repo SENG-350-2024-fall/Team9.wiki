@@ -6,8 +6,11 @@ Team3 Review Feedback
     - Business goals are not clearly identified.
 3. Are the viewpoints and models used appropriate for capturing ASRs?
     - Yes, the SAD follows the robust template from Carnegie Mellon University SENG.
-4. Is there a rationale for key architectural decisions, and are these tied to ASRs?
-    - Yes the decisions are detailed in the 
+4. Split question 4. into part a. and b. as follows for simplicity:
+    - 4a. Is there a rationale for key architectural decisions, and are these tied to ASRs?
+        - Yes the decisions for including availability tactics and design patterns are detailed in the architectural approaches section.
+    - 4b. Are these decisions tied to ASRs?
+        - These decisions are not explicitly tied to ASRs as the ASRs are not clearly identified. But once can derive the ASRs from these decisions.
 5. Are the trade-offs between competing architectural decisions documented?
     - ...
 6. Are dependencies between components or modules well-defined?
