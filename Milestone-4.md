@@ -132,7 +132,7 @@ Not applicable.
 #### 1.3.2.3 Variability Guide
 To be decided. 
 #### 1.3.2.4 Other Information 
-We made the choice to use a non .db file for call_summaries due to the simplicity and anticipated load requirements of the system.
+We made the choice to use a non-.db file for call_summaries due to the simplicity and anticipated load requirements of the system.
 #### 1.3.2.5 Parent View
 Not applicable.
 ### 1.3.3 Allocation View
@@ -151,7 +151,7 @@ Not applicable.
 | Emergency Room Manager Client | The device that the emergency room manager will use to access the Mister ED system. Ideally, this would be some type of computer, whether that be a PC or a laptop. |
 
 #### 1.3.3.3 Variability Guide
-We are currently using a CSV file as our database to store information, but if we want to scale up the system then we would have to use a different type of database, such as a MySQL database.
+We are currently using a non-.db file as our database to store information, but if we want to scale up the system then we would have to use a different type of database, such as a MySQL database.
 
 #### 1.3.3.4 Other Information 
 We use port 80 for our https communications as this is the default port for https.
