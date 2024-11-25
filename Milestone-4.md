@@ -333,42 +333,58 @@ The specifications of the remaining implementation goals are as follows in the s
 Replace some ED manager print statements with more concrete functionality
 ### 4.1.2 Goal Completion
 Goal completion in progress...
+### 4.1.3 Goal Shifting 
+This goal was not shifted from a previous sprint, NA. 
 
 ## 4.2 General Practitioner Override - Justin
 ### 4.2.1 Goal Specification
 Code for general practitioner overriding appointments and sending a patient straight to the ER
 ### 4.2.2 Goal Completion
 Goal completion in progress...
+### 4.2.3 Goal Shifting 
+This goal was shifted shifted from a previous sprint because... 
+... When did we complete this goal?... 
 
 ## 4.3 csv Queues - Justin
 ### 4.3.1 Goal Specification
 Update queues to use a csv so that updates to the queue persist through different runs.
 ### 4.3.2 Goal Completion
 Goal completion in progress...
+### 4.3.3 Goal Shifting 
+This goal was not shifted from a previous sprint, NA. 
 
 ## 4.4 Hotline Nurse - Amir
 ### 4.4.1 Goal Specification
 Code hotline nurse autoLogPatientCall() 
 ### 4.4.2 Goal Completion
 Goal completion in progress...
+### 4.4.3 Goal Shifting 
+This goal was shifted shifted from a previous sprint because... 
+... When did we complete this goal?... 
 
 ## 4.5 Patient Notifications
 ### 4.5.1 Goal Specification
 Code more specific notifications for communicating info to patients 
 ### 4.5.2 Goal Completion
 Goal complete. 
+### 4.5.3 Goal Shifting 
+This goal was not shifted from a previous sprint, NA. 
 
 ## 4.6 Double Check Code
-### 4.6 Goal Specification
+### 4.6.1 Goal Specification
 Check anything we may have missed looking over in the previous milestones and/or improving code quality. 
 ### 4.6.2 Goal Completion
 Goal completion in progress...
+### 4.6.3 Goal Shifting 
+This goal was not shifted from a previous sprint, NA. 
 
-## 4.2 Comments on Goal Completion (Implement the goals and comment on the completion of these goals...)
-1. Did not do GUI for system, due to time constraints.
-
-## 4.3 Shifted Goals - Amir
-Describe what goals were in the previous sprints, why they were shifted, and when they were completed...
+## 4.7 GUI 
+### 4.7.1 Goal Specification 
+Code GUI for system.
+### 4.7.2 Goal Completion
+Did not complete GUI for system, due to time constraints.
+### 4.7.3 Goal Shifting 
+This goal was not shifted from a previous sprint, NA. 
 
 
 # 5. Contributions
