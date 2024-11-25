@@ -353,14 +353,14 @@ Goal completion in progress...
 ### 4.3.3 Goal Shifting 
 This goal was not shifted from a previous sprint, NA. 
 
-## 4.4 Hotline Nurse - Amir
+## 4.4 Hotline Nurse
 ### 4.4.1 Goal Specification
 Code hotline nurse autoLogPatientCall() 
 ### 4.4.2 Goal Completion
-Goal completion in progress...
+Goal complete. 
 ### 4.4.3 Goal Shifting 
-This goal was shifted shifted from a previous sprint because... 
-<br>Goal Completion Date:
+This goal was shifted shifted from a previous sprint because... - Amir
+<br>Goal Completion Date: 2024-11-25
 
 ## 4.5 Patient Notifications
 ### 4.5.1 Goal Specification
