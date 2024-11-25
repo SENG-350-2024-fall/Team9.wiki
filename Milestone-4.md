@@ -312,7 +312,7 @@ The analysis and summary of the results of the review, after performing the revi
 - Can you determine what is likely to change and how it impacts your design?
   - Yes, the heartbeat monitoring has the potential to change. Also, the backup server may be obsoleted, as it seems unnecessary.
 ### 2.6.2 Analysis and Comparison - Amir
-After conducting the review with the other SENG 350 groups as detailed in Section 2.4, we analyzed and compared the review results and made some 
+After conducting the review with the other SENG 350 groups as detailed in Section 2.4, we analyzed and compared the review results and made the following three conclusions. First, we determined that we need to be more explicit in explaining the rationale for 
 
 After 
 
