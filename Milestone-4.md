@@ -232,7 +232,7 @@ In all cases, our stakeholders should provide a convincing argument that the arc
 Questions revealing incompleteness or misunderstanding of the review subject are the most critical. In this case, the architecture documentation is treated as a blueprint from which to build our system or to which our built system must conform.<br>
 
 ## 2.4 Plan the details of the review
-We will perform full-reviews in class time on three days: Nov. 19, Nov. 20 and Nov 22. We will conduct this review three times with the members of three different SENG 350 groups on each of the three different days. Results of the review will be communicated in Section 2.6.<br>
+We will perform full-reviews in class time on three days: Nov. 19, Nov. 20 and Nov 22. We will conduct this review three times with the members of three other SENG 350 groups on each of the three different days. Results of the review will be communicated in Section 2.6.<br>
 
 ## 2.5 Perform the review
 We will perform the review as described in Section 2.4 as applicable.<br>
@@ -312,7 +312,7 @@ The analysis and summary of the results of the review, after performing the revi
 - Can you determine what is likely to change and how it impacts your design?
   - Yes, the heartbeat monitoring has the potential to change. Also, the backup server may be obsoleted, as it seems unnecessary.
 ### 2.6.2 Analysis and Comparison - Amir
-The analysis and comparison of the results of the reviews conducted with three different SENG 350 groups, after performing the review as detailed in Section 2.4, is as follows...<br>
+The analysis and comparison of the results of the reviews conducted with the other SENG 350 groups, after performing the review as detailed in Section 2.4, is as follows...<br>
 
 
 # 3. Design Diagrams and System Description
