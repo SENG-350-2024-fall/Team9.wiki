@@ -355,7 +355,7 @@ This goal was not shifted from a previous sprint, NA.
 
 ## 4.4 Hotline Nurse
 ### 4.4.1 Goal Specification
-Code hotline nurse autoLogPatientCall() 
+Code hotline nurse autoLogPatientCall() and directPatientAfterCall()
 ### 4.4.2 Goal Completion
 Goal complete. 
 ### 4.4.3 Goal Shifting 
@@ -364,11 +364,11 @@ This goal was shifted shifted from a previous sprint because... - Amir
 
 ## 4.5 Patient Notifications
 ### 4.5.1 Goal Specification
-Code more specific notifications for communicating info to patients 
+Code more specific notifications for communicating info to patients
 ### 4.5.2 Goal Completion
-Goal complete. 
-### 4.5.3 Goal Shifting 
-This goal was not shifted from a previous sprint, NA. 
+Goal complete.
+### 4.5.3 Goal Shifting
+This goal was not shifted from a previous sprint, NA.
 
 ## 4.6 Double Check Code
 ### 4.6.1 Goal Specification
