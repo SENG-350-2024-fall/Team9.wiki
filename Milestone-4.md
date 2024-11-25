@@ -332,8 +332,8 @@ For the final version of our Mr. ED system's class diagram, we made the changes 
 2. Code for general practitioner overriding appointments and sending a patient straight to the ER - Justin
 3. Update queues to use a csv so that updates to the queue persist through different runs. - Justin
 4. Code for hotline nurse autoLogPatientCall() - Amir
-5. More specific notifications for communicating info to patients. - Amir
-6. Anything we may have missed looking over in the previous milestones and/or improving code quality 
+5. Coded more specific notifications for communicating info to patients.
+6. Checked anything we may have missed looking over in the previous milestones and/or improving code quality 
 
 ## 4.2 Comments on Goal Completion (Implement the goals and comment on the completion of these goals...)
 1. Did not do GUI for system, due to time constraints.
