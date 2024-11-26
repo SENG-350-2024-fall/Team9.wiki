@@ -359,7 +359,7 @@ Code hotline nurse autoLogPatientCall() and directPatientAfterCall()
 ### 4.4.2 Goal Completion
 Goal complete. 
 ### 4.4.3 Goal Shifting 
-This goal was shifted shifted from a previous sprint because... - Amir
+This goal was shifted from a previous sprint because, due to a lapse in communication, we thought this item had been addressed but it wasn't.
 <br>Goal Completion Date: 2024-11-25
 
 ## 4.5 Patient Notifications
