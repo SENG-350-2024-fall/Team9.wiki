@@ -1,8 +1,13 @@
+# 0. How to Run Our Mister ED
+...
+
 # 1.  Build architecture documentation package
 Build the documentation package components below using the GitHub Wiki, [using this Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template) and [this template](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=146280255).<br>
 ## Mr. ED's Software Architecture Documentation<br> SENG-350-2024-fall<br> Software Architecture Document (SAD)<br> Content Owner: Team 9
 
 ## 1.0 Table of Contents 
+***
+
 - [Documentation Roadmap & Overview](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#11-documentation-roadmap-and-overview)
 - [Architecture Background](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#12-architecture-background)
 - [Views](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#13-views)
