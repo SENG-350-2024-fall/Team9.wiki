@@ -101,7 +101,7 @@ Analysts need a good amount of detail in module and C&C views and also a detaile
 ### 1.3.1 Module View - Elior
 
 #### Module View 1
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/Milestone_4/Class_Module_View_.drawio)
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/Milestone_4/Class_Module_View_.drawio.png)
 
 #### 1.3.1.1 Primary Graphical Presentation
    - Provides the information we want to convey about the view first
