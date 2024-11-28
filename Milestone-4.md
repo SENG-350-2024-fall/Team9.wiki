@@ -121,11 +121,11 @@ To be decided.
 #### 1.3.1.5 Parent View
 Not applicable.
 
-### 1.3.3 C&C View
-#### 1.3.3.1 Primary Graphical Presentation
+### 1.3.2 C&C View
+#### 1.3.2.1 Primary Graphical Presentation
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/C%26C.drawio.png)
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/C%26CKey.drawio.png)
-#### 1.3.3.2 Primary Graphical Presentation Element Catalog
+#### 1.3.2.2 Primary Graphical Presentation Element Catalog
 | Element Name | Textual Description Including Explanation of Element and its Properties                                                               |
 |-----------|---------------------------------------------------------------------------------------------------------------------------------------|
 | Patient   | User wishing to receive medical attention. Provides personal info/summary and severity and can view hospital distances and wait times.|
@@ -133,19 +133,19 @@ Not applicable.
 | GP        | User who provides medical attention to patient via in person appointments scheduled by Mr. ED. Can redirect patients to ER.           |
 | EDM       | User who oversees their emergency department and patients in the emergency department. Can view emergency department statistics.      |
 | call_summaries | Holds the call summaries [1.6.1] of patients so that the hotline nurses can reference these summaries.                     |
-#### 1.3.3.3 Variability Guide
+#### 1.3.2.3 Variability Guide
 To be decided. 
-#### 1.3.3.4 Other Information 
+#### 1.3.2.4 Other Information 
 We made the choice to use a non-.db file for call_summaries due to the simplicity and anticipated load requirements of the system.
-#### 1.3.3.5 Parent View
+#### 1.3.2.5 Parent View
 Not applicable.
 
-### 1.3.4 Allocation View
-#### 1.3.4.1 Primary Graphical Presentation
+### 1.3.3 Allocation View
+#### 1.3.3.1 Primary Graphical Presentation
 ![allocation view](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone4/AllocationView.drawio.png)
 ![allocation view key](https://github.com/SENG-350-2024-fall/Team9/blob/main/OliverWork/Milestone4/AllocationViewKey.drawio.png)
 
-#### 1.3.4.2 Primary Graphical Presentation Element Catalog
+#### 1.3.3.2 Primary Graphical Presentation Element Catalog
 | Element Name | Textual Description Including Explanation of Element and its Properties                                |
 |--------------|--------------------------------------------------------------------------------------------------------|
 | DB Server    | The database server where we will store all of our information about patients and their symptoms, status, and medical information.  |
@@ -155,13 +155,13 @@ Not applicable.
 | General Practitioner Client | The machine that the general practitioner will use to access the Mister ED system. Ideally, this would be some type of computer, whether that be a PC or a laptop. |
 | Emergency Room Manager Client | The device that the emergency room manager will use to access the Mister ED system. Ideally, this would be some type of computer, whether that be a PC or a laptop. |
 
-#### 1.3.4.3 Variability Guide
+#### 1.3.3.3 Variability Guide
 We are currently using a non-.db file as our database to store information. But, if we want to scale up the system, then we would have to use a different type of storage, such as a MySQL database.
 
-#### 1.3.4.4 Other Information 
+#### 1.3.3.4 Other Information 
 We use port 80 for our https communications as this is the default port for https.
 
-#### 1.3.4.5 Parent View
+#### 1.3.3.5 Parent View
 Not applicable.
 
 ## 1.4 Mapping Between Views
