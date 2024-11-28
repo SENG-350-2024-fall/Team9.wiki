@@ -98,7 +98,7 @@ Testing and analysis confirm that the Mr. ED system meets its intended goals and
 ## 1.3 Views
 Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views.
 
-### 1.3.1 Class Module View - Elior
+### 1.3.1 Class Module View
 
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/Milestone_4/Class_Module_View_.drawio.png)
 
@@ -107,7 +107,7 @@ Analysts need a good amount of detail in module and C&C views and also a detaile
    - Includes a key that explains the notation
    - Shows elements and relations among them
    - Identifies elements that are external to the scope of the view
-#### 1.3.1.2 Primary Graphical Presentation Element Catalog
+#### 1.3.1.2 Primary Graphical Presentation Element Catalog - Elior
 | Element Name | Textual Description Including Explanation of Element and its Properties                                |
 |--------------|--------------------------------------------------------------------------------------------------------|
 |              | This is an example of a very wide column that contains much more content than the small first column.  |
@@ -115,9 +115,9 @@ Analysts need a good amount of detail in module and C&C views and also a detaile
    - Contains interface documentation and behavior documentation as needed
 #### 1.3.1.3 Variability Guide
 To be decided.
-#### 1.3.1.4 Other Information 
+#### 1.3.1.4 Other Information - Elior
    - Description and rationale for important design decisions
-   - Context diagram
+   - Context diagram as needed
 #### 1.3.1.5 Parent View
 Not applicable.
 
