@@ -1,9 +1,8 @@
 # Question Set Responses
-
 1. What specific tasks or decisions do you need this architecture to support?
-    - ...
+    - I need to be able to determine how your architecture conforms to this AD.
 2. Does the module view clearly define the components of the system? Are their responsibilities and dependencies sufficiently described?
-    - ...
+    - I can clearly understand the relationships for the bi-directional relationships (⇄). But not for the uni-directional relationships (→) maybe add some labels to the arrows.  
 3. Does the C&C view provide sufficient detail on runtime interactions (e.g., data flow, sequence of operations, and API interactions)? Are any interactions unclear or missing?
     - ...
 4. Does the allocation view describe how the architecture maps to physical or virtual resources (e.g., deployment, hosting, servers)? Is this info sufficient for your analysis?
