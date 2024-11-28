@@ -1,6 +1,6 @@
 # 1.  Build architecture documentation package
 Build the documentation package components below using the GitHub Wiki, [using this Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template) and [this template](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=146280255).<br>
-## Mr.Ed's Software Architecture Documentation<br> SENG-350-2024-fall<br> Software Architecture Document (SAD)<br> Content Owner: Team 9
+## Mr. ED's Software Architecture Documentation<br> SENG-350-2024-fall<br> Software Architecture Document (SAD)<br> Content Owner: Team 9
 
 ## 1.0 Table of Contents 
 - [Documentation Roadmap & Overview](https://github.com/SENG-350-2024-fall/Team9/wiki/Milestone-4#11-documentation-roadmap-and-overview)
@@ -46,10 +46,10 @@ This SAD is organized into the following six sections:
 ## 1.2 Architecture Background
 
 ### 1.2.1 Problem Background
-The Mr.Ed system architecture is designed to address challenges in healthcare efficiency and accessibility. Security concerns pushed us to avoid storing any sensitive data such as patient accounts or medical history, reducing the risk of breaches and attacks. Availability was prioritized through redundancy and monitoring mechanisms to ensure consistent reliability. Simplicity was a key focus, enabling an intuitive user experience for patients, healthcare professionals, and administrators while maintaining operational efficiency.
+The Mr. ED system architecture is designed to address challenges in healthcare efficiency and accessibility. Security concerns pushed us to avoid storing any sensitive data such as patient accounts or medical history, reducing the risk of breaches and attacks. Availability was prioritized through redundancy and monitoring mechanisms to ensure consistent reliability. Simplicity was a key focus, enabling an intuitive user experience for patients, healthcare professionals, and administrators while maintaining operational efficiency.
 
 ### 1.2.2 System Overview
-The Mr.Ed's system is a digital healthcare management platform aimed at streamlining triage appointment scheduling, and communication between patients and healthcare providers. By integrating severity-based assessments, dynamic appointment and waitlist management, and real-time notifications, the system reduces emergency department congestion, ensures timely medical care, and enhances patient satisfaction. The architecture supports the seamless integration of multiple user roles, including hotline nurses, general practitioners, and emergency department managers.
+The Mr. ED system is a digital healthcare management platform aimed at streamlining triage appointment scheduling, and communication between patients and healthcare providers. By integrating severity-based assessments, dynamic appointment and waitlist management, and real-time notifications, the system reduces emergency department congestion, ensures timely medical care, and enhances patient satisfaction. The architecture supports the seamless integration of multiple user roles, including hotline nurses, general practitioners, and emergency department managers.
 
 ### 1.2.3 Context
 Goals:
