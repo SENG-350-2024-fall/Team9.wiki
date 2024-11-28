@@ -6,7 +6,7 @@
 3. Does the C&C view provide sufficient detail on runtime interactions (e.g., data flow, sequence of operations, and API interactions)? Are any interactions unclear or missing?
     - I can't tell where the start point of the flow would be also some of some of the ball and socket relationships seem to be inverted incorrectly. 
 4. Does the allocation view describe how the architecture maps to physical or virtual resources (e.g., deployment, hosting, servers)? Is this info sufficient for your analysis?
-    - ...
+    - The view described resource mapping well, it is sufficient for a potential analysis.
 5. Are scalability and performance considerations addressed in the SAD (e.g., how the system will handle increased users)? Do you have any concerns about these aspects?
     - ...
 6. Are security concerns (e.g., data protection, authentication) addressed in the documentation? If not, how might this impact your analysis?
