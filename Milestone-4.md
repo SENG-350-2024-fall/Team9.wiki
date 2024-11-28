@@ -99,14 +99,9 @@ Testing and analysis confirm that the Mr. ED system meets its intended goals and
 Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views.
 
 ### 1.3.1 Class Module View
-
-![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/Milestone_4/Class_Module_View_.drawio.png)
-
 #### 1.3.1.1 Primary Graphical Presentation
-   - Provides the information we want to convey about the view first
-   - Includes a key that explains the notation
-   - Shows elements and relations among them
-   - Identifies elements that are external to the scope of the view
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/Milestone_4/Class_Module_View_.drawio.png)
+   - Includes a key that explains the notation  - Elior
 #### 1.3.1.2 Primary Graphical Presentation Element Catalog - Elior
 | Element Name | Textual Description Including Explanation of Element and its Properties                                |
 |--------------|--------------------------------------------------------------------------------------------------------|
