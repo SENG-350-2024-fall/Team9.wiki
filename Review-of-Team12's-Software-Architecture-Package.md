@@ -1,6 +1,6 @@
 # Question Set Responses
 
-1.What specific tasks or decisions do you need this architecture to support?
+1. What specific tasks or decisions do you need this architecture to support?
     - ...
 2. Does the module view clearly define the components of the system? Are their responsibilities and dependencies sufficiently described?
     - ...
