@@ -99,6 +99,10 @@ Testing and analysis confirm that the Mr. ED system meets its intended goals and
 Analysts need a good amount of detail in module and C&C views and also a detailed focus on the allocation views.
 
 ### 1.3.1 Module View - Elior
+
+#### Module View 1
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/EliorWork/Milestone_4/Class_Module_View_.drawio)
+
 #### 1.3.1.1 Primary Graphical Presentation
    - Provides the information we want to convey about the view first
    - Includes a key that explains the notation
