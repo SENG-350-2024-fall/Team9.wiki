@@ -14,7 +14,7 @@
 7. Does the documentation include diagrams that are easy to understand and adhere to conventions? Are there specific diagrams that need improvement?
     - Mostly, yes. But, in your C&C View, I think you must address the fact that some of the ball and socket relationships seem to be inverted incorrectly. Also, in your Top Level Module Uses View the uni-directional relationships need clarification. 
 8. Do you find the documentation sufficient for identifying risks, gaps, or areas for improvement in the architecture?
-    - ...
+    - Yes, except for in the C&C due to mis-inverted ball-socket relationships and in the Top Level Module Uses View due to ambiguous uni-directional relationships.
 9. Are there any tasks you cannot perform effectively due to missing, unclear, or overly complex details in the SAD?
     - Would not be able to see how architecture conforms to C&C and Top Level Module Uses views. This is because of the following 2 reasons. 1. In the Top Level Module Uses View, the uni-directional relationships need clarification. 2. In your C&C View some of the ball and socket relationships seem to be inverted incorrectly.
 10. Do you agree with the prioritization of concerns in the documentation (e.g., security > scalability > performance)? If not, why?
