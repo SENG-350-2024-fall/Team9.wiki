@@ -375,7 +375,8 @@ This goal was shifted shifted from a previous sprint because...
 
 ## 4.3 csv Queues - Justin
 ### 4.3.1 Goal Specification
-Update queues to use a csv so that updates to the queue persist through different runs.
+Update queues to use a csv so that updates to the queue persist through different runs. 
+Includes returning Patient objects from csv for Notifier, GP and EDM.
 ### 4.3.2 Goal Completion
 Goal completion in progress...
 ### 4.3.3 Goal Shifting 
