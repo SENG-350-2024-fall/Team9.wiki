@@ -4,7 +4,7 @@
 2. Does the module view clearly define the components of the system? Are their responsibilities and dependencies sufficiently described?
     - I can clearly understand the relationships for the bi-directional relationships (⇄). But not for the uni-directional relationships (→) maybe add some labels to the arrows.  
 3. Does the C&C view provide sufficient detail on runtime interactions (e.g., data flow, sequence of operations, and API interactions)? Are any interactions unclear or missing?
-    - ...
+    - I can't tell where the start point of the flow would be also some of some of the ball and socket relationships seem to be inverted incorrectly. 
 4. Does the allocation view describe how the architecture maps to physical or virtual resources (e.g., deployment, hosting, servers)? Is this info sufficient for your analysis?
     - ...
 5. Are scalability and performance considerations addressed in the SAD (e.g., how the system will handle increased users)? Do you have any concerns about these aspects?
