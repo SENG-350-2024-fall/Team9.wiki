@@ -417,7 +417,11 @@ This goal was not shifted from a previous sprint, NA.
 
 # 5. Contributions
 ## Amir Abdullahi
-- He did Section 2 and Section 3 stuff, for real.
+- Did 1.1 Documentation Roadmap & Overview
+- Did 1.3.2 C&C View 
+- Did 2. Plan and conduct the review of the software architecture package
+- Did 3. Design Diagrams and System Description
+- Did 4.4 Hotline Nurse goal and 4.5 Patient Notifications goal
 ## Elior Desage
 - Built the software architecture document.
 ## Justin Paetkau
