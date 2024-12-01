@@ -1,5 +1,8 @@
 # 0. How to Run Our Mister ED - Justin
-...
+1. Make sure your device is connected to the internet so that the system can connect to ipinfo.io/json.
+2. From our Team9 repository, change directory into the MisterED_System folder. 
+3. In your terminal enter the command "javac Main.java" followed by "java Main". 
+4. Follow the prompts in the command line interface to interact with the system. 
 
 # 1.  Build architecture documentation package
 Build the documentation package components below using the GitHub Wiki, [using this Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template) and [this template](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=146280255).<br>
