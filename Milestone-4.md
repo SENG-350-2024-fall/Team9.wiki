@@ -449,7 +449,9 @@ This goal was not shifted from a previous sprint, NA.
 - Did 4.4 Hotline Nurse goal and 4.5 Patient Notifications goal
 ## Elior Desage
 - Built the software architecture document.
+- Did 1.3.1 Class Module View
 ## Justin Paetkau
-- He did stuff, on god.
-## Oliver Goodrum:<br> 
-- He did stuff, straight up.
+- Did 4.1 ED Manager Print Statements goal, 4.2 General Practitioner Override goal and 4.3 csv Queues goal 
+## Oliver Goodrum
+- Did 1.4 Mapping Between Views 
+- Did 1.3.3 Allocation View
