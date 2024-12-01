@@ -214,19 +214,16 @@ Not applicable.
 ## 1.4 Mapping Between Views
 Elior & Oliver - Build this component of an architecture documentation package for Analysts...<br>
 
-## 1.5 Referenced Materials - Elior & Oliver
+## 1.5 Referenced Materials
 | Short Name  | Reference |
 |-------------|------------------|
-| [Bass 2012] | Bass, Clements, Kazman, [Software Architecture in Practice, third edition](https://insights.sei.cmu.edu/library/software-architecture-in-practice-third-edition/). Addison Wesley, 2012. |
-| [As Needed] | As needed...      |
-
+| [Bass 2012] | Bass, Clements, Kazman, [Software Architecture in Practice, third edition](insights.sei.cmu.edu/library/software-architecture-in-practice-third-edition/). Addison Wesley, 2012. |
 
 ## 1.6 Acronym Definitions & Glossary
 ### 1.6.1 Call Summary
 A call summary is a note that a patient, who will be calling the nurse hotline, provides that briefly describes their condition and any other reasons why they may be calling the nurse hotline. 
 ### 1.6.2 Other Acronym Definition or Glossary Entry
-Elior & Oliver - Add more 1.6 subsections for more acronym definitions or glossary entries as needed...
-
+TBD.
 
 # 2. Plan and conduct the review of the software architecture package
 As discussed in class, architecture and architecture documentation packages should be reviewed to ensure they are fit for purpose. 
