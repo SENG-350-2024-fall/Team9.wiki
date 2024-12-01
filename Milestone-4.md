@@ -1,4 +1,4 @@
-# 0. How to Run Our Mister ED - Justin
+# 0. How to Run Our Mister ED
 1. Make sure your device is connected to the internet so that the system can connect to ipinfo.io/json.
 2. From our Team9 repository, change directory into the MisterED_System folder. 
 3. In your terminal enter the command "javac Main.java" followed by "java Main". 
