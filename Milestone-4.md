@@ -481,7 +481,7 @@ This goal was not shifted from a previous sprint, NA.
 - Built the software architecture document.
 - Did 1.3.1 Class Module View
 ## Justin Paetkau
-- Did 4.1 ED Manager Print Statements goal, 4.2 General Practitioner Override goal and 4.3 csv Queues goal 
+- Did 4.1 ED Manager Print Statements goal, 4.2 General Practitioner Override goal and 4.3 csv Queues goal, made other general changes to the database 
 ## Oliver Goodrum
 - Did 1.4 Mapping Between Views 
 - Did 1.3.3 Allocation View
