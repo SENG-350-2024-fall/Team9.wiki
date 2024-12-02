@@ -217,6 +217,18 @@ Not applicable.
 ## 1.4 Mapping Between Views
 Build this component of an architecture documentation package for Analysts... - Oliver
 
+| C&C View | Allocation View                                                            |
+|-----------|---------------------------------------------------------------------------------------------------------------------------------------|
+| <<component>> Patient   | Patient Client |
+|<<component>> HotlineNurse        | Nurse Client      |
+| <<component>> GeneralPractitioner        | General Practitioner Client           |
+| <<component>> EDManager      | ED Manager Client      |
+| <<component>> MainPage | Web Server                     |
+| <<component>> ResponsibilityChain| Web Server|
+| <<component>> DecoratorComponents| Web Server |
+| <<component>> HospitalLocalizer| Web Server|
+| call_summaries| DB Server|
+
 ## 1.5 Referenced Materials
 | Short Name  | Reference |
 |-------------|------------------|
