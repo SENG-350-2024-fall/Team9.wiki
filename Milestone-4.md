@@ -219,15 +219,35 @@ Build this component of an architecture documentation package for Analysts... - 
 
 | C&C View | Allocation View                                                            |
 |-----------|---------------------------------------------------------------------------------------------------------------------------------------|
-| <<component>> Patient   | Patient Client |
-|<<component>> HotlineNurse        | Nurse Client      |
-| <<component>> GeneralPractitioner        | General Practitioner Client           |
-| <<component>> EDManager      | ED Manager Client      |
-| <<component>> MainPage | Web Server                     |
-| <<component>> ResponsibilityChain| Web Server|
-| <<component>> DecoratorComponents| Web Server |
-| <<component>> HospitalLocalizer| Web Server|
+| component: Patient   | Patient Client |
+|component: HotlineNurse        | Nurse Client      |
+| component: GeneralPractitioner        | General Practitioner Client           |
+| component: EDManager      | ED Manager Client      |
+| component: MainPage | Web Server                     |
+| component: ResponsibilityChain| Web Server|
+| component: DecoratorComponents| Web Server |
+| component: HospitalLocalizer| Web Server|
 | call_summaries| DB Server|
+
+| Class Module View | C&C View                                                           |
+|-----------|---------------------------------------------------------------------------------------------------------------------------------------|
+| Mr. ED Main   | component: MainPage |
+|ED Manager        | component: EDManager      |
+| Patient       | component: Patient           |
+| Hotline Nurse      | component: HotlineNurse      |
+| General Practitioner | component: GeneralPractitioner                     |
+| Hospital Localizer| component: HospitalLocalizer|
+| ResponisibilityChain.TriageHandler| component: ResponsibilityChain |
+
+| Class Module View | Allocation View                                                           |
+|-----------|---------------------------------------------------------------------------------------------------------------------------------------|
+| Mr. ED Main   | Web Server |
+|ED Manager        | Emergency Room Manager Client      |
+| Patient       | Patient Client           |
+| Hotline Nurse      | Hotline Nurse Client      |
+| General Practitioner | General Practitioner Client                     |
+| Hospital Localizer| Web Server|
+| ResponisibilityChain.TriageHandler| Web Server |
 
 ## 1.5 Referenced Materials
 | Short Name  | Reference |
