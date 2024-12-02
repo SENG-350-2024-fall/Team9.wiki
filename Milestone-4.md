@@ -215,8 +215,6 @@ We use port 80 for our https communications as this is the default port for http
 Not applicable.
 
 ## 1.4 Mapping Between Views
-Build this component of an architecture documentation package for Analysts... - Oliver
-
 | C&C View | Allocation View                                                            |
 |-----------|---------------------------------------------------------------------------------------------------------------------------------------|
 | component: Patient   | Patient Client |
