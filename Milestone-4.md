@@ -414,7 +414,7 @@ The specifications of the remaining implementation goals are as follows in the s
 ### 4.1.1 Goal Specification
 Replace some ED manager print statements with more concrete functionality
 ### 4.1.2 Goal Completion
-Goal completion in progress... - Justin
+Goal complete.
 ### 4.1.3 Goal Shifting 
 This goal was not shifted from a previous sprint, NA. 
 
@@ -422,17 +422,17 @@ This goal was not shifted from a previous sprint, NA.
 ### 4.2.1 Goal Specification
 Code for general practitioner overriding appointments and sending a patient straight to the ER
 ### 4.2.2 Goal Completion
-Goal completion in progress... - Justin
+Goal complete
 ### 4.2.3 Goal Shifting 
 This goal was shifted from a previous sprint because, due to a lapse in communication, we thought this item had been addressed but it wasn't.
-<br>Goal Completion Date: ... - Justin
+<br>Goal Completion Date: 2024-12-01
 
 ## 4.3 csv Queues 
 ### 4.3.1 Goal Specification
 Update queues to use a csv so that updates to the queue persist through different runs. 
 Includes retrieving Patient objects from csv for patient Notifier, GP and EDM.
 ### 4.3.2 Goal Completion
-Goal completion in progress... - Justin
+Goal complete.
 ### 4.3.3 Goal Shifting 
 This goal was not shifted from a previous sprint, NA. 
 
