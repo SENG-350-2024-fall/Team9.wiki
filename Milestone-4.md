@@ -397,7 +397,7 @@ The analysis and summary of the results of the review, after performing the revi
 After conducting the review with the other SENG 350 groups as detailed in Section 2.4, we analyzed and compared the review results and made the following three conclusions. Firstly, we determined that we need to be more explicit in explaining the rationale for design decisions. Secondly, we learned that we must ensure that the reviewee can understand how conformance to the AD will be determined. Lastly, we realized that some of the difficulty some reviewees had in providing responses to the question set questions was due to the reviewee's knowledge gaps.
 
 
-# 3. Design Diagrams and System Description
+# 3. Updated Design Diagrams and System Description
 
 ## 3.1
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/M4_Mister_ED_ClassDiagram.drawio.png)<br>
@@ -410,9 +410,14 @@ For the final version of our Mr. ED system's class diagram, we made the changes 
 - Added the ObserverComponents.MrEDNotifier class to indicate that our system implements the design observer pattern on the Patient class.
 - Added the ResponsibilityChain.TriageHandler class to show that our system implements the chain of responsibility by delegating handled patients.
 
-## 3.2
+## 3.2 General Practitioner (GP) Sequence Diagram
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/V3_GP_SequenceDiagram.drawio.png)<br>
 We modified the Milestone 3 GP sequence diagram by aligning the sequence flow to illustrate that the GP will remove patients either after a successful appointment or after a brief appointment where the GP overrides the patient to the ER as needed. 
+
+## 3.3 General Practitioner (GP) Sequence Diagram
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/V4_GP_States.drawio.png)<br>
+Modified the Milestone 3 GP state diagram by aligning the states and transitions to illustrate that the GP will remove patients either after a successful appointment or after a brief appointment where the GP overrides the patient to the ER as needed. 
+
 
 # 4. Finish the implementation of your system
 The specifications of the remaining implementation goals are as follows in the subsections below.
