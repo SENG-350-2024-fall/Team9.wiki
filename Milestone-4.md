@@ -457,7 +457,7 @@ This goal was not shifted from a previous sprint, NA.
 ### 4.6.1 Goal Specification
 Check anything we may have missed looking over in the previous milestones and/or improving code quality. 
 ### 4.6.2 Goal Completion
-Code maintenance is an ongoing progress. Thus, we will never be able to truly say we have fully completed our goal of double checking our code.
+Code maintenance is an ongoing progress. Thus, we will never be able to truly say we have fully completed double checking our code.
 ### 4.6.3 Goal Shifting 
 This goal was not shifted from a previous sprint, NA. 
 
