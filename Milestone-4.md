@@ -398,6 +398,8 @@ After conducting the review with the other SENG 350 groups as detailed in Sectio
 
 
 # 3. Design Diagrams and System Description
+
+## 3.1
 ![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/M4_Mister_ED_ClassDiagram.drawio.png)<br>
 For the final version of our Mr. ED system's class diagram, we made the changes as follows:
 - Added the class HospitalLocalizer to better represent the source of hospital distance and hospital wait time data.
@@ -407,6 +409,10 @@ For the final version of our Mr. ED system's class diagram, we made the changes 
 - Added the DecoratorComponents.NurseDecorator class to indicate that our system implements the design decorator pattern on the HotlineNurse class.
 - Added the ObserverComponents.MrEDNotifier class to indicate that our system implements the design observer pattern on the Patient class.
 - Added the ResponsibilityChain.TriageHandler class to show that our system implements the chain of responsibility by delegating handled patients.
+
+## 3.2
+![Diagram Description](https://github.com/SENG-350-2024-fall/Team9/blob/main/AmirWork/M4/V3_GP_SequenceDiagram.drawio.png)<br>
+We modified the Milestone 3 GP sequence diagram by aligning the sequence flow to illustrate that the GP will remove patients either after a successful appointment or after a brief appointment where the GP overrides the patient to the ER as needed. 
 
 # 4. Finish the implementation of your system
 The specifications of the remaining implementation goals are as follows in the subsections below.
